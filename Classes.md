@@ -5,7 +5,7 @@
 | [Why is a class or tab missing?](#why-is-a-class-or-tab-missing) |
 | [What if I have two characters of the same class?](#what-if-i-have-two-characters-of-the-same-class) |
 
-<!-- Screenshot to add: Classes, a class's Overview tab -->
+<p align="center"><img src="images/classes.jpg" alt="Classes, on a class's Overview tab: missions as that class, results, mission bests, kills by type and bosses and clutches" width="680"></p>
 
 ## How am I doing on each class?
 

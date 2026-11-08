@@ -5,7 +5,7 @@
 | [Which blessings work best on this weapon?](#which-blessings-work-best-on-this-weapon) |
 | [Why does my weapon have no per-hit figures?](#why-does-my-weapon-have-no-per-hit-figures) |
 
-<!-- Screenshot to add: Weapons, Per Hit tab -->
+<p align="center"><img src="images/weapons.jpg" alt="Weapons: each weapon with its hits, damage, damage per hit and its damage per hit against every armour type" width="680"></p>
 
 ## Which of my weapons hits hardest?
 

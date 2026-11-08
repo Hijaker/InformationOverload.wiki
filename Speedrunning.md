@@ -5,7 +5,7 @@
 | [Why doesn't my time match the in-game clock?](#why-doesnt-my-time-match-the-in-game-clock) |
 | [Why didn't my run set a record?](#why-didnt-my-run-set-a-record) |
 
-<!-- Screenshot to add: Speedrunning, fastest clears by mission area -->
+<p align="center"><img src="images/speed.jpg" alt="Speedrunning: the fastest clear on every map, with its difficulty and date" width="680"></p>
 
 ## What's my fastest time on a map?
 

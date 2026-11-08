@@ -5,7 +5,7 @@
 | [What's the most I've been downed in one mission?](#whats-the-most-ive-been-downed-in-one-mission) |
 | [Does a record mean I played well?](#does-a-record-mean-i-played-well) |
 
-<p align="center"><img src="images/records.jpg" alt="The Records page on its Damage tab: Biggest Single-Target Hit, Biggest Melee Cleave and Biggest Explosion tiles, each naming the class, weapon, enemy, map, difficulty and date, above a By Armour panel of bars for each record" width="680"></p>
+<p align="center"><img src="images/records.jpg" alt="Records on its Damage tab: the Biggest Single-Target Hit, Biggest Melee Cleave and Biggest Explosion tiles, each with what set it, the mission it was set in, and its best against every armour type" width="680"></p>
 
 ## What's my best ever hit?
 

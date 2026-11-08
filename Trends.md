@@ -4,7 +4,7 @@
 | [Did switching weapons actually help?](#did-switching-weapons-actually-help) |
 | [Why is my share of the team's damage falling?](#why-is-my-share-of-the-teams-damage-falling) |
 
-<!-- Screenshot to add: Trends, Results tab -->
+<p align="center"><img src="images/trends.jpg" alt="Trends' Results tab: win rate over time, and missions per day split into wins and losses" width="680"></p>
 
 ## Am I getting better over time?
 

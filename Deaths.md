@@ -5,7 +5,7 @@
 | [Why is a cause unknown or shared?](#why-is-a-cause-unknown-or-shared) |
 | [How do I stop going down to the same thing?](#how-do-i-stop-going-down-to-the-same-thing) |
 
-<!-- Screenshot to add: Deaths, Grouped view with the most-lethal-enemy summary -->
+<p align="center"><img src="images/deaths.jpg" alt="Deaths, Grouped: the most lethal enemy, deaths and downs per game, and each enemy group with its downs and deaths" width="680"></p>
 
 ## What keeps downing me?
 

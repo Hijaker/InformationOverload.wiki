@@ -5,7 +5,7 @@
 | [Why don't hits match my shots, swings or kills?](#why-dont-hits-match-my-shots-swings-or-kills) |
 | [Why is a number missing or only partly counted?](#why-is-a-number-missing-or-only-partly-counted) |
 
-<!-- Screenshot to add: a mission's Damage tab, showing useful damage, overkill and uncertainty -->
+<p align="center"><img src="images/run-damage.jpg" alt="A mission's Damage tab: damage over the mission, then total, useful damage and overkill" width="680"></p>
 
 ## Is this number mine or the team's?
 

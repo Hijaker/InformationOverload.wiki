@@ -5,7 +5,7 @@
 | [What can I see inside one mission?](#what-can-i-see-inside-one-mission) |
 | [How do I delete a match?](#how-do-i-delete-a-match) |
 
-<!-- Screenshot to add: Match History, Runs list -->
+<p align="center"><img src="images/history.jpg" alt="Match History's Runs list: date, mission, difficulty, result, class, kills, damage and clear time for each run" width="680"></p>
 
 ## How do I find a particular run?
 

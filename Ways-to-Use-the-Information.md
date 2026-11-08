@@ -5,7 +5,7 @@
 | [Is my group getting better?](#is-my-group-getting-better) |
 | [How do I revisit one character or one fast clear?](#how-do-i-revisit-one-character-or-one-fast-clear) |
 
-<!-- Screenshot to add: Weapons, a weapon's Per Hit tab with its armour breakdown -->
+<p align="center"><img src="images/weapons.jpg" alt="Weapons: each weapon with its hits, damage, damage per hit and its damage per hit against every armour type" width="680"></p>
 
 ## Did my weapon change actually help?
 

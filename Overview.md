@@ -5,7 +5,7 @@
 | [How do my classes compare?](#how-do-my-classes-compare) |
 | [Why did my best change?](#why-did-my-best-change) |
 
-<!-- Screenshot to add: Overview, with the Last Mission card, class summary and headline records -->
+<p align="center"><img src="images/overview.jpg" alt="The dashboard's Overview page: games, win rate, win streak, fastest clear, most damage and last mission across the top, then Last Mission, Personal Bests, Classes and Recent Form, with the navigation rail down the left" width="680"></p>
 
 ## How am I doing overall?
 

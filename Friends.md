@@ -4,7 +4,7 @@
 | [How do I add someone who isn't a Steam friend?](#how-do-i-add-someone-who-isnt-a-steam-friend) |
 | [How many games does Most Successful Class need?](#how-many-games-does-most-successful-class-need) |
 
-<!-- Screenshot to add: Friends, one player's page -->
+<p align="center"><img src="images/friends.jpg" alt="Friends: one player's page, with missions and wins together, clutches and what downs them" width="680"></p>
 
 ## How have I done playing with a friend?
 
