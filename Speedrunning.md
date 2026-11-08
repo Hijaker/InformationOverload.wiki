@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [What's my fastest time on a map?](#whats-my-fastest-time-on-a-map) |
 | [How is Match Time measured?](#how-is-match-time-measured) |
 | [Why doesn't my time match the in-game clock?](#why-doesnt-my-time-match-the-in-game-clock) |
 | [Why didn't my run set a record?](#why-didnt-my-run-set-a-record) |
+
+</div>
 
 <p align="center"><img src="images/speed.jpg" alt="Speedrunning: the fastest clear on every map, with its difficulty and date" width="680"></p>
 

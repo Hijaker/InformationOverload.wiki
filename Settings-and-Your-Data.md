@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [Where is my history saved, and what's in it?](#where-is-my-history-saved-and-whats-in-it) |
 | [Can I reset my stats and get them back later?](#can-i-reset-my-stats-and-get-them-back-later) |
 | [Do late joins and early leaves count toward my records?](#do-late-joins-and-early-leaves-count-toward-my-records) |
 | [Does turning off a panel stop I/O recording?](#does-turning-off-a-panel-stop-io-recording) |
+
+</div>
 
 <p align="center"><img src="images/scorecard.jpg" alt="A small preview of the scoreboard in Information Overload's Settings, with the option set to On" width="680"></p>
 

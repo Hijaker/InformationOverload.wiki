@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [Did my weapon change actually help?](#did-my-weapon-change-actually-help) |
 | [How do I work out why I keep going down?](#how-do-i-work-out-why-i-keep-going-down) |
 | [Is my group getting better?](#is-my-group-getting-better) |
 | [How do I revisit one character or one fast clear?](#how-do-i-revisit-one-character-or-one-fast-clear) |
+
+</div>
 
 <p align="center"><img src="images/weapons.jpg" alt="Weapons: each weapon with its hits, damage, damage per hit and its damage per hit against every armour type" width="680"></p>
 

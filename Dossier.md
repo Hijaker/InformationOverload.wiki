@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How do I see one character's history?](#how-do-i-see-one-characters-history) |
 | [How do I tell two characters of the same class apart?](#how-do-i-tell-two-characters-of-the-same-class-apart) |
 | [What has this character been using?](#what-has-this-character-been-using) |
 | [What does "In 8 Of 10" mean?](#what-does-in-8-of-10-mean) |
+
+</div>
 
 <p align="center"><img src="images/dossier.jpg" alt="Dossier: one operative's service record, missions won, totals, and what downed them" width="680"></p>
 

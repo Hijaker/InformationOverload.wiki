@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [What streaks are tracked?](#what-streaks-are-tracked) |
 | [Why do two similar streaks show different numbers?](#why-do-two-similar-streaks-show-different-numbers) |
 | [What resets Kills Before Taking A Hit?](#what-resets-kills-before-taking-a-hit) |
 | [Do late joins count toward my streaks?](#do-late-joins-count-toward-my-streaks) |
+
+</div>
 
 <p align="center"><img src="images/streaks.jpg" alt="Streaks: current and best for every streak, from wins in a row to games with no psyker detonations" width="680"></p>
 

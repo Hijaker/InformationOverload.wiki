@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How do I open the scoreboard?](#how-do-i-open-the-scoreboard) |
 | [What does the scoreboard show?](#what-does-the-scoreboard-show) |
 | [Can I change the scoreboard's layout or move it?](#can-i-change-the-scoreboards-layout-or-move-it) |
 | [Can I see my kill streak and downs during a mission?](#can-i-see-my-kill-streak-and-downs-during-a-mission) |
+
+</div>
 
 <p align="center"><img src="images/squad.jpg" alt="The Squad Table scoreboard: one row per operative with damage, kills, downs and deaths, and a bar splitting each operative's kills by enemy type" width="680"></p>
 

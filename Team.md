@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [Which bosses has my team taken down?](#which-bosses-has-my-team-taken-down) |
 | [Who has clutched the most?](#who-has-clutched-the-most) |
 | [What counts as a clutch?](#what-counts-as-a-clutch) |
 | [What does Leave Abuse mean?](#what-does-leave-abuse-mean) |
+
+</div>
 
 <p align="center"><img src="images/team.jpg" alt="Team's Bosses tab: every boss the team has killed, and the rituals stopped" width="680"></p>
 

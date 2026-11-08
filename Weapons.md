@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [Which of my weapons hits hardest?](#which-of-my-weapons-hits-hardest) |
 | [Where did this weapon land its biggest hits?](#where-did-this-weapon-land-its-biggest-hits) |
 | [Which blessings work best on this weapon?](#which-blessings-work-best-on-this-weapon) |
 | [Why does my weapon have no per-hit figures?](#why-does-my-weapon-have-no-per-hit-figures) |
+
+</div>
 
 <p align="center"><img src="images/weapons.jpg" alt="Weapons: each weapon with its hits, damage, damage per hit and its damage per hit against every armour type" width="680"></p>
 

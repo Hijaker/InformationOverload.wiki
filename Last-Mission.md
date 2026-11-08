@@ -1,8 +1,12 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How do I look over the game I just finished?](#how-do-i-look-over-the-game-i-just-finished) |
 | [Is Last Mission different from Match History?](#is-last-mission-different-from-match-history) |
 | [How does my last game compare with older ones?](#how-does-my-last-game-compare-with-older-ones) |
+
+</div>
 
 <p align="center"><img src="images/last.jpg" alt="Last Mission: the damage graph over the mission, the mission details, the operatives and the team damage" width="680"></p>
 

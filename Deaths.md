@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [What keeps downing me?](#what-keeps-downing-me) |
 | [How do I look at one enemy?](#how-do-i-look-at-one-enemy) |
 | [Why is a cause unknown or shared?](#why-is-a-cause-unknown-or-shared) |
 | [How do I stop going down to the same thing?](#how-do-i-stop-going-down-to-the-same-thing) |
+
+</div>
 
 <p align="center"><img src="images/deaths.jpg" alt="Deaths, Grouped: the most lethal enemy, deaths and downs per game, and each enemy group with its downs and deaths" width="680"></p>
 

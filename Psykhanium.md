@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [What does the bench show while I train?](#what-does-the-bench-show-while-i-train) |
 | [How do I test two loadouts against each other?](#how-do-i-test-two-loadouts-against-each-other) |
 | [Why do the DPS numbers disagree?](#why-do-the-dps-numbers-disagree) |
 | [Does training count toward my records?](#does-training-count-toward-my-records) |
+
+</div>
 
 <p align="center"><img src="images/psyk.jpg" alt="The Psykhanium weapon bench during a session: damage per second over the last minute with the best ten seconds marked, this session's damage, hits and best hit beside the same loadout in missions, damage per hit by armour for each melee loadout, and saved sessions to compare" width="680"></p>
 

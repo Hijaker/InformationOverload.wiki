@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How do I find a particular run?](#how-do-i-find-a-particular-run) |
 | [What are my averages, highs and lows?](#what-are-my-averages-highs-and-lows) |
 | [What can I see inside one mission?](#what-can-i-see-inside-one-mission) |
 | [How do I delete a match?](#how-do-i-delete-a-match) |
+
+</div>
 
 <p align="center"><img src="images/history.jpg" alt="Match History's Runs list: date, mission, difficulty, result, class, kills, damage and clear time for each run" width="680"></p>
 

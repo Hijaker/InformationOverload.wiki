@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How do I install it and open it?](#how-do-i-install-it-and-open-it) |
 | [What do I do after my first mission?](#what-do-i-do-after-my-first-mission) |
 | [How do I find my way around the dashboard?](#how-do-i-find-my-way-around-the-dashboard) |
 | [How do I make sure I'm comparing like with like?](#how-do-i-make-sure-im-comparing-like-with-like) |
+
+</div>
 
 <p align="center"><img src="images/overview.jpg" alt="The dashboard's Overview page: games, win rate, win streak, fastest clear, most damage and last mission across the top, then Last Mission, Personal Bests, Classes and Recent Form, with the navigation rail down the left" width="680"></p>
 

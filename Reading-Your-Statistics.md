@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [Is this number mine or the team's?](#is-this-number-mine-or-the-teams) |
 | [Why is my useful damage lower than my damage?](#why-is-my-useful-damage-lower-than-my-damage) |
 | [Why don't hits match my shots, swings or kills?](#why-dont-hits-match-my-shots-swings-or-kills) |
 | [Why is a number missing or only partly counted?](#why-is-a-number-missing-or-only-partly-counted) |
+
+</div>
 
 <p align="center"><img src="images/run-damage.jpg" alt="A mission's Damage tab: damage over the mission, then total, useful damage and overkill" width="680"></p>
 

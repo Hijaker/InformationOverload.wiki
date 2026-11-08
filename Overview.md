@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How am I doing overall?](#how-am-i-doing-overall) |
 | [Where did that record come from?](#where-did-that-record-come-from) |
 | [How do my classes compare?](#how-do-my-classes-compare) |
 | [Why did my best change?](#why-did-my-best-change) |
+
+</div>
 
 <p align="center"><img src="images/overview.jpg" alt="The dashboard's Overview page: games, win rate, win streak, fastest clear, most damage and last mission across the top, then Last Mission, Personal Bests, Classes and Recent Form, with the navigation rail down the left" width="680"></p>
 

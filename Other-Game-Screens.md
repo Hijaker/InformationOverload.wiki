@@ -1,9 +1,13 @@
+<div align="center">
+
 | This page answers |
 |---|
 | [How do I turn the game screen panels on or off?](#how-do-i-turn-the-game-screen-panels-on-or-off) |
 | [What do the character select and social screens add?](#what-do-the-character-select-and-social-screens-add) |
 | [Can the mission board show how I've done on a map?](#can-the-mission-board-show-how-ive-done-on-a-map) |
 | [What does the end screen show me?](#what-does-the-end-screen-show-me) |
+
+</div>
 
 <p align="center"><img src="images/endscreen.jpg" alt="The end screen with Information Overload's four Squad Cards, each showing an operative's damage, share of the squad's damage, kills, downs and deaths" width="680"></p>
 
