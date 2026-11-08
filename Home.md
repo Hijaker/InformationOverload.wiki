@@ -1,5 +1,3 @@
-Start with a question. Each one opens the page that answers it.
-
 New to I/O? Begin at [Getting Started](Getting-Started).
 
 ## During a mission
