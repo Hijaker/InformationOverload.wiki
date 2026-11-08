@@ -5,7 +5,7 @@
 | [Why do the DPS numbers disagree?](#why-do-the-dps-numbers-disagree) |
 | [Does training count toward my records?](#does-training-count-toward-my-records) |
 
-<p align="center"><img src="images/psyk.jpg" alt="The Psykhanium's weapon bench: damage per hit by armour for each weapon, and saved sessions with their damage graphs" width="680"></p>
+<p align="center"><img src="images/psyk.jpg" alt="The Psykhanium weapon bench during a session: damage per second over the last minute with the best ten seconds marked, this session's damage, hits and best hit beside the same loadout in missions, damage per hit by armour for each melee loadout, and saved sessions to compare" width="680"></p>
 
 ## What does the bench show while I train?
 
