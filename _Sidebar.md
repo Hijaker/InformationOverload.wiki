@@ -1,4 +1,4 @@
-**[FAQ](FAQ)**: Every question
+**[FAQ](Home)**: Every question
 
 **During a mission**
 

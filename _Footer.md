@@ -1,1 +1,1 @@
-Information Overload · [Download on Nexus Mods](https://www.nexusmods.com/warhammer40kdarktide/mods/1527) · [Every question](Home) · [IO-API.md](https://github.com/Hijaker/InformationOverload/blob/main/IO-API.md)
+Information Overload · [Download on Nexus Mods](https://www.nexusmods.com/warhammer40kdarktide/mods/1527) · [FAQ](Home) · [IO-API.md](https://github.com/Hijaker/InformationOverload/blob/main/IO-API.md)
