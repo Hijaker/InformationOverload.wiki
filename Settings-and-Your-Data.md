@@ -9,7 +9,7 @@
 
 </div>
 
-<p align="center"><img src="images/scorecard.jpg" alt="A small preview of the scoreboard in Information Overload's Settings, with the option set to On" width="680"></p>
+<p align="center"><img src="images/settings-screens.jpg" alt="Settings › Screens: a preview card for each game screen I/O adds to, Character Select, Squad Social, Mission Board, Scoreboard, Tracker and End Screen, each switched On" width="680"></p>
 
 ## Where is my history saved, and what's in it?
 
