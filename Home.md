@@ -4,7 +4,7 @@ New to I/O? Begin at [Getting Started](Getting-Started).
 
 ### [Scoreboard and Tracker](Scoreboard-and-Tracker)
 
-- [How do I open the scoreboard?](Scoreboard-and-Tracker#how-do-i-open-the-scoreboard) Hold or tap I/O's Key, as you set it, or bind the separate Scoreboard Key. It also opens on the end screen.
+- [How do I open the scoreboard?](Scoreboard-and-Tracker#how-do-i-open-the-scoreboard) Hold or tap TAB or as you set I/O's Key, or bind the separate Scoreboard Key. It can also be opened on the end screen.
 - [What does the scoreboard show?](Scoreboard-and-Tracker#what-does-the-scoreboard-show) Each operative's recorded damage, kills, elites, specials, downs and deaths, kept apart from team totals.
 - [Can I change the scoreboard's layout or move it?](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it) Choose Squad Table, Squad Cards, Strip or Off for missions and end screen; Move and Reset position it.
 - [Can I see my kill streak and downs during a mission?](Scoreboard-and-Tracker#can-i-see-my-kill-streak-and-downs-during-a-mission) Yes, on the Tracker Panel: by the Esc menu, with the held scoreboard, or while awaiting rescue.
