@@ -14,6 +14,8 @@
 
 Open **Trends**. It turns the mission history in your selected scope into graphs and comparisons over time, so you can follow your wins and losses, your recorded damage and kills, your deaths and your clear times from one mission to the next.
 
+On **Win Rate Over Time**, hover a dot to pick out the missions it counts and how many of them were won.
+
 Each tab covers one part of that picture:
 
 | Tab | Use it to |

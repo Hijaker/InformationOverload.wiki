@@ -6,6 +6,7 @@
 | [What do the character select and social screens add?](#what-do-the-character-select-and-social-screens-add) |
 | [Can the mission board show how I've done on a map?](#can-the-mission-board-show-how-ive-done-on-a-map) |
 | [What does the end screen show me?](#what-does-the-end-screen-show-me) |
+| [Can I keep the end screen up longer?](#can-i-keep-the-end-screen-up-longer) |
 
 </div>
 
@@ -64,6 +65,12 @@ The cards in the picture at the top of this page are the scoreboard's **Squad Ca
 **Match Time** comes from the game's end-of-match report. That report can arrive after the mission is first saved, so the displayed Match Time can update once it is received. [Speedrunning](Speedrunning#how-is-match-time-measured) has the full explanation.
 
 </details>
+
+## Can I keep the end screen up longer?
+
+Yes. **Keep The End Screen Up**, on the **End Screen** tab in Settings, keeps the end screen up for up to 10 minutes, or until you press **Continue**. Then a loading screen takes you straight back to the Mourningstar.
+
+At 1 minute, the default, the end screen goes when the game says, as normal. Kept up longer, the mission's server moves on without you, so you come back on your own rather than with your squad.
 
 ### Nearby questions
 

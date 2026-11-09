@@ -5,7 +5,7 @@ New to I/O? Begin at [Getting Started](Getting-Started).
 ### [Scoreboard and Tracker](Scoreboard-and-Tracker)
 
 - [How do I open the scoreboard?](Scoreboard-and-Tracker#how-do-i-open-the-scoreboard) Hold or tap TAB or as you set I/O's Key, or bind the separate Scoreboard Key. It can also be opened on the end screen.
-- [What does the scoreboard show?](Scoreboard-and-Tracker#what-does-the-scoreboard-show) Each operative's recorded damage, kills, elites, specials, downs and deaths, kept apart from team totals.
+- [What does the scoreboard show?](Scoreboard-and-Tracker#what-does-the-scoreboard-show) Two pages: Combat for damage, kills, downs and deaths; Support for revives, saves, time in coherency, blocks and dodges.
 - [Can I change the scoreboard's layout or move it?](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it) Choose Squad Table, Squad Cards, Strip or Off for missions and end screen; Move and Reset position it.
 - [Can I see my kill streak and downs during a mission?](Scoreboard-and-Tracker#can-i-see-my-kill-streak-and-downs-during-a-mission) Yes, on the Tracker Panel: by the Esc menu, with the held scoreboard, or while awaiting rescue.
 
@@ -15,6 +15,7 @@ New to I/O? Begin at [Getting Started](Getting-Started).
 - [What do the character select and social screens add?](Other-Game-Screens#what-do-the-character-select-and-social-screens-add) Service Record and Account Wallet on Character Select; friends' class, level and hover records on Social.
 - [Can the mission board show how I've done on a map?](Other-Game-Screens#can-the-mission-board-show-how-ive-done-on-a-map) Yes. Hover a mission for a Map Briefing, with optional What Downs You Here and Won Here With sections.
 - [What does the end screen show me?](Other-Game-Screens#what-does-the-end-screen-show-me) Match Time and records under the squad, a Mission Debrief on hover, and an optional list of downs and deaths.
+- [Can I keep the end screen up longer?](Other-Game-Screens#can-i-keep-the-end-screen-up-longer) Yes, for up to 10 minutes or until you press Continue, with Keep The End Screen Up.
 
 ## After a mission
 

@@ -24,7 +24,16 @@ The dashboard also opens from chat with `/io` or `/io_dashboard`. See [Getting S
 
 ## What does the scoreboard show?
 
-A view of the whole squad: each operative's recorded damage alongside combat and incident figures such as kills, elites, specials, downs and deaths. It keeps the same distinction between your own figures and the team's that the rest of the dashboard uses.
+A view of the whole squad, on two pages:
+
+- **Combat:** each operative's recorded damage, kills, elites, specials, downs and deaths, with a bar splitting their damage by enemy kind.
+- **Support:** revives, saves, **Time In Coherency**, attacks blocked, attacks dodged, blitzes used and abilities used.
+
+**Time In Coherency** is a percentage of each operative's time alive in the mission. Hover it for the time itself.
+
+To flip between the pages, hold the scoreboard key and left click. Right click while holding it brings up a cursor, so you can hover any figure to see what it counts, and you can still walk. Over the Esc menu and on the end screen, click the board to flip it.
+
+It keeps the same distinction between your own figures and the team's that the rest of the dashboard uses.
 
 A team total is not your total, so check whose figure you are reading. [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams) explains the labels the dashboard uses for this.
 
