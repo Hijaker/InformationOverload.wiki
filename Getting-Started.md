@@ -35,7 +35,7 @@ Then open **Settings › Screens**. It chooses which of the game's own screens s
 
 The navigation rail opens the dashboard's pages, and its names can be pinned open in the settings. Inside a page, tabs and detail selectors narrow the view, the breadcrumb trail shows where you are, and back navigation takes you from a record or mission back to the page you came from.
 
-Many record cards, mission rows and chart points open the mission behind the number. Use those links to check the conditions a result was set in, instead of judging the number on its own.
+Many record cards, mission rows and chart points open the mission behind the number. Use those links to check the exact conditions of a mission a statistic was set in.
 
 ## How do I make sure I'm comparing like with like?
 
