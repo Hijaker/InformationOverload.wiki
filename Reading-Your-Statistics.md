@@ -13,73 +13,73 @@
 
 ## Is this number mine or the team's?
 
-Check the label. A mission can hold your own statistics, the whole team's totals and observations of individual teammates, and labels such as **Your**, **Whole Team**, **One Operative** and **Team Share** tell you whose performance is being shown.
+Check the label. A mission holds your own stats, the whole team's totals and figures for each teammate. Labels such as **Your**, **Whole Team**, **One Operative** and **Team Share** tell you whose they are.
 
-A team's damage total is not your damage total.
+The team's damage isn't your damage.
 
-The same goes for classes. A class breakdown across your teams includes the operatives of that class who played alongside you; it is not automatically a breakdown of your own characters.
+Classes work the same way. A class breakdown across your teams counts everyone who played that class with you, not just your own characters.
 
 ## Why is my useful damage lower than my damage?
 
-Because useful damage leaves out overkill. **Reported damage** is the damage recorded from the game's damage reports, **useful damage** is the part of it accounted for as removing the enemy's remaining health, and **overkill** is the part accounted for beyond that remaining health.
+Because useful damage leaves out overkill. **Reported damage** is what the game reports for each hit. Of that, **useful damage** is the part that took health the enemy still had, and **overkill** is anything past it.
 
-**Example:** an enemy has 100 health left and a hit reports 350 damage. With a current health observation, that hit counts as:
+**Example:** an enemy has 100 health left and your hit reports 350 damage. If the mod saw the enemy's health at the time, that hit counts as:
 
 | Reported damage | Useful damage | Overkill |
 |---|---|---|
 | 350 | 100 | 250 |
 
-So a large finishing hit can be a damage record while contributing less useful damage than its headline number suggests.
+So a big finishing hit can set a damage record while adding much less useful damage than its number suggests.
 
-Read each page's caption to see which measurement it uses. Weapon per-hit comparisons and Match History's combined damage summaries use useful damage, while other views can show reported damage, explicitly including overkill. A record-sized hit and a useful-damage average are different measurements.
+Each page's caption says which one it uses. Match History's damage summaries, your damage in its **Runs** list and **Most Damage In A Mission** use useful damage. Other views show reported damage, overkill included. The per-hit figures in **Weapons** are total damage per hit, with the overkill share beside them. A record-sized hit and a useful-damage average measure different things.
 
 <details><summary>When the split cannot be made (uncertainty)</summary>
 
-The useful/overkill split depends on observed health. Several players can hit the same enemy almost together, so the mod cannot independently prove every intermediate health value.
+The split depends on the enemy's health the mod saw. Several players can hit the same enemy at almost the same moment, so the mod can't always be sure what its health was in between.
 
-Where the split is unavailable, the information can be shown as uncertain, or without an armour split. **Uncertainty** here describes damage the mod could not split; it is not a confidence interval covering every possible measurement error.
+When it can't split the damage, it's shown as uncertain, or without an armour split. **Uncertainty** here just means damage the mod couldn't split. It isn't a margin of error covering every possible mistake.
 
 </details>
 
 <details><summary>Shields</summary>
 
-Shield absorption and boss shields need care: a shield interaction is not automatically enemy health damage. An absorbed hit, missing health information and an ordinary damaging hit should not be treated as interchangeable observations.
+Shields need care. A hit on a shield, including a boss's shield, isn't automatically damage to the enemy's health. Don't treat a blocked hit, a hit with no health reading and a normal damaging hit as the same thing.
 
 </details>
 
 ## Why don't hits match my shots, swings or kills?
 
-Because one attack can produce several hits. It can hit several enemies, a projectile can produce a direct impact and an explosion, and Burning, Bleeding, Soulblaze and Toxin can keep producing damage reports after the original attack. A hit count is therefore not a count of trigger pulls, swings or kills, and it is not a shooting-accuracy percentage.
+Because one attack can land several hits. It can hit several enemies, a projectile can hit directly and then explode, and Burning, Bleeding, Soulblaze and Toxin keep doing damage after the attack itself. So a hit count isn't how many times you fired, swung or killed, and it isn't your accuracy.
 
-Damage-over-time totals are shown separately where they were recorded. They can make a large contribution even when a weapon's direct-hit history is sparse.
+Damage over time is shown on its own where it was recorded. It can add up to a lot even when a weapon has few direct hits.
 
 <details><summary>Tracing a tick back to its source</summary>
 
-Do not assume that every periodic tick can be uniquely traced back to one original shot or one blessing.
+Don't assume every damage-over-time tick can be traced back to one shot or one blessing.
 
 </details>
 
 <details><summary>The order events appear in</summary>
 
-Where chronology is available, it reflects when events were observed. A delayed explosion or burning tick appears when its damage is reported, rather than being moved back to when the attack began.
+Where events are shown in order, they're in the order the mod saw them. A delayed explosion or burn tick shows when its damage landed, not when the attack started.
 
 </details>
 
 ## Why is a number missing or only partly counted?
 
-A dash or **Not Recorded** means a value is unavailable, not that it is zero. Figures on the same page can come from different numbers of missions, and a **partial mission** covers only the part of the run the mod saw.
+A dash or **Not Recorded** means there's no figure, not that it's zero. Figures on the same page can come from different numbers of missions, and a **partial mission** only covers the part of the run the mod saw.
 
-**Coverage.** Totals, averages and percentages can have different coverage. A page may contain 20 missions but only 14 with the information needed for a particular measurement, so read the contributing count where it is shown.
+**Coverage.** Totals, averages and percentages can each cover different missions. A page might hold 20 missions but only 14 that saved what one figure needs, so check the mission count where it's shown.
 
-**Small samples.** Small samples and exceptional encounters can move an average sharply. A short loss, a boss-heavy mission and a long horde fight need not produce comparable damage or per-hit values, even with the same equipment.
+**Small samples.** A few missions, or one unusual fight, can swing an average a lot. A short loss, a boss-heavy mission and a long horde fight won't give comparable damage or per-hit figures, even with the same gear.
 
-**Partial missions.** A loss can still be a full recorded mission. A partial mission instead means the mod observed only part of the run, such as after a late join, a rejoin or an early departure. It describes the play actually observed; it does not estimate what happened before you joined or while you were disconnected.
+**Partial missions.** A loss can still be a full mission. A partial mission is one the mod only saw part of, because you joined late, rejoined or left early. It only covers what you actually played, and doesn't guess at what happened before you joined or while you were disconnected.
 
-**Settings › Counting** controls whether those partial categories contribute to records and streaks. See [Settings and Your Data](Settings-and-Your-Data).
+**Settings › Counting** decides whether those partial missions count towards records and streaks. See [Settings and Your Data](Settings-and-Your-Data).
 
 <details><summary>Reconnects</summary>
 
-Reconnect handling can bring the recorded portions of a mission together. Missing intervals remain missing, and an uninterrupted combat streak should not be assumed to continue through an observation gap.
+When you reconnect, the parts of the mission the mod saw can be joined up. The gap stays missing, so don't assume a streak carried on through it.
 
 </details>
 

@@ -13,33 +13,35 @@
 
 ## How am I doing overall?
 
-Open **Overview**. It is the starting point for your recorded career in the selected scope, putting your mission results, your latest run, your class activity and your headline records on one page, with links on to more detailed pages.
+Open **Overview**. It's the place to start: your results, your latest run, your classes and your headline records on one page, for the mode and patch you've picked, with links to the pages that go deeper.
 
-What Overview brings together:
+It shows:
 
-- Mission results for the selected scope.
-- Your latest run, on the **Last Mission** card. Use it to reopen your latest recorded run (see [Last Mission](Last-Mission)).
-- Class activity, in the class summary (see [How do my classes compare?](#how-do-my-classes-compare)).
-- Headline records, which you can follow to the mission that set them.
-- **All Trends**, which opens [Trends](Trends) to show how your results developed over time.
+- Six tiles across the top: **Games**, **Win Rate**, **Win Streak** with your best, **Fastest Clear**, **Most Damage** and **Last Mission**.
+- The **Last Mission** card, which reopens your latest run (see [Last Mission](Last-Mission)).
+- The **Personal Bests** card, your headline records, each of which opens the mission that set it.
+- The **Classes** card, for how your classes are doing (see [How do my classes compare?](#how-do-my-classes-compare)).
+- **Recent Form**, your last ten missions as wins and losses with your damage in each. It opens [Trends](Trends), to show how your results have gone over time.
 
 ## Where did that record come from?
 
-Follow it. A record on Overview links to its source mission, so you can open the run that set it and see the conditions behind the number.
+Click it. A record on Overview opens the mission that set it, so you can see the conditions behind the number.
 
-For what a saved mission can show once it is open, see [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission). For more than the headline records, see [Records](Records).
+**Personal Bests** holds the **Biggest Single-Target Hit**, **Biggest Melee Cleave**, **Biggest Explosion**, **Most Kills In A Mission**, **Most Damage In A Mission** and **Fastest Clear**. Most Damage counts your useful damage, not overkill. The **Win Streak**, **Fastest Clear** and **Most Damage** tiles open their missions too.
+
+For what an open mission shows, see [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission). For more than the headline records, see [Records](Records).
 
 ## How do my classes compare?
 
-Look at the class summary on Overview. It shows which classes you have played and how their recorded results compare. You can mark a favourite class in Settings.
+Look at the **Classes** card on Overview. It shows each class you've played, with games, win rate and best win streak, and clicking a class opens its page in [Classes](Classes). You can mark a favourite class in Settings.
 
 The favourite class is one of the Display settings (see [Settings and Your Data](Settings-and-Your-Data)). For one class's results, damage records and streaks in full, see [Classes](Classes).
 
 ## Why did my best change?
 
-Most likely the scope changed. Overview works within the mode and patch you have selected, and changing either one can change which result qualifies as a best.
+Most likely your filters changed. Overview uses the mode and patch you've picked, across every difficulty, and changing either one can change which result counts as a best.
 
-Keep the selected mode and patch in mind when reading any best on this page. How to set the scope before comparing is covered under [How do I make sure I'm comparing like with like?](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like)
+Keep the mode and patch in mind when reading any best on this page. How to set them before comparing is under [How do I make sure I'm comparing like with like?](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like)
 
 ### Nearby questions
 

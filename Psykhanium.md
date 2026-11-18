@@ -13,51 +13,51 @@
 
 ## What does the bench show while I train?
 
-In the Psykhanium, I/O runs a separate weapon bench for repeatable training sessions. It currently focuses on the **melee slot**, showing the operative, weapon, blessings and perks where available.
+In the Psykhanium, I/O gives you a weapon bench, so you can test a weapon in training sessions you can repeat. For now it covers your **melee slot**, and shows the operative, weapon, blessings and perks where it can.
 
-The live view includes damage, hits, damage per hit, best hit and a damage-per-second graph. It also compares the available per-armour results with your recorded mission averages for the same loadout or weapon.
+While you train, it shows damage, hits, damage per hit, best hit, last hit and a damage-per-second graph of the last 60 seconds, with **Now**, **Last 10 Seconds**, **Best 10 Seconds** and **While Hitting** above it. It also sets your results by armour, where it has them, against your mission averages for the same loadout, under **Same Loadout In Missions**. If you haven't taken that loadout on a mission, it uses the same weapon instead, under **Same Weapon In Missions**.
 
-Outside the Psykhanium, the **Psykhanium** page lets you revisit the sessions you saved.
+Outside the Psykhanium, the **Psykhanium** page lets you look back at the sessions you saved.
 
 ## How do I test two loadouts against each other?
 
-Record a session with each loadout, save both, then compare them. Keep the targets and your attack pattern the same both times, so the loadout is the main thing that changes.
+Record a session with each loadout, save both, then compare them. Hit the same targets the same way both times, so the loadout is the main thing that changes.
 
-1. Equip the first loadout and attack the training targets under consistent conditions.
-2. Once the session has enough recorded hits, choose **Save Session**. Saving keeps it and starts a new session.
-3. Equip the second loadout and repeat the same attack pattern and targets.
-4. Select two sessions in **Saved Sessions** and open their comparison.
+1. Equip the first loadout and attack the training targets the same way throughout.
+2. Once the session has enough hits, click **Save Session**. Saving keeps it and starts a new session.
+3. Equip the second loadout and attack the same targets the same way.
+4. Pick two sessions in **Saved Sessions** and open their comparison.
 
-The comparison shows session duration, damage, hits, damage per hit, **DPS While Hitting**, **Best 10 Seconds**, best hit and per-armour differences. Session A and Session B have separate traces on the same timeline.
+The comparison shows how long each session ran, damage, hits, damage per hit, **DPS While Hitting**, **Best 10 Seconds**, best hit and the differences by armour. Session A and Session B each get their own line on the same timeline.
 
 **Managing sessions:**
 
-- Saving requires at least five recorded hits.
-- **Reset Session** clears the session in progress and keeps your saved sessions.
-- Saved sessions can be deleted through the bench's deletion controls.
+- You need at least five hits to save.
+- **Reset Session** clears the session you're on and keeps your saved ones.
+- **Delete** in **Saved Sessions** lets you pick sessions and delete them, after asking you to confirm.
 
 <details><summary>What a comparison can't prove</summary>
 
-A comparison is only as controlled as the sessions you create. Different targets, armour, attack patterns or buffs can produce a difference even if a blessing change contributed nothing.
+A comparison is only as fair as the sessions you record. Different targets, armour, attack patterns or buffs can make a difference even if a blessing change did nothing.
 
 </details>
 
 ## Why do the DPS numbers disagree?
 
-They measure over different windows. The live display, saved-session comparisons and **Best 10 Seconds** each use their own, so only compare figures with matching labels.
+They measure over different lengths of time. The live display, saved-session comparisons and **Best 10 Seconds** each use their own, so only compare numbers with the same label.
 
 - **Live DPS display:** a two-second window.
 - **Comparisons between saved sessions:** a six-second window.
-- **Best 10 Seconds:** a fixed ten-second window of reported damage, excluding shields. It never spans a reconnect.
-- **DPS While Hitting** is a different measurement from all of these.
+- **Best 10 Seconds:** a fixed ten-second window of reported damage, not counting shields. It never runs across a reconnect.
+- **DPS While Hitting** measures something else again.
 
 What counts as reported damage is explained in [Reading Your Statistics](Reading-Your-Statistics).
 
 ## Does training count toward my records?
 
-No. Training observations are kept separate from ordinary mission records and streaks.
+No. Training is kept apart from your normal mission records and streaks.
 
-If you would rather the Psykhanium was not tracked at all, tracking there can be switched off in **Mod Options**. Sessions you do save are kept with the rest of I/O's local data.
+If you'd rather the Psykhanium wasn't tracked at all, you can switch tracking there off in **Mod Options**. Sessions you do save are kept with the rest of I/O's data on your PC.
 
 ### Nearby questions
 

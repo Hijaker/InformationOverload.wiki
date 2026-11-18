@@ -13,54 +13,68 @@
 
 ## How do I open the scoreboard?
 
-Press **I/O's Key** during a mission. You choose whether holding or tapping it shows the scoreboard or opens Information Overload, or you can bind the separate **Scoreboard Key** so the scoreboard has a key of its own. The scoreboard can also be opened on the end screen.
+During a mission, press **I/O's Key**, which is Tab unless you change it. You choose whether holding or tapping it shows the scoreboard or opens Information Overload. Or bind the separate **Scoreboard Key** to give the scoreboard a key of its own. You can open the scoreboard on the end screen too.
 
-The scoreboard is optional. Both keys are bound in **Mod Options**, and there are two ways to set them up:
+The scoreboard is optional. Both keys are bound in **Mod Options**, where **I/O's Key** is listed as **Open Information Overload**. There are two ways to set them up:
 
-- **I/O's Key alone:** set whether holding or tapping it shows the scoreboard or opens Information Overload.
+- **I/O's Key alone:** on the **Scoreboard** tab in Settings, set **I/O's Key In Missions** to **Hold For Scoreboard, Tap For I/O**, **Tap For Scoreboard, Hold For I/O**, **Hold For Scoreboard Only** or **Tap For Scoreboard Only**.
 - **A key each:** bind the **Scoreboard Key** as well. The scoreboard then has its own key, and **I/O's Key** opens the dashboard.
 
-The dashboard also opens from chat with `/io` or `/io_dashboard`. See [Getting Started](Getting-Started#how-do-i-install-it-and-open-it).
+You can also open the dashboard by typing `/io` or `/io_dashboard` in chat. See [Getting Started](Getting-Started#how-do-i-install-it-and-open-it).
 
 ## What does the scoreboard show?
 
-A view of the whole squad, on two pages:
+The scoreboard shows your whole squad at a glance, over two pages:
 
-- **Combat:** each operative's recorded damage, kills, elites, specials, downs and deaths, with a bar splitting their damage by enemy kind.
-- **Support:** revives, saves, **Time In Coherency**, attacks blocked, attacks dodged, blitzes used and abilities used.
+- **Combat:** each operative's damage, kills, elites, specials, downs and deaths. **Extra Stats**, on by default, adds boss damage, weakspots hit, critical hits and kills by kind (**Horde**, **Elites**, **Specials** and **Bosses**) to the **Squad Table** and **Squad Cards**. On the **Squad Table**, a bar along each row splits that operative's kills by enemy kind.
+- **Support:** revives, saves, **Time In Coherency**, attacks blocked, attacks dodged, blitzes used and abilities used. The **Squad Table** and **Squad Cards** only have this page with **Extra Stats** on.
 
-**Time In Coherency** is a percentage of each operative's time alive in the mission. Hover it for the time itself.
+**Time In Coherency** is a percentage of the time each operative was alive in the mission. On the **Squad Table** and **Strip**, hover it to see the actual time.
 
-To flip between the pages, hold the scoreboard key and left click. Right click while holding it brings up a cursor, so you can hover any figure to see what it counts, and you can still walk. Over the Esc menu and on the end screen, click the board to flip it.
+To flip between the pages, hold the scoreboard key and left click. Right click while holding it to bring up a cursor, then hover any figure to see what it counts. You can still walk while you do. On **Squad Cards**, only **Downs** and **Deaths** (when and what) and **Revives** (who) show anything when hovered. On the end screen, click the board to flip it.
 
-It keeps the same distinction between your own figures and the team's that the rest of the dashboard uses.
+Like the rest of the dashboard, it keeps your own figures apart from the team's.
 
-A team total is not your total, so check whose figure you are reading. [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams) explains the labels the dashboard uses for this.
+The team's total isn't yours, so check whose figure you're reading. [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams) explains the labels that tell them apart.
 
 ## Can I change the scoreboard's layout or move it?
 
-Yes. The layouts are **Squad Table**, **Squad Cards**, **Strip** and **Off**, with a separate choice for missions and for the end screen. The **Move** and **Reset** controls let you position the panels.
+Yes. Pick from **Squad Table**, **Squad Cards**, **Strip** and **Off**, with a separate choice for missions and for the end screen. The **Move** and **Reset** buttons let you place the panels.
 
-- **Squad Table** is the layout in the picture at the top of this page.
-- **Squad Cards** is the layout in the end screen picture on [Other Game Screens](Other-Game-Screens).
-- **Off** leaves the scoreboard out.
+- **Squad Table** is the one in the picture at the top of this page.
+- **Off** hides the scoreboard.
 
-Because missions and the end screen have their own choices, you can use one layout while you play and a different one, or **Off**, when the mission ends.
+Because missions and the end screen each have their own choice, **Scoreboard In Missions** and **Scoreboard On The End Screen**, you can use one layout while you play and another, or **Off**, when the mission ends. Both start on **Squad Cards**.
+
+**Move**, beside each position in Settings, shows a box the size of the panel, so you can see exactly where it'll sit.
+
+**Remove Game's Scoreboard**, on by default, hides the game's own end-of-mission scoreboard and its prompt while I/O's scoreboard is on.
 
 ## Can I see my kill streak and downs during a mission?
 
-Yes, on the **Tracker Panel**, which shows Match Time, your kill streak, downs and kills. Depending on your settings, it appears alongside the Esc menu, with the held scoreboard, or while you wait to be rescued.
+Yes, on the **Tracker Panel**. It shows your mission time, kill streaks, downs and kills. Depending on your settings, it shows beside the Esc menu, with the held scoreboard, while you wait to be rescued, or on the end screen.
 
-<p align="center"><img src="images/tracker.jpg" alt="The Tracker Panel: the map and difficulty, a time field, two kill streaks with their bests, downs and deaths with the last cause, and kills split by type" width="680"></p>
+<p align="center"><img src="images/tracker.jpg" alt="The Tracker Panel: the map and difficulty, the mission time, kills against the best here split by type, two kill streaks with their bests, and downs and deaths" width="680"></p>
 
-The **Match Time** display is turned on from **Settings › Display**.
+Kills come first, with your best on that map and difficulty beside them and a bar of what kinds of enemy you killed. Once you pass your old best, it reads **Old Best**, in gold. The clock has a bar filling towards your best clear, with the time left to beat it underneath. Ranged Horde shows in steel blue, so you can tell it from Melee Horde's green.
+
+Its settings are on the **Tracker** tab:
+
+- **Tracker Panel**, on by default, shows it beside the Esc menu. There it matches the menu, 370 tall and 1010 wide.
+- **Tracker Panel On Held** adds it to the scoreboard's key.
+- **While Dead** shows it while you wait to be rescued.
+- **On The End Screen** shows it above the squad, as wide as the squad, when you hold the key on the end screen. If you have no Match Time best for that map, it uses your mission-clock best clear instead.
+- **Tracker Panel Position** and **Tracker Panel Position In The Esc Menu** each have **Move** and **Reset**.
+- **Tracker Panel Size On Overlay** sets its size, from 50% to 120%, while the held overlay is open. It starts at the size that fits in the corner above Penances, and **Reset** puts it back.
+
+To see a mission clock in the top left of the screen while you play, turn on **Mission Timer** in **Settings › Display**.
 
 <details><summary>The two kill streaks in the picture</summary>
 
-The kill streak in the picture shows the two kill-survival measurements recorded for each mission:
+The panel shows the two kill streaks saved for each mission:
 
-- **Kills Before Taking A Hit** resets on observed incoming damage, including a hit to Toughness alone. Blocks and dodges do not reset it.
-- **Kills Before Losing Health** tracks the separate health-loss condition.
+- **Kills Before Taking A Hit** resets when you take any damage, even a hit that only takes Toughness. Blocks and dodges don't reset it.
+- **Kills Before Losing Health** resets when you lose health instead.
 
 Neither is the same as the **Kills Without A Down** streak. See [Streaks](Streaks#what-resets-kills-before-taking-a-hit).
 
@@ -68,7 +82,7 @@ Neither is the same as the **Kills Without A Down** streak. See [Streaks](Streak
 
 <details><summary>Match Time in your saved records</summary>
 
-Saved clear-time comparisons use **Match Time** from the game's end-of-match report. That report can arrive after the mission is first saved, so a displayed Match Time can update once it comes in. [Speedrunning](Speedrunning#how-is-match-time-measured) explains how Match Time is measured and why it can differ from the in-game clock.
+Saved clear times use **Match Time** from the game's end-of-match report. That report can arrive after the mission is first saved, so the Match Time shown can change once it comes in. [Speedrunning](Speedrunning#how-is-match-time-measured) explains how Match Time is measured and why it can differ from the in-game clock.
 
 </details>
 

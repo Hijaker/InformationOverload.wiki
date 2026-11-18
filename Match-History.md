@@ -13,87 +13,103 @@
 
 ## How do I find a particular run?
 
-Use the **Runs** tab, and sort or filter it until the run you want is in view. Match History is your mission-by-mission record and the starting point for detailed comparisons; it has two tabs, **Runs** for the list and **All** for a summary of it.
+Match History is every mission you've played, one row each. The **Runs** tab is the list, and the **All** tab sums it up.
 
-Each row in **Runs** shows:
+Each row shows:
 
-- date and match number
-- map, difficulty and result
-- class
-- your kills and your damage
-- **Match Time** (see [How is Match Time measured?](Speedrunning#how-is-match-time-measured))
+- the date and match number
+- the map, difficulty and whether you won
+- your class
+- your kills and useful damage
+- **Time**, how long the clear took. A loss, or a win with no time saved, shows a dash (see [How is Match Time measured?](Speedrunning#how-is-match-time-measured))
 
-Partial missions are labelled. A partial mission is one the mod observed only part of, such as a late join, rejoin or early departure (see [Why is a number missing or only partly counted?](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted)).
+A mission you only saw part of, such as one you joined late, rejoined or left early, is labelled as partial (see [Why is a number missing or only partly counted?](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted)).
 
-**Sort** the list to find recent missions, older runs, high-damage games, high-kill games or fast clears.
+**Sort** the list to bring up your newest runs, oldest runs, biggest damage, most kills or fastest clears.
 
-**Filter** to narrow the list by outcome, date, your class, team composition, particular teammates, map and run type. Havoc also offers modifier filtering. Three filters are useful when comparing a recurring group or a specific team composition:
+**Filter** it by **Result**, **Date**, **Your Class**, **Team Had**, **Played With (All Of)** and **Maps**. Havoc adds **Modifiers (All Of)** and **Enemy Type**. The **Mode**, **Difficulty** and **Patch** choices at the top of the page narrow it first.
 
-- **Team Had (Class)**
-- **Played With (Specific Player)**
-- **Modifiers**
+- **Team Had** picks the classes your teammates played.
+- **Played With (All Of)** picks the players you were with.
+- **Modifiers (All Of)** picks Havoc modifiers.
 
-**Example:** filter to Zealot, one map and victories to compare your successful runs without mixing in another class or unrelated missions. Then add a particular teammate to see your results together.
+**Example:** filter to Zealot, one map and wins to see just your Zealot clears of that map. Then add a teammate to see how you do together.
 
 ## What are my averages, highs and lows?
 
-Open the **All** tab. It summarizes the missions matching your filters, and its measurement selector switches between averages and per-mission minimums or maximums, so you don't have to inspect every row.
+Open the **All** tab. It sums up every mission your filters let through, and the **Statistic** choice switches it between **Average**, **Max** and **Min**.
 
-The summaries cover:
+It covers:
 
-- games and results
-- useful team and personal damage
-- class contributions
-- armour breakdowns
-- kill information
-- defensive statistics
-- friendly-fire information
+- games played and won
+- useful damage, yours and the team's
+- each class's share
+- damage by armour
+- kills by enemy type (**Trash Enemies**, **Elites**, **Specials** and **Bosses**), split into melee and ranged where enemies have fixed roles
+- your defence
+- friendly fire
 
-The combined damage summaries here use useful damage, the part of each hit that removed remaining enemy health, rather than reported damage including overkill (see [Why is my useful damage lower than my damage?](Reading-Your-Statistics#why-is-my-useful-damage-lower-than-my-damage)).
+Damage here is useful damage, the part of each hit that actually took health off the enemy, not counting overkill (see [Why is my useful damage lower than my damage?](Reading-Your-Statistics#why-is-my-useful-damage-lower-than-my-damage)).
 
-A **personal-class selector** separates your own results on one class from all recorded operatives of that class in your teams.
+**Your Class** narrows every card to the missions you played on that class. The class breakdown under **Team Damage** is different: it covers everyone in your teams who played each class, not just you.
 
-Source links open the run responsible for an individual minimum or maximum.
+Click the link beside a high or low to open the mission it came from.
 
-**Example:** use average useful damage to describe your typical observed contribution, then maximum useful damage to find an exceptional run. Check the source mission before treating the maximum as representative.
+**Example:** your average useful damage is what a normal game looks like for you. Your max is your best game, so open it to check it wasn't a one-off.
 
 <details><summary>Why the highs don't all come from one game</summary>
 
-Minimum and maximum figures are selected separately for each measurement. The highest team damage, the highest share for one class and the highest number of pickups need not come from the same mission. Use each figure's source link to see which run it came from.
+Each high and low is picked on its own. Your most team damage, a class's biggest share and your most pickups can all come from different missions. The link beside each one shows which.
 
 </details>
 
-<details><summary>Which missions count towards minimums and maximums</summary>
+<details><summary>Which missions count towards highs and lows</summary>
 
-Minimum and maximum comparisons use completed mission results, including defeats, rather than early-leave records. The sample also depends on the filters you have selected and on which missions saved the measurement in question.
+Highs and lows come from missions that finished, wins and losses both, not from ones you left early. They also depend on your filters and on which missions saved that figure.
+
+They're worked out in the Mourningstar the first time. Until then the tab shows **Preparing Saved Matches**.
 
 </details>
 
 ## What can I see inside one mission?
 
-Open a run from the list. It has up to five tabs, **Overview**, **Damage**, **Friendly Fire**, **Deaths** and **Attacks**, and each one appears when the saved information for it is available. The mission also shows its roster, classes, difficulty and modifiers.
+Click a run to open it. It has up to seven tabs, **Overview**, **End Screen**, **Build**, **Damage**, **Friendly Fire**, **Deaths** and **Attacks**. A tab only shows when the mission saved what it needs. The top of the page shows the squad, their classes, the difficulty and any modifiers.
 
-- **Overview:** mission context, result, **Match Time**, squad, useful-damage shares and armour breakdown, together with recorded kill-survival streaks.
-- **Damage:** whole-team or individual-operative damage, useful damage, overkill and uncertainty. Categories include melee, ranged and damage over time, with recorded periodic effects such as Bleed, Burn, Soulblaze and Toxin shown separately.
-- **Friendly Fire:** recorded damage and incidents between operatives, including who affected whom where attribution is available.
-- **Deaths:** recorded downs, deaths and pickups, including enemy or incident causes and teammate interactions where known.
-- **Attacks:** an operative's kill categories and largest recorded attacks, with weapon, enemy, armour or cleave details when saved.
+- **Overview:** a graph of the team's damage across the mission, then the result, **Clear Time**, the squad, everyone's damage and share, damage by armour, pickups, downs and kill streaks. A teammate who isn't a Steam friend has a **Track** button (see [Friends](Friends#how-do-i-add-someone-who-isnt-a-steam-friend)).
+- **End Screen:** each mission's End Screen, just as it looked when the mission ended. Click a teammate's card to see theirs. Missions from before Minute By Minute was added show downs and deaths on two lanes instead.
+- **Build:** the weapons, blessings, curios and talent tree of whichever operative you pick, and what their talents did where it was recorded.
+- **Damage:** damage for the whole team or one operative, split into melee, ranged and damage over time, with Bleed, Burn, Soulblaze and Toxin shown on their own. It also shows overkill, and any damage the mod couldn't split.
+- **Friendly Fire:** who hurt who, and how much.
+- **Deaths:** every down, death and pickup, with what caused it and who helped where it's known.
+- **Attacks:** an operative's kills by type (**Melee Horde**, **Ranged Horde**, **Elites**, **Specials** and **Bosses**) and their biggest attacks: **Biggest Single-Target Hit**, **Biggest Melee Cleave** and **Biggest Single Explosion (One Target)**, with the weapon, enemy and armour where saved.
 
-[Last Mission](Last-Mission) opens your newest run in these same views.
+[Last Mission](Last-Mission) opens your newest run the same way.
+
+<details><summary>Explosions and the biggest single-target hit</summary>
+
+An explosion only counts as your biggest explosion, never also as your **Biggest Single-Target Hit**. Some older missions saved their biggest explosion as both. Those now show no single-target hit rather than the explosion twice.
+
+</details>
+
+<details><summary>Setting a time on a Havoc 40 win</summary>
+
+A Havoc 40 win you didn't play from the start has no time of its own. Its page has a **Set Mission Time** button, then **Change Mission Time**, so you can type it in yourself. See [Speedrunning](Speedrunning#why-didnt-my-run-set-a-record).
+
+</details>
 
 <details><summary>Useful damage, overkill and uncertainty</summary>
 
-Useful damage is the part of a hit accounted for as removing the enemy's remaining health; overkill is the part beyond it. Uncertainty is damage the mod could not split between the two. The full explanation, with a worked example, is under [Why is my useful damage lower than my damage?](Reading-Your-Statistics#why-is-my-useful-damage-lower-than-my-damage)
+Useful damage is the part of a hit that took the enemy's last health. Overkill is anything past that. Uncertainty is damage the mod couldn't split between the two. There's a worked example under [Why is my useful damage lower than my damage?](Reading-Your-Statistics#why-is-my-useful-damage-lower-than-my-damage)
 
 </details>
 
 ## How do I delete a match?
 
-Open the mission and choose **Delete Match**. It removes that mission and recounts your records and streaks from the history that is left. This is permanent.
+Open the mission and click **Delete Match**. It removes that mission for good and recounts your records and streaks without it.
 
-<details><summary>Deleting a match is not resetting or deleting backups</summary>
+<details><summary>Deleting a match isn't a reset</summary>
 
-**Delete Match** removes one mission. Resetting your statistics and deleting backups are separate actions under **Settings › Data**; see [Settings and Your Data](Settings-and-Your-Data) before using either.
+**Delete Match** only removes one mission. Resetting your stats and deleting backups are separate, under **Settings › Data**. Read [Settings and Your Data](Settings-and-Your-Data) before using either.
 
 </details>
 

@@ -5,72 +5,111 @@
 | [How do I turn the game screen panels on or off?](#how-do-i-turn-the-game-screen-panels-on-or-off) |
 | [What do the character select and social screens add?](#what-do-the-character-select-and-social-screens-add) |
 | [Can the mission board show how I've done on a map?](#can-the-mission-board-show-how-ive-done-on-a-map) |
+| [What does the Havoc Board add?](#what-does-the-havoc-board-add) |
 | [What does the end screen show me?](#what-does-the-end-screen-show-me) |
 | [Can I keep the end screen up longer?](#can-i-keep-the-end-screen-up-longer) |
 
 </div>
 
-<p align="center"><img src="images/endscreen.jpg" alt="The end screen with Information Overload's four Squad Cards, each showing an operative's damage, share of the squad's damage, kills, downs and deaths" width="680"></p>
+<p align="center"><img src="images/endscreen.jpg" alt="The end screen with Information Overload's Mission Debrief open: your kills and damage by armour against your average, Minute By Minute bars of damage and kills, and the four operatives' plates" width="820"></p>
 
 ## How do I turn the game screen panels on or off?
 
-Open **Settings › Screens** and switch each screen's addition on or off independently. They all come enabled by default, so have a look in case there are some you would rather not see. Enabling one also gives it its own settings tab, so you can keep only the elements you want.
+Information Overload adds panels to some of the game's own screens, and you pick which in **Settings › Screens**. Click a screen's card to switch it on or off. The cards are in the order you meet them: Main Menu and Mourningstar across the top, and the three Mission screens across the bottom. Hover a card to see what it adds. They're all on to start with, so have a look in case there are some you'd rather not see. Turning one on also gives it its own settings tab, where you can keep just the parts you want.
 
 The screens Information Overload can add to:
 
-- **Character Select:** the **Service Record** and **Account Wallet**.
-- **Squad Social:** friends' class and level, missions together, and hover records.
+- **Character Select:** the **Service Record**, the **News Bar** and the **Account Wallet**.
+- **Squad Social:** friends' class and level, missions together, and records when you hover.
 - **Mission Board:** the **Map Briefing**.
-- **End Screen:** Match Time, records and the **Mission Debrief**.
+- **Havoc Board:** your Strike Team's Havoc Assignments in one place.
+- **Scoreboard** and **Tracker:** see [Scoreboard and Tracker](Scoreboard-and-Tracker).
+- **End Screen:** your clear time, records and the **Mission Debrief**.
 
 <details><summary>Turning a panel off doesn't stop recording</summary>
 
-Turning off a screen panel changes what is displayed. It is not a general switch that stops mission recording. See [Settings and Your Data](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording).
+Turning off a screen panel only changes what you see. It doesn't stop missions being recorded. See [Settings and Your Data](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording).
 
 </details>
 
 ## What do the character select and social screens add?
 
-On **Character Select**, the **Service Record** shows the chosen operative's recorded results, kills and damage, and **Account Wallet** shows the account's currencies beside **Start**. On **Squad Social**, you see your friends' class and level as last observed, your missions together, and records when you hover over someone.
+On **Character Select**, the **Service Record** shows the chosen operative's results, kills and damage, and the game's own **Account Wallet** moves down beside **Start**. On **Squad Social**, you see each friend's class and level from when you last saw them, your missions together, and records when you hover over someone.
 
 ### Character Select
 
-- **Service Record:** the chosen operative's recorded results, kills and damage. Optional sections show their most-used weapons and their recurring down and grab causes.
-- **Account Wallet:** the account's currencies, beside **Start**.
+<p align="center"><img src="images/charselect.jpg" alt="Character Select: the Service Record for Havoc with missions won, kills, damage, the weapons taken most and what downs them, and the Account Wallet beside Start" width="680"></p>
+
+- **Service Record:** the chosen operative's missions won, kills and damage, one mode at a time. The optional **Weapons Taken Most** and **What Downs Them** sections show the weapons they use most and what downs and grabs them most.
+- **News Bar:** I/O hides the game's news panel while the **Service Record** is on. The **News Bar** puts a remade one in its place. Turn it off and there's no news at all.
+- **Account Wallet:** your account's currencies, moved down beside **Start** while the screen is on. It has no switch of its own.
 
 ### Squad Social
 
-- The last observed class and level of each friend.
-- Missions you have played together.
-- Hover records, for yourself or a strike-team member.
+- Each friend's class and level, as last seen.
+- Missions you've played together.
+- Hover records: hover yourself in the Strike Team for **Your Record On This Operative**, or a teammate for your record together, **In Your Strike Team**.
 
 For your full history with one friend, see [Friends](Friends#how-have-i-done-playing-with-a-friend).
 
 ## Can the mission board show how I've done on a map?
 
-Yes. Hovering a mission can show a **Map Briefing** with your record on that map. The optional **What Downs You Here** and **Won Here With** sections help you connect the mission you are choosing with your previous experience there.
+Yes. Hover a mission to see a **Map Briefing** with your record on that map. The briefing has no switch of its own; it's on whenever the **Mission Board** screen is. The optional **What Downs You Here** and **Won Here With** sections add what's downed you on that map and who you've won it with, so you know what you're picking.
 
 For what downs you across all maps, see [Deaths](Deaths#what-keeps-downing-me). For your fastest clear on a map, see [Speedrunning](Speedrunning#whats-my-fastest-time-on-a-map).
 
+## What does the Havoc Board add?
+
+<p align="center"><img src="images/havoc.jpg" alt="Havoc Board: the Strike Team's four Assignments across the top with their votes, your record on the shown map, its modifiers, the Briefing tab and the latest runs along the bottom" width="680"></p>
+
+The **Havoc Board** is a remade Havoc screen. It shares your Havoc Assignment and votes with anyone in your Strike Team running I/O, and shows you theirs, each with your own record on its map.
+
+- Vote for each shared Assignment you'd like to play. Each tile shows who's voted for it.
+- If a teammate lets others start their Assignment and has voted for it themselves, press **Play** on it to start the mission vote.
+- When a start is blocked, the board says who's blocking it and why, such as a teammate who's still loading or has Rewards to claim.
+- A tile's post button sends its Assignment and modifiers to the Strike Team chat.
+
+Its tab in Settings has three switches. The first two are on to start with, and Auto-Claim Weekly Rewards is off until you turn it on. All three stop while the Havoc screen is off in Settings › Screens:
+
+- **Havoc Board** shares your Assignment and votes, and shows you theirs.
+- **Let Teammates Start Your Assignment** lets teammates on the board start the mission vote on your Assignment once you've voted for it yourself.
+- **Auto-Claim Weekly Rewards** claims your Havoc weekly reward cache for you when you get to the Mourningstar.
+
+The last two only work while the **Havoc Board** switch is on.
+
 ## What does the end screen show me?
 
-Match Time and records, beneath the squad. Hover for a **Mission Debrief** covering the mission's recorded kills, damage and records, with comparisons to other runs. An optional down and death section lists the squad's incidents in the order they were recorded.
+Your clear time and any records you set, under the squad. Hover them for the **Mission Debrief**, a card about the whole mission, and click to keep it open. **Back** or Esc closes it, and **Full History** opens the mission in the dashboard.
 
-You can also hide the mission-rating thumbs. Hiding them does not submit a rating for you.
+The card shows:
 
-The cards in the picture at the top of this page are the scoreboard's **Squad Cards** layout. The scoreboard can also be opened on the end screen, with a layout choice of its own there. See [Scoreboard and Tracker](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it).
+- The squad as plates along the bottom, yours first, each with the operative's name and class. Click a teammate's plate to see their card, set against the squad average.
+- The operative's weapons, kills by enemy type, and useful damage by armour.
+- **Against Your Average:** Damage, Damage Per Min, Kills, Kills Per Min, Boss Damage, Downs, Deaths and Disabled, compared with your earlier missions at that difficulty.
+- **New Records**, and where there's room, the **Biggest Hits**: single target, melee cleave and explosion. An explosion only counts as an explosion, never also as the biggest single-target hit.
+- **Minute By Minute:** a bar for each minute of the mission, showing useful damage and kills Per Minute, with each down and death marked when it happened.
+
+The **End Screen** tab in Settings turns **Mission Time And Records**, the **Mission Debrief** and **Minute By Minute** on or off. With **Minute By Minute** off, downs and deaths show on two lanes in the card instead.
+
+**Hide Mission Rating** hides the thumbs asking you to rate the mission. It's on to start with. Hiding them doesn't send a rating for you.
+
+You can also open the scoreboard on the end screen, where it has its own layout choice. See [Scoreboard and Tracker](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it).
 
 <details><summary>Why Match Time can change after the mission</summary>
 
-**Match Time** comes from the game's end-of-match report. That report can arrive after the mission is first saved, so the displayed Match Time can update once it is received. [Speedrunning](Speedrunning#how-is-match-time-measured) has the full explanation.
+**Match Time** comes from the game's end-of-match report. That report can arrive after the mission is first saved, so Match Time can change once it comes in. [Speedrunning](Speedrunning#how-is-match-time-measured) explains it in full.
+
+The two clocks are never compared with each other. The one exception is **Fastest Clear**: when a clear has Match Time but your earlier clears of that map only have the mission clock, it's compared by its own mission clock instead.
 
 </details>
 
 ## Can I keep the end screen up longer?
 
-Yes. **Keep The End Screen Up**, on the **End Screen** tab in Settings, keeps the end screen up for up to 10 minutes, or until you press **Continue**. Then a loading screen takes you straight back to the Mourningstar.
+Yes. **Prolong End Screen**, on the **End Screen** tab in Settings, keeps the end screen up for up to 10 minutes, or until you press **Continue**. Set it to 0 and it stays until you press **Continue**. After that, a loading screen takes you straight back to the Mourningstar.
 
-At 1 minute, the default, the end screen goes when the game says, as normal. Kept up longer, the mission's server moves on without you, so you come back on your own rather than with your squad.
+At 1 minute, the default, the end screen closes when the game says, as normal. If you keep it up longer, the mission's server moves on without you, so you go back on your own, not with your squad.
+
+Voting to merge Strike Teams closes the end screen at the game's own minute, whatever the setting, so you carry on with the new Strike Team. Once the server has moved on, the merge vote has nothing left to do and fades away.
 
 ### Nearby questions
 

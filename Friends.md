@@ -12,23 +12,23 @@
 
 ## How have I done playing with a friend?
 
-Open **Friends**. It brings together your Steam friends and the players you choose to track. For each of them it shows your missions and wins together, class results, clutch records and the enemies responsible for their downs.
+Open **Friends**. It lists your Steam friends and anyone you've chosen to track. For each one it shows your missions and wins together, class results, clutches and which enemies down them.
 
 ## How do I add someone who isn't a Steam friend?
 
-Track them. Open a saved mission and choose **Track** next to their name.
+Track them. Open a saved mission and click **Track** next to their name.
 
-You can also manage tracked players in **Settings › Tracked Players**, where you can select from recent teammates. Steam friends are identified separately from tracked players.
+You can also manage who you track in **Settings › Tracked Players**, where you can pick from recent teammates. Steam friends and tracked players are kept apart.
 
-The tracking option in **Settings › Counting** controls whether statistics are kept for manually tracked players alongside Steam friends.
+The tracking switch in **Settings › Counting** decides whether stats are kept for players you track as well as Steam friends.
 
 You can open a saved mission from [Match History](Match-History).
 
 ## How many games does Most Successful Class need?
 
-Five. The **Most Successful Class** comparison needs at least five missions with that player on the class.
+Five. A class only counts for **Most Successful Class** once that player has played at least five missions on it.
 
-A class they have played with you fewer than five times does not qualify for the comparison yet.
+A class they've played with you fewer than five times doesn't count yet.
 
 ### Nearby questions
 

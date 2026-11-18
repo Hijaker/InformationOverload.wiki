@@ -13,51 +13,51 @@
 
 ## What keeps downing me?
 
-**Deaths** looks at what downed or killed you across the history you have selected. It shows your total downs and deaths, per-game figures where available, and a most-lethal-enemy summary.
+**Deaths** shows what downed or killed you, so you can see what keeps getting you. It shows your total downs and deaths, per game where it can, and your most lethal enemy.
 
-The figures cover the scope you have set with the page's filters, so check the scope before reading the totals. See [Getting Started](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) for how scope works.
+The numbers cover the mode and patch you've picked, across every difficulty, so check those before reading the totals. See [Getting Started](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) for how that works.
 
 <details><summary>Other places your downs show up</summary>
 
-- A mission's **Deaths** tab in [Match History](Match-History#what-can-i-see-inside-one-mission) lists its recorded downs, deaths and pickups, with enemy or incident causes and teammate interactions where known.
-- The **Deaths** tab in [Trends](Trends) helps you look for recurring causes over time.
-- The **Non-Damage** tab in [Records](Records) holds records for observed downs, deaths, Pox Hound pounces, Trapper nets, Mutant catches and pickups.
-- On the Mission Board, a map's **Map Briefing** can show **What Downs You Here**, and the Character Select **Service Record** can show recurring down/grab causes. See [Other Game Screens](Other-Game-Screens).
-- The end screen's optional down/death section lists the squad's incidents in recorded order.
-- [Friends](Friends) shows the enemies responsible for your friends' downs.
+- A mission's **Deaths** tab in [Match History](Match-History#what-can-i-see-inside-one-mission) lists every down, death and pickup, with what caused it and who helped where it's known.
+- The **Deaths** tab in [Trends](Trends) shows whether the same causes keep coming up over time.
+- The **Non-Damage** tab in [Records](Records) has records for downs, deaths, Pox Hound pounces, Trapper nets, Mutant catches and pickups.
+- On the Mission Board, a map's **Map Briefing** can show **What Downs You Here**, and the **Service Record** on Character Select can show what downs and grabs that operative most. See [Other Game Screens](Other-Game-Screens).
+- The End Screen card marks each down and death on Minute By Minute at the time it happened, or on two lanes with Minute By Minute off.
+- [Friends](Friends) shows which enemies down your friends.
 
 </details>
 
 ## How do I look at one enemy?
 
-Switch between the **Grouped** and **Individual** views, then use the detail selector to pick a group of causes or a specific enemy. Opening an enemy shows its contribution to your recorded incidents.
+Switch between the **Grouped** and **Individual** views, then use the detail choice to pick a group of causes or one enemy. Open an enemy to see its share of your downs and deaths.
 
 ## Why is a cause unknown or shared?
 
-A cause can be unknown, or involve more than one recorded contributor. Treat the page as a way to spot recurring problems, not as a complete replay of the last seconds before every down.
+Sometimes the cause isn't known, or more than one thing had a hand in it. Use the page to spot the same problem coming up again, not as a replay of the last few seconds before every down.
 
 <details><summary>Gaps in what was recorded</summary>
 
-A dash or **Not Recorded** means a value is unavailable, not zero.
+A dash or **Not Recorded** means the value wasn't recorded, not that it's zero.
 
-If you joined late, rejoined or left early, the mission is a partial mission: only the part I/O observed is recorded. Nothing is estimated for the time before you joined or while you were disconnected, and missing intervals stay missing even when reconnect handling brings the recorded portions together.
+If you joined late, rejoined or left early, the mission is partial: only the part I/O saw is recorded. Nothing is guessed for the time before you joined or while you were disconnected, and those gaps stay gaps even when a reconnect joins the recorded parts back together.
 
 </details>
 
 ## How do I stop going down to the same thing?
 
-Look for a pattern rather than a single bad game. A long history of one enemy causing downs tells you more than one unusual loss, and the kind of enemy points to the kind of problem.
+Look for a pattern, not one bad game. One enemy downing you over lots of games tells you more than one odd loss, and the kind of enemy points to the kind of problem.
 
-For example, repeated Trapper incidents suggest a different survival problem from repeated deaths to ordinary ranged enemies.
+For example, going down to Trappers again and again is a different problem from dying to ordinary ranged enemies.
 
-1. Set the scope to the play you mean to change, before changing your build or tactics based on the totals.
+1. Before you change your build or how you play, set the scope to the kind of games you want to improve.
 2. Open **Deaths** and look at the grouped causes.
-3. Inspect the individual enemy.
-4. Check the relevant missions in [Match History](Match-History) and compare the number of contributing games.
+3. Open the enemy on its own.
+4. Check those missions in [Match History](Match-History) and see how many games are behind the number.
 
 <details><summary>Small samples</summary>
 
-Small samples and exceptional encounters can move a figure sharply. A short loss, a boss-heavy mission and a long horde fight are not comparable games, so check how many missions sit behind a number before acting on it. See [Reading Your Statistics](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted).
+A few games, or one unusual fight, can swing a number a lot. A short loss, a mission full of bosses and a long horde fight aren't the same kind of game, so check how many missions are behind a number before you act on it. See [Reading Your Statistics](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted).
 
 </details>
 

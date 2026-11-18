@@ -13,43 +13,46 @@
 
 ## Which bosses has my team taken down?
 
-Open **Team** and choose the **Bosses** tab. It lists the bosses killed by your teams and the recorded rituals they stopped.
+Open **Team** and click the **Bosses** tab. It lists every boss your teams have killed, and the rituals they stopped.
 
-Team summarizes the squads you have played with. Its three tabs are **Bosses**, **Clutches** and **Fun**.
+Team sums up the squads you've played with. Its three tabs are **Bosses**, **Clutches** and **Fun**.
 
 ## Who has clutched the most?
 
-The **Clutches** tab shows recorded clutch results by operative. A clutch only counts as successful when a teammate gets back into the fight and the clutching operative survives.
+The **Clutches** tab shows each operative's clutches: missions won with a clutch, and the most clutches, full clutches and semi-clutches in one win, and failed clutches in one loss. Teammates with no clutch wins are counted but not listed. A clutch only counts as a success when a teammate gets back into the fight and the player who clutched survives.
 
-What starts a clutch, and the difference between a semi-clutch and a full clutch, is under [What counts as a clutch?](#what-counts-as-a-clutch)
+What starts a clutch, and how a semi-clutch differs from a full clutch, is under [What counts as a clutch?](#what-counts-as-a-clutch)
 
 <details><summary>Clutches and clutch wins are counted separately</summary>
 
-A clutch episode and a mission won with a clutch are separate counts. One successful mission can contain several clutch situations, so the number of clutches can be higher than the number of missions won with one.
+Clutches and missions won with a clutch are counted separately. One win can hold several clutches, so you can have more clutches than clutch wins.
 
 </details>
 
 ## What counts as a clutch?
 
-A clutch begins when only one operative is left able to act. Whether it is a semi-clutch or a full clutch depends on how many of the others can still be revived.
+A clutch starts when only one operative is left able to fight. Whether it's a semi-clutch or a full clutch depends on whether anyone else can still be revived.
 
-- **Semi-clutch:** only one operative can act while at least one other teammate is still down and potentially revivable.
-- **Full clutch:** all the other teammates are dead or awaiting rescue.
-- A semi-clutch can become a full clutch situation if the remaining downed teammates die.
-- **Successful clutch:** recorded when a teammate returns to an active state while the clutching operative survives.
+- **Semi-clutch:** only one operative is left able to fight, and at least one teammate is down but can still be revived.
+- **Full clutch:** every other teammate is dead or waiting to be rescued.
+- A semi-clutch becomes a full clutch if the downed teammates die.
+- **Successful clutch:** a teammate gets back into the fight while the player who clutched survives.
 
 ## What does Leave Abuse mean?
 
-**Leave Abuse** is a label on the **Fun** tab for detected patterns of disconnecting during situations such as a net, a knock-off or a death. It describes a pattern; it is not proof of the player's intention. **Settings › Display › Name Leave Abusers** decides whether names or only counts are shown.
+**Leave Abuse** is a label on the **Fun** tab for players who seem to disconnect to get out of trouble, such as a net, a knock-off or a death. It shows a pattern, not proof of what the player meant to do. **Settings › Display › Name Leave Abusers** decides whether you see names or only counts.
 
-The **Fun** tab collects unusual team-wide statistics, including:
+The **Fun** tab collects odd team-wide stats, including:
 
-- Bot clutches: recorded cases of a player disconnecting from a game to create a bot that potentially gets an ally back on their feet.
-- Havoc departure and rejoin patterns, where the Leave Abuse label is used. Turning names off hides them in this section while keeping the counts.
+- **Clutch By Bot**: times a player disconnected so a bot took their place and could get a teammate back on their feet.
+- Players leaving and rejoining in Havoc, under **Leave Abuse**. With names turned off, this section hides them and shows only the count, as **Leaves To Escape**.
+- Psyker detonations, Veterans without Field Improvisation, downs after a specialist's kick, murders and suicides.
+
+**Hide Fun Stats** folds the section away.
 
 <details><summary>Before judging another player</summary>
 
-Team records are a good way to revisit memorable runs. Check the mission context before judging another player from a single number.
+Team records are a fun way to look back at memorable runs. Check what was going on in the mission before you judge another player on one number.
 
 </details>
 

@@ -13,37 +13,37 @@
 
 ## How do I see one character's history?
 
-Open **Dossier** and select an operative. You get that character's recorded service history, results by difficulty, totals, equipment history, bests and mission entries.
+Dossier is the service record of each of your characters. Open **Dossier** and pick an operative from the row along the top. It shows when they first and last deployed, **Missions Won** by difficulty, their total kills, damage, bosses, downs and deaths, **What Downed You**, **Bests** for Havoc and Non-Havoc, the **Weapons** they've carried and their **Fastest Clears** for each map and difficulty. Dossier covers every mission you've saved, whatever mode or patch the other pages are set to.
 
-Use it to revisit an operative you have not played recently, or to compare the histories of your characters.
+Use it to look back at an operative you haven't played in a while, or to compare your characters.
 
 ## How do I tell two characters of the same class apart?
 
-Use **Dossier**. It follows your individual characters rather than combining every character of a class, so each operative keeps a history of their own.
+Use **Dossier**. It follows each character on their own instead of adding together every character of a class, so each one keeps their own history.
 
-For the broader picture of a class, use [Classes](Classes) instead. The difference matters as soon as you have more than one character of the same class.
+For a class as a whole, use [Classes](Classes) instead. That matters as soon as you have two characters of the same class.
 
-Dossier can also show previous names associated with that same character.
+If the character has gone by other names, Dossier lists them under **Also On File As**.
 
 ## What has this character been using?
 
-Dossier keeps an equipment history for each character. It can show the newest saved loadout information and the weapons that character has taken out, and its equipment summary shows the latest saved loadout.
+Dossier keeps track of each character's gear. The **Keystone** and **Blitz** it shows come from their newest mission that saved a loadout. The **Weapons** card lists every weapon they've taken out, and in how many of their missions. Older missions that saved no loadout are counted separately, since their weapons aren't known.
 
 <details><summary>What a saved loadout tells you</summary>
 
-A saved loadout describes the equipment and choices observed for a mission. It does not prove the exact effective state of every talent at every impact. More on what is saved in [Settings and Your Data](Settings-and-Your-Data).
+A saved loadout shows what was equipped and picked for a mission. It can't prove exactly which talents were active at every hit. More on what's saved in [Settings and Your Data](Settings-and-Your-Data).
 
 </details>
 
 ## What does "In 8 Of 10" mean?
 
-It means a total only has information from some of the character's missions. Here, 8 of the 10 missions had what that total needs.
+It means a total only covers some of the character's missions. Here, 8 of their 10 missions saved what that total needs.
 
-Dossier shows counts like this so you can tell when a total is only partial.
+It's there so you can tell when a total is only partial. Bests work the same way and read **From 8 Of 10**. A best that's your best across all your characters in that mode is marked **Record**, or **Equals The Record** if another mission matches it.
 
 <details><summary>Why some missions are missing a figure</summary>
 
-Totals, averages and percentages can each have different coverage, so a character can have ten missions but only eight with the information for one particular figure. A dash or **Not Recorded** means a value is unavailable, not zero. See [Reading Your Statistics](Reading-Your-Statistics) for how I/O handles missing information and sample size.
+Totals, averages and percentages can each cover different missions, so a character with ten missions might only have eight with what one figure needs. A dash or **Not Recorded** means the value wasn't recorded, not that it's zero. See [Reading Your Statistics](Reading-Your-Statistics) for how I/O handles missing data and small samples.
 
 </details>
 

@@ -12,26 +12,27 @@
 
 ## How do I look over the game I just finished?
 
-Open **Last Mission**. It goes straight to your newest recorded run, including a loss, so you can review the game you just finished without looking for it in a list. The **Last Mission** card on [Overview](Overview) reopens the same run.
+Open **Last Mission**. It goes straight to your newest run, losses included, so you can look over the game you just finished without hunting for it in a list. The **Last Mission** card on [Overview](Overview) opens the same run.
 
-Before moving on, it is the place to check:
+Use it to check:
 
-- your squad's damage breakdown, on the **Damage** tab;
-- incidents, on the **Friendly Fire** and **Deaths** tabs;
+- each operative's weapons, curios and talents, on the **Build** tab;
+- your squad's damage, on the **Damage** tab;
+- friendly fire and downs, on the **Friendly Fire** and **Deaths** tabs;
 - the biggest attacks, on the **Attacks** tab.
 
-Each tab appears when the saved information for it is available. The full list of tabs and what each one holds is under [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission).
+A tab only shows when the mission saved what it needs. Every tab and what's on it is under [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission).
 
 ## Is Last Mission different from Match History?
 
-No. **Last Mission** uses the same detailed views as a mission opened from [Match History](Match-History). It is a shortcut to your newest run, not a separate set of statistics.
+No. **Last Mission** opens your newest run in the same views as a mission opened from [Match History](Match-History). It's a shortcut, not a separate set of stats.
 
 ## How does my last game compare with older ones?
 
-Go back to **Match History** or **Trends**. Last Mission shows one run; comparing it with an older run is done on those pages.
+Go back to **Match History** or **Trends**. Last Mission only shows one run, so you compare it with older ones there.
 
-- In [Match History](Match-History), find the older run in the **Runs** list, or use the **All** tab for averages, minimums and maximums across the runs you filter to (see [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows)).
-- In [Trends](Trends), your results are shown as graphs over time.
+- In [Match History](Match-History), find the older run in the **Runs** list, or use the **All** tab for averages, highs and lows across the runs you filter to (see [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows)).
+- In [Trends](Trends), your results are graphed over time.
 
 ### Nearby questions
 

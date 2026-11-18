@@ -13,47 +13,52 @@
 
 ## What streaks are tracked?
 
-**Streaks** shows your current run and your best run of each qualifying event or mission result. You can view them across all classes or for one selected class.
+**Streaks** shows how many times in a row you've done something, now and at your best. You can see them for all your classes together or for one class.
 
-The entries include:
+They include:
 
 - wins in a row and losses in a row
-- wins without particular incapacitations, such as **Wins Without A Down** and **Wins Without A Death**
-- headshot chains and kill chains, along with **Kills Without A Down**
-- melee dodge chains
-- selected team-condition streaks
-- Maelstrom result streaks, in Non-Havoc only
+- wins without being downed, killed or disabled, such as **Wins Without A Down**, **Wins Without A Death**, **Wins Without A Pounce**, **Wins Without A Net** and **Wins Without A Mutant Catch**
+- headshots and kills in a row, and **Kills Without A Down**
+- melee dodges in a row
+- streaks about your team, under **About Your Teammates**, such as games with or without psyker detonations
+- Maelstrom results in a row, in Non-Havoc only
+- **Games Without A Peril Detonation**, when Psyker is picked
 
-Use streaks to follow how consistent you are across missions, rather than looking only at your largest individual hit, which is what [Records](Records) is for. One class's streaks also have their own **Streaks** tab on [Classes](Classes).
+The headshot, kill and dodge streaks only have a current figure during a mission. Between missions their **Current** column shows a dash.
+
+Streaks show how consistent you are from one mission to the next. For your single biggest hit, use [Records](Records) instead. Each class's streaks also have their own **Streaks** tab on [Classes](Classes).
 
 ## Why do two similar streaks show different numbers?
 
-Because they count different things, so read each streak's exact wording. **Wins Without A Down** is not the same as **Wins Without A Death**. **Kills Without A Down** is not the same as **Kills Before Taking A Hit**, which is shown in a mission's details.
+Because they count different things, so read each name carefully. **Wins Without A Down** isn't the same as **Wins Without A Death**. **Kills Without A Down** isn't the same as **Kills Before Taking A Hit**, which you'll find in a mission's details.
 
 ## What resets Kills Before Taking A Hit?
 
-Any observed incoming damage resets it, even a hit that only takes Toughness. Blocks and dodges do not reset it.
+Taking any damage resets it, even a hit that only takes Toughness. Blocks and dodges don't reset it.
 
-It is one of two kill-survival measurements recorded for each mission, shown on the mission's **Overview** tab when you open it from [Match History](Match-History#what-can-i-see-inside-one-mission). The two are different:
+It's one of two kill streaks saved for each mission. You'll find them on a mission's **Overview** tab when you open it from [Match History](Match-History#what-can-i-see-inside-one-mission). They're different:
 
-- **Kills Before Taking A Hit** resets on observed incoming damage, including a hit to Toughness alone. Blocks and dodges do not reset it.
-- **Kills Before Losing Health** tracks the separate condition of losing health.
+- **Kills Before Taking A Hit** resets when you take any damage, even a hit that only takes Toughness. Blocks and dodges don't reset it.
+- **Kills Before Losing Health** resets when you lose health or take corruption. A hit that only takes Toughness doesn't reset it.
+
+Both also reset when you go down, die, reconnect, or the mod loses sight of the mission for a moment. A match saved before they were added shows **Not Recorded**.
 
 Neither is the same as the **Kills Without A Down** streak on this page.
 
 ## Do late joins count toward my streaks?
 
-That is your choice. **Settings › Counting** decides whether late-join, rejoined and early-leave missions count toward records and streaks, and changes are recounted after you return to the Mourningstar.
+That's up to you. **Settings › Counting** decides whether missions you joined late, rejoined or left early count towards records and streaks. Changes are recounted when you're back in the Mourningstar.
 
-A partial mission is one where I/O observed only part of the run, such as a late join, a rejoin or an early departure. It describes the play actually observed; it does not estimate what happened before you joined or while you were disconnected. Recounting can change the summaries, but it does not change what originally happened in a saved mission.
+A partial mission is one I/O only saw part of, such as one you joined late, rejoined or left early. It only covers what you actually played, and doesn't guess at what happened before you joined or while you were disconnected. Recounting can change your summaries, but not what happened in a saved mission.
 
-Reconnect handling can bring the recorded portions of a mission together, but missing intervals stay missing. Do not assume an uninterrupted combat streak carried on through a gap in observation.
+When you reconnect, the parts of the mission the mod saw can be joined up, but the gap stays missing. Don't assume a streak carried on through it.
 
 <details><summary>Other things that recount streaks</summary>
 
-- **Delete Match**, on a mission opened from [Match History](Match-History#how-do-i-delete-a-match), removes that mission and recounts records and streaks from the remaining history. This is permanent.
-- **Rebuild Statistics**, under **Settings › Data**, recounts records and streaks from saved Match History. It does not change the matches or create missing observations. See [Settings and Your Data](Settings-and-Your-Data).
-- [Psykhanium](Psykhanium#does-training-count-toward-my-records) training is kept separate from ordinary mission records and streaks, so a training session never adds to a streak.
+- **Delete Match**, on a mission opened from [Match History](Match-History#how-do-i-delete-a-match), removes that mission for good and recounts records and streaks without it.
+- **Rebuild Statistics**, under **Settings › Data**, recounts records and streaks from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded. See [Settings and Your Data](Settings-and-Your-Data).
+- [Psykhanium](Psykhanium#does-training-count-toward-my-records) training is kept apart from your normal records and streaks, so it never adds to a streak.
 
 </details>
 

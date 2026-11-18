@@ -13,42 +13,42 @@
 
 ## How do I install it and open it?
 
-Information Overload needs Darktide Mod Framework. Put the `InformationOverload` folder in Darktide's own `mods` folder, next to the framework, then add `InformationOverload` to `mod_load_order.txt` after the framework. (Your saved statistics live somewhere else, in AppData; see [Settings and Your Data](Settings-and-Your-Data#where-is-my-history-saved-and-whats-in-it).) In game, type `/io` or `/io_dashboard` in chat to open the dashboard.
+You need Darktide Mod Framework first. Put the `InformationOverload` folder in Darktide's own `mods` folder, next to the framework, then add `InformationOverload` to `mod_load_order.txt` after the framework. (Your saved stats live somewhere else, in AppData; see [Settings and Your Data](Settings-and-Your-Data#where-is-my-history-saved-and-whats-in-it).) In game, type `/io` or `/io_dashboard` in chat to open the dashboard.
 
-If you would rather use a key, assign **I/O's Key** in Mod Options.
+You can also press **I/O's Key**. It's Tab, unless you change it under **Open Information Overload** in Mod Options.
 
-There is also a separate **Scoreboard Key**, for when you want the dashboard and the scoreboard on independent controls. How the two keys share the work is covered on [Scoreboard and Tracker](Scoreboard-and-Tracker).
+There's also a separate **Scoreboard Key**, if you want the dashboard and the scoreboard on different keys. How the two keys split the work is on [Scoreboard and Tracker](Scoreboard-and-Tracker).
 
 ## What do I do after my first mission?
 
-Nothing needs saving: play a mission, then come back to the dashboard, and ordinary missions are recorded for you. Some summaries finish updating only after you are back in the Mourningstar, so a counting or preparation message can show for a moment before the numbers are ready.
+There's nothing to save. Play a mission, come back to the dashboard, and ordinary missions are already recorded. Some summaries only finish updating once you're back in the Mourningstar, so you might see a counting or preparing message for a moment before the numbers show.
 
 Where to start depends on what you want to know:
 
-- **Overview** for a broad picture. See [Overview](Overview).
-- **Match History** for one particular run. See [Match History](Match-History).
-- **Weapons** for comparing equipment. See [Weapons](Weapons).
+- **Overview** for the big picture. See [Overview](Overview).
+- **Match History** for one run. See [Match History](Match-History).
+- **Weapons** to compare your gear. See [Weapons](Weapons).
 
-Then open **Settings › Screens**. It chooses which of the game's own screens show Information Overload's panels, such as the character screen, mission board, social screen and end screen. They all come enabled by default, so have a look in case you want to turn some of them off. Each screen is described on [Other Game Screens](Other-Game-Screens).
+Then open **Settings › Screens**. It picks which of the game's own screens show Information Overload's panels, such as the character screen, mission board, Havoc screen, social screen and end screen. They're all on to start with, so have a look in case you'd rather turn some off. Each screen is described on [Other Game Screens](Other-Game-Screens).
 
 ## How do I find my way around the dashboard?
 
-The navigation rail opens the dashboard's pages, and its names can be pinned open in the settings. Inside a page, tabs and detail selectors narrow the view, the breadcrumb trail shows where you are, and back navigation takes you from a record or mission back to the page you came from.
+The navigation rail down the left opens the dashboard's pages, and you can pin its names open in the settings. Inside a page, tabs and detail choices narrow what you see, the breadcrumb trail shows where you are, and going back takes you from a record or mission to the page you came from.
 
-Many record cards, mission rows and chart points open the mission behind the number. Use those links to check the exact conditions of a mission a statistic was set in.
+Lots of record cards, mission rows and chart points open the mission behind the number. Click one to check the conditions that number was set in.
 
 ## How do I make sure I'm comparing like with like?
 
-Set the same scope for both figures and check how many missions each one comes from. The filters that matter are **Havoc / Non-Havoc**, **Difficulty**, **Patch** and, where a page offers it, **Class**.
+Set the same filters for both numbers and check how many missions each one comes from. The filters that matter are **Havoc / Non-Havoc**, **Difficulty**, **Patch** and, where a page has it, **Class**.
 
-Each page offers the filters that are relevant to its information. Some pages support **All Patches**; others work within one selected patch.
+Each page only has the filters that fit it. Some pages have **All Patches**; others show one patch at a time.
 
 - **Havoc / Non-Havoc:** Havoc and Non-Havoc results are kept apart.
-- **Patch:** balance changes can affect weapons, enemies and builds. An all-patch view is useful for your overall history, while a single-patch view makes comparisons easier to interpret.
+- **Patch:** balance changes can change weapons, enemies and builds. All patches is good for your whole history, while one patch makes comparisons easier to read.
 
-**Example:** a weapon's average across every difficulty answers a different question from its average in Auric missions on the current patch.
+**Example:** a weapon's average across every difficulty tells you something different from its average in Auric missions on the current patch.
 
-Before comparing two figures, check the scope and the number of contributing missions behind each one. [Reading Your Statistics](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted) explains why that count can differ from the number of missions on the page.
+Before you compare two numbers, check the filters and how many missions are behind each one. [Reading Your Statistics](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted) explains why that count can be different from the number of missions on the page.
 
 ### Nearby questions
 

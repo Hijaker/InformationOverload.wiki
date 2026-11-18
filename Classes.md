@@ -13,55 +13,56 @@
 
 ## How am I doing on each class?
 
-Open **Classes** and choose a class. It brings that class's mission results, damage records and streaks together in three tabs: **Overview**, **Damage** and **Streaks**. Some classes get extra tabs as well, covered in the next question.
+Classes is your record on each class you've played. Open **Classes** and pick a class to see its results, damage records and streaks, across three tabs: **Overview**, **Damage** and **Streaks**. Some classes get extra tabs too, covered in the next question.
 
-The **Overview** tab holds:
+The **Overview** tab shows:
 
-- results, with a chronological mission chart
-- mission bests
-- kill-type bests
-- boss and clutch information
-- the class records that apply
+- **Missions As** the class, a chart of your missions, oldest first. **Compare Classes** opens the **Classes** tab in [Trends](Trends)
+- **Results**, with your win and loss streaks
+- **Mission Bests** and **Most Kills By Type In A Mission**, covering Havoc and Non-Havoc together
+- **Bosses And Clutches**
+- the records that belong to one class: **Hyper-Critical** kills for the Hive Scum and **Perils Of The Warp** for the Psyker
 
-The **Damage** tab can group the class's damage details overall, by armour, by enemy or by weapon.
+The **Damage** tab shows the class's biggest hits, the same way [Records](Records#whats-my-best-ever-hit) does. Its **Detail** choice groups them overall, by armour, by enemy or by weapon.
 
-The **Streaks** tab holds that class's streaks. The [Streaks](Streaks) page can also show streaks for one selected class, or across all classes.
+The **Streaks** tab shows that class's streaks. The [Streaks](Streaks) page can also show streaks for one class, or for all of them.
 
 ## What do the extra class tabs track?
 
-Some classes get extra tabs, each focused on one particular piece of their kit. Each tab appears only when there is recorded information to show.
+Some classes get extra tabs, each about one piece of their kit. A tab only shows once there's something recorded for it.
 
 | Tab | What it records |
 |---|---|
-| **Blitz** | Recorded explosion bests and, for supported abilities, kill totals and mission kill records. |
-| **Point-Blank Barrage** | Ogryn ammunition-return records, including weapon-specific figures. |
-| **Burst Limiter Override** | Ogryn proc and streak information. |
-| **Crystalline Will** | Psyker detonation records, including damage and kills per detonation or per mission. |
-| **Hyper-Critical** | Hive Scum execution-kill summaries, where recorded. |
+| **Blitz** | Your best explosions and, for some abilities, total kills and most kills in a mission. |
+| **PBB** | Point-Blank Barrage: the Ogryn's ammo-return records, including per weapon. |
+| **BLO** | Burst Limiter Override: the Ogryn's procs and streaks, per weapon and across all weapons. |
+| **Crystalline Will** | The Psyker's detonations, with damage and kills per detonation or per mission. |
+
+The Hive Scum's **Hyper-Critical** kills and the Psyker's missions without a peril detonation are cards on the **Overview** tab, not tabs of their own.
 
 <details><summary>Why these and not every talent?</summary>
 
-These are focused records, not a universal measurement of every talent or blessing.
+These track a few chosen things. They don't measure every talent or blessing.
 
-Saved loadouts describe the equipment and choices observed for a mission. They do not prove the exact effective state of every talent at every impact, and I/O does not provide a complete reconstruction of the damage added by each talent or blessing. See [Settings and Your Data](Settings-and-Your-Data) for what is saved.
+A saved loadout shows what was equipped and picked for a mission. It can't prove exactly which talents were active at every hit, and I/O can't work out how much damage each talent or blessing added. See [Settings and Your Data](Settings-and-Your-Data) for what's saved.
 
 </details>
 
 ## Why is a class or tab missing?
 
-Only classes with recorded information appear in the selections, so a class you have no recorded missions on will not be listed. The class-specific tabs work the same way: each one appears only once there is information for it.
+A class only shows once you have a recorded mission on it. The class tabs work the same way: each one shows once there's something recorded for it.
 
-**Burst Limiter Override** recording can be switched off under **Settings › Recording** if you do not want to collect that Ogryn proc information. While it is off, that information is not collected.
+You can switch off **Burst Limiter Override** recording under **Recording** in **Settings › Data** if you don't want that Ogryn proc data. While it's off, nothing is collected for it.
 
 ## What if I have two characters of the same class?
 
-**Classes** gives the broader class picture, combining every character of that class. To follow one character on its own, use [Dossier](Dossier#how-do-i-see-one-characters-history), which tracks individual characters with their own history, equipment and bests. The difference matters as soon as you have more than one character of the same class.
+**Classes** adds together every character of that class. To follow one character on their own, use [Dossier](Dossier#how-do-i-see-one-characters-history), which keeps each character's own history, equipment and bests. That matters as soon as you have two characters of the same class.
 
 <details><summary>Class figures elsewhere in I/O</summary>
 
-A class breakdown across your teams, such as the class contributions in **Match History**'s **All** tab, includes the operatives of that class who played alongside you. It is not automatically a breakdown of your own characters. On that tab, a personal-class selector separates your own results on one class from all recorded operatives of that class in your teams.
+A class breakdown across your teams, like the class shares in **Match History**'s **All** tab, covers everyone in your teams who played that class, not just your own characters. On that tab, **Your Class** narrows the missions to the ones you played on that class, but the class breakdown still covers everyone of each class in your teams.
 
-Labels such as **Your**, **Whole Team**, **One Operative** and **Team Share** say whose performance is being shown. See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
+Labels such as **Your**, **Whole Team**, **One Operative** and **Team Share** tell you whose numbers you're looking at. See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
 
 </details>
 

@@ -13,55 +13,70 @@
 
 ## What's my fastest time on a map?
 
-**Speedrunning** lists your fastest recorded clears by map, organized by mission area. Open a map to see its fastest time, the date, difficulty and modifiers, and its average time where available, with a link to the mission that set it.
+**Speedrunning** is your fastest clear on every map, grouped by mission area, with the date you set it. Pick a map from the **Map** list, or click its row, to see its **Fastest Clear**, the date, difficulty and modifiers, and its **Average Time** where there is one, with a link to the mission that set it.
 
-Choose a specific difficulty when comparing clears.
+Pick one difficulty when you compare clears. The page can also show every patch together.
 
-To revisit a fast clear, open **Speedrunning**, select the map and difficulty, then follow the source mission to review the loadout, team and modifiers behind its **Match Time**.
+To look back at a fast clear, open **Speedrunning**, pick the map and difficulty, then click through to the mission to see the loadout, team and modifiers behind the time.
 
 <details><summary>Other places to see clear times</summary>
 
-- The **Runs** list in [Match History](Match-History#how-do-i-find-a-particular-run) shows each mission's **Match Time** and can be sorted to find fast clears.
-- The **Clear Times** tab in [Trends](Trends) compares successful runs by map.
-- The end screen shows **Match Time** beneath the squad. See [Other Game Screens](Other-Game-Screens).
-- During a mission, the **Tracker Panel** can show **Match Time** once the **Match Time** display is enabled in Display settings. See [Scoreboard and Tracker](Scoreboard-and-Tracker).
+- The **Runs** list in [Match History](Match-History#how-do-i-find-a-particular-run) shows each mission's clear time in its **Time** column, and sorting by **Fastest** brings up your fastest clears. A mission's own page shows it as **Clear Time**.
+- The **Clear Times** tab in [Trends](Trends) compares your wins, map by map.
+- The end screen shows the **Mission Time** under the squad. See [Other Game Screens](Other-Game-Screens).
+- During a mission, the **Tracker Panel** shows your **Mission Time** and the time left to beat your best. See [Scoreboard and Tracker](Scoreboard-and-Tracker).
 
 </details>
 
 ## How is Match Time measured?
 
-**Match Time** is the mission duration the game's backend supplies in its end-of-match report, displayed to the millisecond: for example, **32:31.200**. Because it comes from the server, your time on a map is measured exactly the same way as a friend's.
+**Match Time** is how long the mission took, as the game's server reports it at the end of the match, shown to the millisecond: for example, **32:31.200**. Because it comes from the server, your time on a map is measured exactly the same way as a friend's.
 
-Using the server's own mission timing removes the uncertainty that latency and hardware add. It also means I/O can give you a time for a map you disconnected from, after a crash or similar, as long as you are present for the end of the map.
+Using the server's time means your connection and your PC make no difference to it. It also means I/O can give you a time for a map you dropped out of, after a crash or similar, as long as you're there when the map ends.
 
-Saved clear-time comparisons use **Match Time** from the end-of-match report.
+Saved clear times use **Match Time** from the end-of-match report. Hover a mission's **Clear Time** to see where its time came from.
+
+<details><summary>Older matches and the mission clock</summary>
+
+A match saved before the server's time was recorded has a time from the mission's own clock instead. That clock starts and stops at different moments, so the two kinds of time are never compared. On a map with any server-timed clear, Speedrunning and Trends only use server-timed clears, and a server-timed clear ranks above a mission-clock one.
+
+For a mission-clock time on a boss map, **Settings › Counting › Boss Maps: Time To The Boss Death** stops the clock when the final boss dies, rather than at the victory sequence. It doesn't change a server time.
+
+</details>
 
 <details><summary>Why the time can change after a mission</summary>
 
-The end-of-match report can arrive after the initial save, so the displayed **Match Time** can update once the report is received.
+The end-of-match report can arrive after the mission is first saved, so the **Match Time** shown can change once it comes in.
 
 </details>
 
 ## Why doesn't my time match the in-game clock?
 
-The clock you see while playing and the backend's report use different timing bases, so the saved **Match Time** can differ from the in-game clock. No fixed offset has been found so far that you could add or subtract to make them agree.
+The clock you see while you play and the server's report time things differently, so the saved **Match Time** can differ from the in-game clock. No fixed gap has been found yet that you could add or take away to make them agree.
 
 ## Why didn't my run set a record?
 
-Only successful clears set clear-time records: defeats stay in [Match History](Match-History) but never qualify. A partial run sets a record only on Havoc 40; on other difficulties you still see its time, but only a full run can set a record.
+Only wins set clear-time records. Losses stay in [Match History](Match-History) but never count. A partial run only sets a record on Havoc 40. On other difficulties you still see its time, but only a full run can set a record. A mission your **Settings › Counting** choices leave out sets no record either.
 
 <details><summary>Partial runs</summary>
 
-A partial run is one I/O observed only part of, such as after a late join or a rejoin. As long as you are present for the end of the map, your time is saved.
+A partial run is one I/O only saw part of, such as one you joined late or rejoined. As long as you're there when the map ends, your time is saved.
 
-- On Havoc 40, partial runs count toward **Speedrunning** stats and Fastest Times.
-- On every other difficulty, a partial run's time is shown, but it does not set a record because it was not a full run.
+- On Havoc 40, partial runs count towards **Speedrunning** stats and Fastest Times.
+- On every other difficulty, a partial run's time is shown, but it doesn't set a record because it wasn't a full run.
+- A Havoc 40 win you joined partway through, with no server time, has a **Set Mission Time** button on its mission page so you can type the time in. A typed time counts like a mission-clock time.
+
+</details>
+
+<details><summary>Fastest Clear on the end screen</summary>
+
+The end screen's **Fastest Clear** only compares a clear with earlier clears timed the same way. One exception: if a server-timed clear only has mission-clock clears before it on that patch, it's compared using its own mission-clock time, so it can still take the record. See [Other Game Screens](Other-Game-Screens).
 
 </details>
 
 <details><summary>Havoc's all-difficulty view</summary>
 
-In Havoc's all-difficulty **Speedrunning** view, the page uses the highest Havoc rank available in that scope.
+When **Speedrunning** shows Havoc across every difficulty, it uses the highest Havoc rank there is in that view.
 
 </details>
 
