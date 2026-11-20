@@ -31,7 +31,7 @@ No. **Last Mission** opens your newest run in the same views as a mission opened
 
 Go back to **Match History** or **Trends**. Last Mission only shows one run, so you compare it with older ones there.
 
-- In [Match History](Match-History), find the older run in the **Runs** list, or use the **All** tab for averages, highs and lows across the runs you filter to (see [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows)).
+- In [Match History](Match-History), find the older run in the **Matches** list, or use the **Summary** tab for averages, highs and lows across the runs you filter to (see [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows)).
 - In [Trends](Trends), your results are graphed over time.
 
 ### Nearby questions

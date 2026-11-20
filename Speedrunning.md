@@ -21,7 +21,7 @@ To look back at a fast clear, open **Speedrunning**, pick the map and difficulty
 
 <details><summary>Other places to see clear times</summary>
 
-- The **Runs** list in [Match History](Match-History#how-do-i-find-a-particular-run) shows each mission's clear time in its **Time** column, and sorting by **Fastest** brings up your fastest clears. A mission's own page shows it as **Clear Time**.
+- The **Matches** list in [Match History](Match-History#how-do-i-find-a-particular-run) shows each mission's clear time in its **Time** column, and sorting by **Fastest** brings up your fastest clears. A mission's own page shows it as **Clear Time**.
 - The **Clear Times** tab in [Trends](Trends) compares your wins, map by map.
 - The end screen shows the **Mission Time** under the squad. See [Other Game Screens](Other-Game-Screens).
 - During a mission, the **Tracker Panel** shows your **Mission Time** and the time left to beat your best. See [Scoreboard and Tracker](Scoreboard-and-Tracker).

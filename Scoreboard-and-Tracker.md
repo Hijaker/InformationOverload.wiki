@@ -60,12 +60,12 @@ Kills come first, with your best on that map and difficulty beside them and a ba
 
 Its settings are on the **Tracker** tab:
 
-- **Tracker Panel**, on by default, shows it beside the Esc menu. There it matches the menu, 370 tall and 1010 wide.
+- **On Esc**, on by default, shows it beside the Esc menu. There it matches the menu, 370 tall and 1010 wide.
 - **Tracker Panel On Held** adds it to the scoreboard's key.
 - **While Dead** shows it while you wait to be rescued.
 - **On The End Screen** shows it above the squad, as wide as the squad, when you hold the key on the end screen. If you have no Match Time best for that map, it uses your mission-clock best clear instead.
 - **Tracker Panel Position** and **Tracker Panel Position In The Esc Menu** each have **Move** and **Reset**.
-- **Tracker Panel Size On Overlay** sets its size, from 50% to 120%, while the held overlay is open. It starts at the size that fits in the corner above Penances, and **Reset** puts it back.
+- **Tracker Panel Size** sets its size everywhere but the Esc menu, from 50% to 120%. It starts at the size that fits in the corner above Penances, and **Reset** puts it back.
 
 To see a mission clock in the top left of the screen while you play, turn on **Mission Timer** in **Settings › Display**.
 

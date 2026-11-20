@@ -24,14 +24,14 @@ New to I/O? Start at [Getting Started](Getting-Started).
 
 - [How do I look over the game I just finished?](Last-Mission#how-do-i-look-over-the-game-i-just-finished) Open Last Mission for your newest run, losses included: squad damage, friendly fire, deaths and the biggest attacks.
 - [Is Last Mission different from Match History?](Last-Mission#is-last-mission-different-from-match-history) No. It opens your newest run in the same views as Match History. It's a shortcut, not separate stats.
-- [How does my last game compare with older ones?](Last-Mission#how-does-my-last-game-compare-with-older-ones) Go back to Match History (the Runs list or the All tab) or Trends to compare it with older runs.
+- [How does my last game compare with older ones?](Last-Mission#how-does-my-last-game-compare-with-older-ones) Go back to Match History (the Matches list or the Summary tab) or Trends to compare it with older runs.
 
 ### [Match History](Match-History)
 
-- [How do I find a particular run?](Match-History#how-do-i-find-a-particular-run) Use the Runs tab: sort by date, damage, kills or clear time, and filter by class, map, teammates and more.
-- [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows) The All tab shows averages, highs and lows across the runs your filters let through.
+- [How do I find a particular run?](Match-History#how-do-i-find-a-particular-run) Use the Matches tab: sort by date, damage, kills or clear time, and filter by class, map, teammates and more.
+- [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows) The Summary tab shows averages, highs and lows across the runs your filters let through.
 - [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) Up to seven tabs (Overview, End Screen, Build, Damage, Friendly Fire, Deaths, Attacks), plus the squad, classes and modifiers.
-- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. Records and streaks are recounted, and it can't be undone.
+- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. Records and streaks are recounted, and it can't be undone. To delete several at once, use Delete on the Matches tab, which keeps a backup.
 
 ### [Overview](Overview)
 
@@ -146,5 +146,5 @@ New to I/O? Start at [Getting Started](Getting-Started).
 
 - [Did my weapon change actually help?](Ways-to-Use-the-Information#did-my-weapon-change-actually-help) Compare useful damage per hit by armour in Weapons on one scope, then test it in the Psykhanium.
 - [How do I work out why I keep going down?](Ways-to-Use-the-Information#how-do-i-work-out-why-i-keep-going-down) Read the grouped causes in Deaths, open the enemy, then check how many Match History games are behind it.
-- [Is my group getting better?](Ways-to-Use-the-Information#is-my-group-getting-better) Filter Match History by teammate, read the All tab, then check Trends and Team at a similar difficulty.
+- [Is my group getting better?](Ways-to-Use-the-Information#is-my-group-getting-better) Filter Match History by teammate, read the Summary tab, then check Trends and Team at a similar difficulty.
 - [How do I revisit one character or one fast clear?](Ways-to-Use-the-Information#how-do-i-revisit-one-character-or-one-fast-clear) Dossier for one character, Classes for the class, and Speedrunning's source mission for a fast clear.

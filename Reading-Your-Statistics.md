@@ -31,7 +31,7 @@ Because useful damage leaves out overkill. **Reported damage** is what the game 
 
 So a big finishing hit can set a damage record while adding much less useful damage than its number suggests.
 
-Each page's caption says which one it uses. Match History's damage summaries, your damage in its **Runs** list and **Most Damage In A Mission** use useful damage. Other views show reported damage, overkill included. The per-hit figures in **Weapons** are total damage per hit, with the overkill share beside them. A record-sized hit and a useful-damage average measure different things.
+Each page's caption says which one it uses. Match History's damage summaries, your damage in its **Matches** list and **Most Damage In A Mission** use useful damage. Other views show reported damage, overkill included. The per-hit figures in **Weapons** are total damage per hit, with the overkill share beside them. A record-sized hit and a useful-damage average measure different things.
 
 <details><summary>When the split cannot be made (uncertainty)</summary>
 

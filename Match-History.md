@@ -9,11 +9,11 @@
 
 </div>
 
-<p align="center"><img src="images/history.jpg" alt="Match History's Runs list: date, mission, difficulty, result, class, kills, damage and clear time for each run" width="680"></p>
+<p align="center"><img src="images/history.jpg" alt="Match History's Matches list: date, mission, difficulty, result, class, kills, damage and clear time for each run" width="680"></p>
 
 ## How do I find a particular run?
 
-Match History is every mission you've played, one row each. The **Runs** tab is the list, and the **All** tab sums it up.
+Match History is every mission you've played, one row each. The **Matches** tab is the list, and the **Summary** tab sums it up.
 
 Each row shows:
 
@@ -23,7 +23,11 @@ Each row shows:
 - your kills and useful damage
 - **Time**, how long the clear took. A loss, or a win with no time saved, shows a dash (see [How is Match Time measured?](Speedrunning#how-is-match-time-measured))
 
-A mission you only saw part of, such as one you joined late, rejoined or left early, is labelled as partial (see [Why is a number missing or only partly counted?](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted)).
+A mission you only saw part of, such as one you joined late, rejoined or left early, is drawn as a quieter, dimmer row, and resting the pointer on its **Victory** or **Defeat** says **Partial** (see [Why is a number missing or only partly counted?](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted)).
+
+A mission brought in with **Import From Power DI** shows a small download symbol at the start of its row, before the date, and resting the pointer on the symbol says **Imported**. Its page says so beside the result. It still counts in your games, wins, totals, averages and streaks, but it sets no records or bests unless you switch on **Imported Matches Count For Records** in **Settings › Data**. Power DI keeps no clear time, so an imported win's **Time** is an estimate from where Power DI's record of the match stops, shown with a **~** in front. Until that switch is on, the estimate counts for no fastest clear, record or average. See [Settings and Your Data](Settings-and-Your-Data#can-i-reset-my-stats-and-get-them-back-later).
+
+The list loads more matches as you scroll down.
 
 **Sort** the list to bring up your newest runs, oldest runs, biggest damage, most kills or fastest clears.
 
@@ -37,7 +41,7 @@ A mission you only saw part of, such as one you joined late, rejoined or left ea
 
 ## What are my averages, highs and lows?
 
-Open the **All** tab. It sums up every mission your filters let through, and the **Statistic** choice switches it between **Average**, **Max** and **Min**.
+Open the **Summary** tab. It sums up every mission your filters let through, and the **Statistic** choice switches it between **Average**, **Max** and **Min**.
 
 It covers:
 
@@ -107,9 +111,13 @@ Useful damage is the part of a hit that took the enemy's last health. Overkill i
 
 Open the mission and click **Delete Match**. It removes that mission for good and recounts your records and streaks without it.
 
+To delete several at once, click **Delete** at the right of the **Matches** tab. Tick the matches you want gone, or tick the box in the heading to pick every match your filters show, then click **Delete** with the count on it. Hold the click and drag down the list to tick every row you pass over. A backup is made first, so **Restore Latest Backup** under **Settings › Data** brings them back. **Cancel** or **Back** leaves without deleting anything.
+
+A match deleted on its own page stays deleted, even if you later restore a backup made before it.
+
 <details><summary>Deleting a match isn't a reset</summary>
 
-**Delete Match** only removes one mission. Resetting your stats and deleting backups are separate, under **Settings › Data**. Read [Settings and Your Data](Settings-and-Your-Data) before using either.
+Deleting matches only removes those missions. Resetting your stats and deleting backups are separate, under **Settings › Data**. Read [Settings and Your Data](Settings-and-Your-Data) before using either.
 
 </details>
 

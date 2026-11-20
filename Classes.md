@@ -60,7 +60,7 @@ You can switch off **Burst Limiter Override** recording under **Recording** in *
 
 <details><summary>Class figures elsewhere in I/O</summary>
 
-A class breakdown across your teams, like the class shares in **Match History**'s **All** tab, covers everyone in your teams who played that class, not just your own characters. On that tab, **Your Class** narrows the missions to the ones you played on that class, but the class breakdown still covers everyone of each class in your teams.
+A class breakdown across your teams, like the class shares in **Match History**'s **Summary** tab, covers everyone in your teams who played that class, not just your own characters. On that tab, **Your Class** narrows the missions to the ones you played on that class, but the class breakdown still covers everyone of each class in your teams.
 
 Labels such as **Your**, **Whole Team**, **One Operative** and **Team Share** tell you whose numbers you're looking at. See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
 

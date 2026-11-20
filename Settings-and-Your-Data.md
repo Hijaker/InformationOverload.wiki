@@ -39,12 +39,14 @@ Yes. **Reset Statistics** moves your stats into a backup once you confirm, and k
 They're all in the **Your Data** section under **Settings › Data**:
 
 - **Reset Statistics** moves your stats into a backup once you confirm. Your settings stay.
-- **Restore Latest Backup** or **Restore All Backups** brings back the backup you pick, and keeps matches you've played since the reset.
+- **Restore Latest Backup** or **Restore All Backups** brings back the backup you pick, and keeps matches you've played since. A backup made by an import takes the matches that import added back out, and one made by deleting several matches brings them back.
 - **Delete Backups** removes those backups for good, and leaves your current stats alone.
 - **Rebuild Statistics** recounts records and streaks from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded.
-- **Import Match History** reads match files you've put in `InformationOverload\reconstruction_import`. It replaces the history on that PC and rebuilds your stats. It doesn't add to what's already there. The matches it replaces go into a backup, which **Restore Latest Backup** brings back.
+- **Import Match History** reads I/O match files you've put in `InformationOverload\Import`. It keeps every match already on that PC, adds the ones that aren't there yet, and rebuilds your stats. A match already on the PC, or in one of its backups, is skipped, and new matches take numbers after the PC's own and sit among them by date. A backup is made first, so **Restore Latest Backup** takes the added matches back out and leaves the history as it was.
+- **Import From Power DI** adds the finished missions Power DI saved to your Match History. Wins and losses come in, as long as Power DI still has the mission's own file. Missions that didn't finish, Expeditions, Survival and the shooting range don't. Your own matches are kept, and Power DI's files are not changed. A backup is made first, so **Restore Latest Backup** takes the imported matches back out. While it runs, **Abort** stops it and changes nothing, until it starts saving. Importing again adds only Power DI missions that are new, and one you've deleted from Match History stays deleted. Imported matches set no records or bests unless the switch below is on (see [Match History](Match-History#how-do-i-find-a-particular-run)).
+- **Imported Matches Count For Records**, right under it, is off to start. Switch it on and matches imported from Power DI hold records and bests like your own, and their estimated clear times, still shown with a **~**, count for fastest clears, Speedrunning, times to beat and averages. Your stats are recounted when you're back in the Mourningstar, and switching it off takes the imports back out of your records.
 
-Read each confirmation before you go ahead, and copy the data folder somewhere safe before you replace or import a history you care about.
+Read each confirmation before you go ahead, and copy the data folder somewhere safe before you import into a history you care about.
 
 <details><summary>Deleting a match is a different action</summary>
 

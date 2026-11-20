@@ -57,6 +57,8 @@ To look at the weapon itself, compare it in [Weapons](Weapons#which-of-my-weapon
 
 **Team Share** shows your useful damage next to the team's. A falling share isn't always bad news. If your group is winning more often too, your teammates may just be doing more.
 
+Each mission is measured against an even split for the players in it: a quarter with four, a third with three, half with two. Solo missions are drawn faded and left out of the numbers, since all the damage in them is yours.
+
 Look at **Team Share** next to **Results** before you decide. Your share is one part of the team's total, and the team's damage isn't your damage.
 
 To see the shares for one run, open the mission in [Match History](Match-History#what-can-i-see-inside-one-mission). Its **Overview** tab shows each squad member's share of the useful damage.
