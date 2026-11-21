@@ -31,7 +31,7 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [How do I find a particular run?](Match-History#how-do-i-find-a-particular-run) Use the Matches tab: sort by date, damage, kills or clear time, and filter by class, map, teammates and more.
 - [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows) The Summary tab shows averages, highs and lows across the runs your filters let through.
 - [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) Up to seven tabs (Overview, End Screen, Build, Damage, Friendly Fire, Deaths, Attacks), plus the squad, classes and modifiers.
-- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. Records and streaks are recounted, and it can't be undone. To delete several at once, use Delete on the Matches tab, which keeps a backup.
+- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. Records and streaks are recounted, and it can't be undone. To delete several at once, use Select on the Matches tab, which keeps a backup.
 
 ### [Overview](Overview)
 

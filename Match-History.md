@@ -17,7 +17,7 @@ Match History is every mission you've played, one row each. The **Matches** tab 
 
 Each row shows:
 
-- the date and match number
+- the date and match number, counted in date order
 - the map, difficulty and whether you won
 - your class
 - your kills and useful damage
@@ -111,7 +111,7 @@ Useful damage is the part of a hit that took the enemy's last health. Overkill i
 
 Open the mission and click **Delete Match**. It removes that mission for good and recounts your records and streaks without it.
 
-To delete several at once, click **Delete** at the right of the **Matches** tab. Tick the matches you want gone, or tick the box in the heading to pick every match your filters show, then click **Delete** with the count on it. Hold the click and drag down the list to tick every row you pass over. A backup is made first, so **Restore Latest Backup** under **Settings › Data** brings them back. **Cancel** or **Back** leaves without deleting anything.
+To delete several at once, click **Select** at the right of the **Matches** tab. Tick the matches you want gone, or tick the box in the heading to pick every match your filters show, then click **Delete** with the count on it. Hold the click and drag down the list to tick every row you pass over. A backup is made first, so **Restore Latest Backup** under **Settings › Data** brings them back. **Cancel** or **Back** leaves without deleting anything.
 
 A match deleted on its own page stays deleted, even if you later restore a backup made before it.
 

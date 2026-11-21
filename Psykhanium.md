@@ -34,7 +34,7 @@ The comparison shows how long each session ran, damage, hits, damage per hit, **
 
 - You need at least five hits to save.
 - **Reset Session** clears the session you're on and keeps your saved ones.
-- **Delete** in **Saved Sessions** lets you pick sessions and delete them, after asking you to confirm.
+- **Select** in **Saved Sessions** puts a tick box on each session. Tick two and **Compare** sets them side by side as A and B, or tick any number and **Delete** removes them after asking you to confirm. Hold the click and drag to tick several.
 
 <details><summary>What a comparison can't prove</summary>
 
