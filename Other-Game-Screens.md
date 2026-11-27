@@ -79,7 +79,7 @@ The last two only work while the **Havoc Board** switch is on.
 
 ## What does the end screen show me?
 
-Your clear time and any records you set, under the squad. Hover them for the **Mission Debrief**, a card about the whole mission, and click to keep it open. **Back** or Esc closes it, and **Full History** opens the mission in the dashboard.
+Your clear time and any records you set, under the squad. Hover them for the **Mission Debrief**, a card about the whole mission, and click to keep it open. **Back** or Esc closes it, and **Full History** opens the mission in the dashboard. On a controller, **Y** (Triangle) opens it and keeps it open, and closes it again, **B** (Circle) closes it, left and right on the d-pad step through the plates, and up on your own plate switches between your average and the squad's.
 
 The card shows:
 

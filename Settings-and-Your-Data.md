@@ -6,6 +6,7 @@
 | [Can I reset my stats and get them back later?](#can-i-reset-my-stats-and-get-them-back-later) |
 | [Do late joins and early leaves count toward my records?](#do-late-joins-and-early-leaves-count-toward-my-records) |
 | [Does turning off a panel stop I/O recording?](#does-turning-off-a-panel-stop-io-recording) |
+| [How do I report a problem?](#how-do-i-report-a-problem) |
 
 </div>
 
@@ -43,11 +44,11 @@ They're all in the **Your Data** section under **Settings › Data**:
 - **Delete Backups** removes those backups for good, and leaves your current stats alone.
 - These rows are always there. With no backup they're greyed out and say so.
 - **Rebuild Statistics** recounts records and streaks from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded.
-- **Import Match History** reads I/O match files you've put in `AppData\Roaming\Fatshark\Darktide\InformationOverload\Import`. It keeps every match already on that PC, adds the ones that aren't there yet, and rebuilds your stats. A match already on the PC, or in one of its backups, is skipped, and new matches take numbers after the PC's own and sit among them by date. A backup is made first, so **Restore Latest Backup** takes the added matches back out and leaves the history as it was.
-- **Import From Power DI** adds the finished missions Power DI saved to your Match History. Wins and losses come in, as long as Power DI still has the mission's own file. Missions that didn't finish, Expeditions, Survival and the shooting range don't. Your own matches are kept, and Power DI's files are not changed. A backup is made first, so **Restore Latest Backup** takes the imported matches back out. A big import saves in batches as memory fills, and every batch goes into that one backup, so one Restore still takes the whole import out. While it runs, **Abort** stops it and keeps any batches already saved; the button then reads **Resume** and carries on where it stopped. A Power DI file too big to load in the memory left is left out, and the result says how many. If the game is already using a lot of memory, it asks you to restart with fewer mods, or **Try Anyway**. While an import runs, the other Your Data actions and deleting matches are greyed out. Importing again adds only Power DI missions that are new, and one you've deleted from Match History stays deleted. Imported matches set no records or bests unless the switch below is on (see [Match History](Match-History#how-do-i-find-a-particular-run)).
-- **Imported Matches Count For Records**, right under it, is off to start. Switch it on and matches imported from Power DI hold records and bests like your own, and their estimated clear times, still shown with a **~**, count for fastest clears, Speedrunning, times to beat and averages. Your stats are recounted when you're back in the Mourningstar, and switching it off takes the imports back out of your records.
+- **Import I/O Match History** reads I/O match files you've put in `AppData\Roaming\Fatshark\Darktide\InformationOverload\Import`. It keeps every match already on that PC, adds the ones that aren't there yet, and rebuilds your stats. A match already on the PC, or in one of its backups, is skipped, and new matches take numbers after the PC's own and sit among them by date. A backup is made first, so **Restore Latest Backup** takes the added matches back out and leaves the history as it was.
+- **Import From Other Mods** adds the finished missions that Power DI, Scores and DOPAMINE saved to your Match History. Wins and losses come in. Missions that didn't finish, Expeditions, Survival and the shooting range don't. A match comes in only if its save has your class, the result, your kills and your damage; one with less is left out and counted. When more than one mod saved the same mission it comes in once, from the mod that saved the most. A DOPAMINE match also gets its squad from a Scoreboard save of the same mission; Scoreboard saves don't come in on their own. A match from before your first I/O match goes under **Unknown Patch**, so it counts under All Patches only. Your own matches are kept, and the other mods' files are not changed. A backup is made first, so **Restore Latest Backup** takes the imported matches back out. A big import saves in batches as memory fills, and every batch goes into that one backup, so one Restore still takes the whole import out. While it runs, **Abort** stops it and keeps any batches already saved; the button then reads **Resume** and carries on where it stopped. A save too big to load in the memory left is left out, and the result says how many. If the game is already using a lot of memory, it asks you to restart with fewer mods, or **Try Anyway**. While an import runs, the other Your Data actions and deleting matches are greyed out. Importing again adds only missions that are new, and one you've deleted from Match History stays deleted. Imported matches set no records or bests unless the switch below is on (see [Match History](Match-History#how-do-i-find-a-particular-run)).
+- **Imported Matches Count For Records**, right under it, is off to start. Switch it on and imported matches hold records and bests like your own, and their estimated clear times, still shown with a **~**, count for fastest clears, Speedrunning, times to beat and averages. Your stats are recounted when you're back in the Mourningstar, and switching it off takes the imports back out of your records.
 
-Read each confirmation before you go ahead, and copy the data folder somewhere safe before you import into a history you care about.
+Each action says how it went in the game's side notification. Read each confirmation before you go ahead, and copy the data folder somewhere safe before you import into a history you care about.
 
 <details><summary>Deleting a match is a different action</summary>
 
@@ -79,6 +80,17 @@ No. Turning off a screen panel only changes what you see. It doesn't stop missio
 - Turn off Psykhanium tracking in **Mod Options** with **Disable All Psykhanium Tracking**.
 - **Stats For Tracked Players**, in **Settings › Counting**, decides whether stats are kept for players you track yourself, as well as Steam friends.
 
+## How do I report a problem?
+
+Open **Settings › Help**.
+
+- **Open Discord** takes you to the I/O channel on Discord.
+- **Make Report** opens a box where you can say what appeared to be the problem, in up to 500 characters, or leave it empty. A report holds your last five matches and game logs. Plus an optional note. Players names and account ids are taken out and not sent to the cloud.
+- **Open Folder** shows the report in `%APPDATA%\Fatshark\Darktide\InformationOverload\Reports`.
+- **Send Report** asks you to confirm, then sends it to the I/O report server. On Windows it sends in the background, so the game carries on as normal. When it's sent, a short code goes to chat. Give that code when you ask about the problem, so your report can be found.
+
+Delete a report from its folder and Help goes back to **No report made yet**, so there's nothing to send. Make a new one.
+
 ## Display and controls
 
 **Settings › Display** has:
@@ -97,7 +109,7 @@ No. Turning off a screen panel only changes what you see. It doesn't stop missio
 - **Settings › Screens**, which game screens show Information Overload's panels: [Other Game Screens](Other-Game-Screens#how-do-i-turn-the-game-screen-panels-on-or-off)
 - The **Havoc Board** tab: [Other Game Screens](Other-Game-Screens#what-does-the-havoc-board-add)
 - The **End Screen** tab, including **Prolong End Screen**: [Other Game Screens](Other-Game-Screens#can-i-keep-the-end-screen-up-longer)
-- **Settings › Tracked Players**, for managing tracked players and picking from recent teammates: [Friends](Friends#how-do-i-add-someone-who-isnt-a-steam-friend)
+- **Settings › Tracked Players**, for managing tracked players, seeing when you last played with each, and picking from recent teammates: [Friends](Friends#how-do-i-add-someone-who-isnt-a-steam-friend)
 - Scoreboard keys, layouts, **Move** and **Reset**, and the **Tracker** tab: [Scoreboard and Tracker](Scoreboard-and-Tracker)
 - **Name Leave Abusers** and the **Leave Abuse** label: [Team](Team#what-does-leave-abuse-mean)
 - Pinning open the names in the menu down the left: [Getting Started](Getting-Started#how-do-i-find-my-way-around-the-dashboard)

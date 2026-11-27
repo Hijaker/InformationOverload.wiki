@@ -30,6 +30,8 @@ Each tab covers one part of the picture:
 
 Every card but **Kill Mix** and your fastest clear can switch between **Chart** and **Table**, and the **Kills** tab splits your kills into **Melee Horde**, **Ranged Horde**, **Elites**, **Specials** and **Bosses**.
 
+On **Damage**, **Kills** and **Team Share**, each mission is a bar, newest on the right. When there are more than fit, drag the chart sideways or use the bar under it. Hover a bar to see that mission's date, map, result and figure, and click it to open the mission. On **Classes**, click a class's row in **Class Comparison** or **Share By Class** to open it in [Classes](Classes).
+
 You can also get here from [Overview](Overview#how-am-i-doing-overall): click its **Recent Form** card.
 
 The graphs only cover the missions you've picked, so set the mode, difficulty and patch before you read one. Trends can show every patch together, and the **Deaths** tab covers every difficulty. [Getting Started](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) explains why that matters. For the full story of what downs you, use [Deaths](Deaths#what-keeps-downing-me).

@@ -141,6 +141,7 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [Can I reset my stats and get them back later?](Settings-and-Your-Data#can-i-reset-my-stats-and-get-them-back-later) Yes. Reset Statistics moves them into a backup, and restoring brings them back, keeping matches played since.
 - [Do late joins and early leaves count toward my records?](Settings-and-Your-Data#do-late-joins-and-early-leaves-count-toward-my-records) Your choice, in Settings › Counting. Changes are recounted once you're back in the Mourningstar.
 - [Does turning off a panel stop I/O recording?](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording) No. Panels only change what you see. Burst Limiter Override and Psykhanium tracking have their own switches.
+- [How do I report a problem?](Settings-and-Your-Data#how-do-i-report-a-problem) Settings › Help: Make Report, with an optional note, then Send Report, and give the code it puts in chat. Open Discord goes to the I/O channel.
 
 ### [Ways to Use the Information](Ways-to-Use-the-Information)
 

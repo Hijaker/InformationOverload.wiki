@@ -31,7 +31,7 @@ The scoreboard shows your whole squad at a glance, over two pages:
 
 **Time In Coherency** is a percentage of the time each operative was alive in the mission. On the **Squad Table** and **Strip**, hover it to see the actual time.
 
-To flip between the pages, hold the scoreboard key and left click. Right click while holding it to bring up a cursor, then hover any figure to see what it counts. You can still walk while you do. On **Squad Cards**, only **Downs** and **Deaths** (when and what) and **Revives** (who) show anything when hovered. On the end screen, click the board to flip it.
+To flip between the pages, hold the scoreboard key and left click. Right click while holding it to bring up a cursor, then hover any figure to see what it counts. You can still walk while you do. On **Squad Cards**, only **Downs** and **Deaths** (when and what) and **Revives** (who) show anything when hovered. On the end screen, click the board to flip it. On a controller, press the button the Tab overlay uses to swap (X, or Square) while you hold the scoreboard to flip it, and **Y** (Triangle) on the end screen.
 
 Like the rest of the dashboard, it keeps your own figures apart from the team's.
 

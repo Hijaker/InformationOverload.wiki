@@ -18,7 +18,7 @@ Open **Friends**. It lists your Steam friends and anyone you've chosen to track.
 
 Track them. Open a saved mission and click **Track** next to their name.
 
-You can also manage who you track in **Settings › Tracked Players**, where you can pick from recent teammates. Steam friends and tracked players are kept apart.
+You can also manage who you track in **Settings › Tracked Players**, where you can pick from recent teammates. Each tracked player's row there says when you last played together and how many missions you shared. Untrack someone and their row stays, greyed with **Track**, until you next open the list, so you can take it back. Steam friends and tracked players are kept apart.
 
 The tracking switch in **Settings › Counting** decides whether stats are kept for players you track as well as Steam friends.
 
