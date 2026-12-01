@@ -33,6 +33,8 @@ The list loads more matches as you scroll down.
 
 **Filter** it by **Result**, **Date**, **Your Class**, **Team Had**, **Played With (All Of)** and **Maps**. Havoc adds **Modifiers (All Of)** and **Enemy Type**. The **Mode**, **Difficulty** and **Patch** choices at the top of the page narrow it first.
 
+**Mode** here has a third choice, **Private**, which lists your private games, Havoc and Non-Havoc together, whether they count or not. Its **Difficulty** lists both modes' difficulties, and Havoc's filters apply to its Havoc games. You can open, fix and delete a private game there as from any list. A private game that counts shows under its own mode too, as any counted match does. Your SoloPlay matches are listed there too, and only there: they never count towards records, stats or streaks, whatever **Count Private Games** says, and you can open and delete them as you would a private game. A SoloPlay Havoc match an older version saved as a public one, with nobody in it but you, moves there on its own. Other pages keep the mode you had before you picked **Private**. See [Do private games count?](Settings-and-Your-Data#do-private-games-count)
+
 - **Team Had** picks the classes your teammates played.
 - **Played With (All Of)** picks the players you were with.
 - **Modifiers (All Of)** picks Havoc modifiers.
@@ -41,7 +43,7 @@ The list loads more matches as you scroll down.
 
 ## What are my averages, highs and lows?
 
-Open the **Summary** tab. It sums up every mission your filters let through, and the **Statistic** choice switches it between **Average**, **Max** and **Min**.
+Open the **Summary** tab. It sums up every mission your filters let through, and the **Statistic** choice switches it between **Average**, **Max** and **Min**. On **Private** it sums up only the private games that count, never a SoloPlay match, and says **No Counted Matches** when none do.
 
 It covers:
 

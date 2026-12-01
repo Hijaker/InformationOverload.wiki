@@ -64,13 +64,21 @@ These are partial missions: I/O only saw part of the run. A partial mission only
 
 Recounting can change your summaries, but not what happened in a saved mission.
 
-The switches are **Late-Join Partial Missions**, **Rejoined Partial Missions** and **Early-Leave Missions**, all on by default. The same tab has **Boss Maps: Time To The Boss Death**, which stops the clear time on boss maps when the final boss dies.
+The switches are **Late-Join Partial Missions**, **Rejoined Partial Missions** and **Early-Leave Missions**, all on by default. The same tab has **Boss Maps: Time To The Boss Death**, which stops the clear time on boss maps when the final boss dies, **Count Private Games** (see below), and, last, **Imported Matches Count For Records**, the same switch as in **Settings › Data**.
 
 <details><summary>Fastest clear times have a rule of their own</summary>
 
 For Speedrunning stats and fastest times, only Havoc 40 lets a partial run count. On other difficulties you still see the time, but it won't set a record unless it was a full run. As long as you're there when the map ends, your time is saved. See [Speedrunning](Speedrunning#why-didnt-my-run-set-a-record).
 
 </details>
+
+## Do private games count?
+
+Not unless you switch them on. A private game is kept as data only: out of your streaks and your mission records, though its weapon and damage bests still count.
+
+Your private games are always in Match History: pick **Private** in its **Mode** choice to see them, Havoc and Non-Havoc together, counted or not, and fix or delete them there. Your SoloPlay matches are listed under **Private** too. They never count, whatever **Count Private Games** says.
+
+Switch on **Count Private Games** in **Settings › Counting** and your private games count like any other match, the ones already saved included: they count towards records, streaks and averages, and show under their own mode in Match History too. A private game you leave part way counts as an early leave, as a public one does. Switch it off again and they go back to data only. Changes are recounted when you're back in the Mourningstar.
 
 ## Does turning off a panel stop I/O recording?
 
@@ -84,6 +92,7 @@ No. Turning off a screen panel only changes what you see. It doesn't stop missio
 
 Open **Settings › Help**.
 
+- **Reset Tutorial** plays I/O's first-open intro again the next time I/O opens, and its tip on the next End Screen.
 - **Open Discord** takes you to the I/O channel on Discord.
 - **Make Report** opens a box where you can say what appeared to be the problem, in up to 500 characters, or leave it empty. A report holds your last five matches and game logs. Plus an optional note. Players names and account ids are taken out and not sent to the cloud.
 - **Open Folder** shows the report in `%APPDATA%\Fatshark\Darktide\InformationOverload\Reports`.
@@ -97,10 +106,11 @@ Delete a report from its folder and Help goes back to **No report made yet**, so
 
 - **Number Format**: **Compact K/M** or **Full Numbers**
 - **Favourite Class**, marked in the Overview classes table
-- **Preferred Mode**, the mode every page starts on: **Havoc**, **Non-Havoc** or **Last Game**
 - **Pages Keep Your Place**, so when you go to another page and come back, you're where you left off
 - **Mission Timer**, the mission clock in the top left while you play
 - **Name Leave Abusers**, which can hide names in the section on players leaving and show only the counts
+
+Pages open on the Mode, Difficulty and Patch you last picked. Before you pick one, they open on the mode of your last match.
 
 **Mod Options** holds the two keybinds, **I/O's Key** (listed there as **Open Information Overload**, and Tab by default) for the dashboard and **Scoreboard Key**, and the switch for Psykhanium tracking. Most display and screen choices are on the dashboard's own **Settings** page.
 

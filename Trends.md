@@ -14,7 +14,9 @@
 
 Open **Trends**. It turns your mission history into graphs, so you can see how your wins and losses, damage, kills, deaths and clear times change from one mission to the next.
 
-On **Win Rate Over Time**, pick **Last 5**, **Last 10** or **All So Far** to set how many missions each point on the line is worked out over. Hover a dot to see which missions it counts and how many you won. Click a mission to open it.
+On **Results**, **Missions Per Day** comes first and **Win Rate Over Time** under it.
+
+On **Win Rate Over Time**, pick **Last 5**, **Last 10** or **All So Far** to set how many missions each point on the line is worked out over. Hover a dot to see which missions it counts and how many you won. Click a mission to open it. As a **Table** it shows twenty rows, with **Show All** under it for the rest and **Show Fewer** to take them back.
 
 Each tab covers one part of the picture:
 

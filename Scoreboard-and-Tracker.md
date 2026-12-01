@@ -67,7 +67,7 @@ Its settings are on the **Tracker** tab:
 - **Tracker Panel Position** and **Tracker Panel Position In The Esc Menu** each have **Move** and **Reset**.
 - **Tracker Panel Size** sets its size everywhere but the Esc menu, from 50% to 120%. It starts at the size that fits in the corner above Penances, and **Reset** puts it back.
 
-To see a mission clock in the top left of the screen while you play, turn on **Mission Timer** in **Settings › Display**.
+To see a mission clock in the top left of the screen while you play, turn on **Mission Timer** in **Settings › Display**. It hides whenever the game hides its own HUD, such as in a cutscene.
 
 <details><summary>The two kill streaks in the picture</summary>
 

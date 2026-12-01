@@ -54,13 +54,13 @@ For your full history with one friend, see [Friends](Friends#how-have-i-done-pla
 
 ## Can the mission board show how I've done on a map?
 
-Yes. Hover a mission to see a **Map Briefing** with your record on that map. The briefing has no switch of its own; it's on whenever the **Mission Board** screen is. The optional **What Downs You Here** and **Won Here With** sections add what's downed you on that map and who you've won it with, so you know what you're picking.
+Yes. Hover a mission to see a **Map Briefing** with your record on that map. Click a mission to pick it and the briefing goes away, so the game's own details show. The briefing has no switch of its own; it's on whenever the **Mission Board** screen is. The optional **What Downs You Here** and **Won Here With** sections add what's downed you on that map and who you've won it with, so you know what you're picking.
 
 For what downs you across all maps, see [Deaths](Deaths#what-keeps-downing-me). For your fastest clear on a map, see [Speedrunning](Speedrunning#whats-my-fastest-time-on-a-map).
 
 ## What does the Havoc Board add?
 
-<p align="center"><img src="images/havoc.jpg" alt="Havoc Board: the Strike Team's four Assignments across the top with their votes, your record on the shown map, its modifiers, the Briefing tab and the latest runs along the bottom" width="680"></p>
+<p align="center"><img src="images/havoc.jpg" alt="Havoc Board: the Strike Team's Assignments across the top with their votes, your record on the shown map, its modifiers, the Briefing tab and the latest runs along the bottom, with your Weekly Best under the Assignment Rank badge" width="680"></p>
 
 The **Havoc Board** is a remade Havoc screen. It shares your Havoc Assignment and votes with anyone in your Strike Team running I/O, and shows you theirs, each with your own record on its map.
 
@@ -68,14 +68,18 @@ The **Havoc Board** is a remade Havoc screen. It shares your Havoc Assignment an
 - If a teammate lets others start their Assignment and has voted for it themselves, press **Play** on it to start the mission vote.
 - When a start is blocked, the board says who's blocking it and why, such as a teammate who's still loading or has Rewards to claim.
 - A tile's post button sends its Assignment and modifiers to the Strike Team chat.
+- The game's **Help** tour lights each part where the board puts it, such as the reset line under your record and your Assignment Rank badge.
 
-Its tab in Settings has three switches. The first two are on to start with, and Auto-Claim Weekly Rewards is off until you turn it on. All three stop while the Havoc screen is off in Settings › Screens:
+Its tab in Settings has four switches. Strike Team Sharing, Let Teammates Start Your Assignment and Extra Map Screenshots are on to start with, and Auto-Claim Weekly Rewards is off until you turn it on. All four stop while the Havoc screen is off in Settings › Screens:
 
-- **Havoc Board** shares your Assignment and votes, and shows you theirs.
+- **Strike Team Sharing** shares your Assignment and votes, and shows you theirs.
 - **Let Teammates Start Your Assignment** lets teammates on the board start the mission vote on your Assignment once you've voted for it yourself.
 - **Auto-Claim Weekly Rewards** claims your Havoc weekly reward cache for you when you get to the Mourningstar.
+- **Extra Map Screenshots** fades through player screenshots of the mission on show, from io.cogitator.tools, on its picture all the time the Havoc screen is open. That's your own Assignment, or a teammate's while you're looking at theirs. Put the mouse over the picture to stop on the one showing. Click it to go forward one and right click to go back one. The dots in its corner fade along with the pictures. Your own map's screenshots stay loaded for the rest of the game session, so they show at once when you open the screen again. A map with no screenshots there keeps the game's own picture.
 
-The last two only work while the **Havoc Board** switch is on.
+Let Teammates Start Your Assignment only works while the **Strike Team Sharing** switch is on. Auto-Claim Weekly Rewards works either way.
+
+The side panel has no Reward Cache and no Deployments until Demotion words. Your Highest Assignment Rank This Week shows under your Assignment Rank badge as **Weekly Best** while your own Assignment is shown, and the Deployments until Demotion pips are larger, just above Party Finder.
 
 ## What does the end screen show me?
 
