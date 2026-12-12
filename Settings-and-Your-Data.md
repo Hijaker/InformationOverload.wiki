@@ -25,11 +25,15 @@ What's saved can include:
 - Your damage and the team's, kills by type, useful damage and overkill, and your biggest attacks.
 - Downs, deaths, disables, pickups, friendly fire, bosses, clutches and players leaving.
 - What happened when in the fight, kill streaks, and any records for your class.
+- How long you were in coherency with your squad, and how far you were from them on average.
+- What your own talents and blessings were seen doing in the mission.
 - Your saved Psykhanium sessions, and what's needed to compare them.
 
 <details><summary>What a saved loadout can't tell you</summary>
 
-A saved loadout is the gear and choices you had in that mission. It can't prove exactly what every talent was doing at every hit, and the mod doesn't work out how much damage each talent or blessing added.
+A saved loadout is the gear and choices you had in that mission. It can't prove exactly what every talent was doing at every hit.
+
+With **Track** on, the mission's **Build** tab also shows what your own talents and blessings were seen doing, such as how many of your hits had a bonus active. Those are counts of what was seen, and a count can't always single out what one talent or blessing added. Teammates' talents and blessings aren't read.
 
 </details>
 
@@ -37,10 +41,10 @@ A saved loadout is the gear and choices you had in that mission. It can't prove 
 
 Yes. **Reset Statistics** moves your stats into a backup once you confirm, and keeps your settings. **Restore Latest Backup** or **Restore All Backups** brings that backup back, and keeps any matches you've played since the reset.
 
-They're all in the **Your Data** section under **Settings › Data**:
+They're all under **Settings › Data**, in its **Your Data** and **Import** cards:
 
 - **Reset Statistics** moves your stats into a backup once you confirm. Your settings stay.
-- **Restore Latest Backup** or **Restore All Backups** brings back the backup you pick, and keeps matches you've played since. A backup made by an import takes the matches that import added back out, and one made by deleting several matches brings them back.
+- **Restore Latest Backup** or **Restore All Backups** brings back the backup you pick, and keeps matches you've played since. A backup made by an import takes the matches that import added back out, and one made by deleting matches brings them back.
 - **Delete Backups** removes those backups for good, and leaves your current stats alone.
 - These rows are always there. With no backup they're greyed out and say so.
 - **Rebuild Statistics** recounts records and streaks from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded.
@@ -52,7 +56,7 @@ Each action says how it went in the game's side notification. Read each confirma
 
 <details><summary>Deleting a match is a different action</summary>
 
-Deleting a match isn't the same as deleting backups. **Delete Match**, on a mission opened from Match History, removes that one mission for good and recounts records and streaks without it. See [Match History](Match-History#how-do-i-delete-a-match).
+Deleting a match isn't the same as deleting backups. **Delete Match**, on a mission opened from Match History, removes that one mission and recounts records and streaks without it. A backup is made first, so **Restore Latest Backup** brings it back, except for a SoloPlay match, which can't be undone. See [Match History](Match-History#how-do-i-delete-a-match).
 
 </details>
 
@@ -64,7 +68,7 @@ These are partial missions: I/O only saw part of the run. A partial mission only
 
 Recounting can change your summaries, but not what happened in a saved mission.
 
-The switches are **Late-Join Partial Missions**, **Rejoined Partial Missions** and **Early-Leave Missions**, all on by default. The same tab has **Boss Maps: Time To The Boss Death**, which stops the clear time on boss maps when the final boss dies, **Count Private Games** (see below), and, last, **Imported Matches Count For Records**, the same switch as in **Settings › Data**.
+The switches are **Late-Join Partial Missions**, **Rejoined Partial Missions** and **Early-Leave Missions**, all on by default. The same tab has **Boss Maps: Time To The Boss Death**, which stops the clear time on boss maps when the final boss dies, **Keep Private Games Separate** (see below), and, last, **Imported Matches Count For Records**, the same switch as in **Settings › Data**.
 
 <details><summary>Fastest clear times have a rule of their own</summary>
 
@@ -72,19 +76,26 @@ For Speedrunning stats and fastest times, only Havoc 40 lets a partial run count
 
 </details>
 
+## I picked No when a new patch came out. Can I still split it?
+
+Yes. **Split Patch Records** shows at the top of the **Your Data** card in **Settings › Data** after you pick No, and **Split** gives the new patch its own records, as if you had picked Yes on the day.
+Every match keeps the game version it was played on, so I/O knows which matches belong to the new patch. Matches from before that go by the day the patch came out.
+
 ## Do private games count?
 
-Not unless you switch them on. A private game is kept as data only: out of your streaks and your mission records, though its weapon and damage bests still count.
+Yes, but on their own. With **Keep Private Games Separate** on, as it ships, your private games count in a mode of their own, **Private**, with their own records, bests and streaks, apart from your public games.
 
-Your private games are always in Match History: pick **Private** in its **Mode** choice to see them, Havoc and Non-Havoc together, counted or not, and fix or delete them there. Your SoloPlay matches are listed under **Private** too. They never count, whatever **Count Private Games** says.
+Your private games are always in Match History: pick **Private** in its **Mode** choice to see them, every mode together, and fix or delete them there. Your SoloPlay matches are listed under **Private** too. They never count, whatever **Keep Private Games Separate** says.
 
-Switch on **Count Private Games** in **Settings › Counting** and your private games count like any other match, the ones already saved included: they count towards records, streaks and averages, and show under their own mode in Match History too. A private game you leave part way counts as an early leave, as a public one does. Switch it off again and they go back to data only. Changes are recounted when you're back in the Mourningstar.
+Switch off **Keep Private Games Separate** in **Settings › Counting** and your private games count with your other games in Havoc, Non-Havoc, Expeditions or Mortis Trials, the ones already saved included: their records, bests, streaks and averages go in with the rest, and they show under their own mode in Match History too. A private game you leave part way counts as an early leave, as a public one does. Switch it on again and they go back to **Private**. Changes are recounted when you're back in the Mourningstar.
 
 ## Does turning off a panel stop I/O recording?
 
 No. Turning off a screen panel only changes what you see. It doesn't stop missions being recorded. To stop collecting one kind of information, use its own switch:
 
 - Switch off **Burst Limiter Override**, under **Recording** in **Settings › Data**, if you don't want to collect that Ogryn proc information.
+- Switch off **Squad Proximity**, also under **Recording**, to stop saving how long you were in coherency and how far you were from your teammates. While it's off, a mission's **Overview** doesn't show its **Squad Proximity** card.
+- **Track**, under **Recording** too, picks what each match records of your own talents and blessings: **All**, as it ships, **Nothing**, or **Customise**. **Customise** lets you switch **Talents**, **Melee Blessings** and **Ranged Blessings** on or off, and pick the classes it records for under **Record When Playing**. Its help marks it Experimental.
 - Turn off Psykhanium tracking in **Mod Options** with **Disable All Psykhanium Tracking**.
 - **Stats For Tracked Players**, in **Settings › Counting**, decides whether stats are kept for players you track yourself, as well as Steam friends.
 
@@ -94,7 +105,7 @@ Open **Settings › Help**.
 
 - **Reset Tutorial** plays I/O's first-open intro again the next time I/O opens, and its tip on the next End Screen.
 - **Open Discord** takes you to the I/O channel on Discord.
-- **Make Report** opens a box where you can say what appeared to be the problem, in up to 500 characters, or leave it empty. A report holds your last five matches and game logs. Plus an optional note. Players names and account ids are taken out and not sent to the cloud.
+- **Make Report** opens a box where you can say what appeared to be the problem, in up to 500 characters, or leave it empty. A report holds your last five matches and game logs. Plus an optional note. Players' names and account ids are taken out and not sent to the cloud.
 - **Open Folder** shows the report in `%APPDATA%\Fatshark\Darktide\InformationOverload\Reports`.
 - **Send Report** asks you to confirm, then sends it to the I/O report server. On Windows it sends in the background, so the game carries on as normal. When it's sent, a short code goes to chat. Give that code when you ask about the problem, so your report can be found.
 
@@ -107,10 +118,10 @@ Delete a report from its folder and Help goes back to **No report made yet**, so
 - **Number Format**: **Compact K/M** or **Full Numbers**
 - **Favourite Class**, marked in the Overview classes table
 - **Pages Keep Your Place**, so when you go to another page and come back, you're where you left off
-- **Mission Timer**, the mission clock in the top left while you play
+- **Pages Open On**: **Last Played** opens on the mode of your newest match, **Last Picked** on the mode you last chose
 - **Name Leave Abusers**, which can hide names in the section on players leaving and show only the counts
 
-Pages open on the Mode, Difficulty and Patch you last picked. Before you pick one, they open on the mode of your last match.
+Pages open on the Difficulty and Patch you last picked. On **Last Played** they open on the mode of your last match. On **Last Picked** they open on the Mode you last picked, and before you pick one, on the mode of your last match.
 
 **Mod Options** holds the two keybinds, **I/O's Key** (listed there as **Open Information Overload**, and Tab by default) for the dashboard and **Scoreboard Key**, and the switch for Psykhanium tracking. Most display and screen choices are on the dashboard's own **Settings** page.
 
@@ -118,9 +129,10 @@ Pages open on the Mode, Difficulty and Patch you last picked. Before you pick on
 
 - **Settings › Screens**, which game screens show Information Overload's panels: [Other Game Screens](Other-Game-Screens#how-do-i-turn-the-game-screen-panels-on-or-off)
 - The **Havoc Board** tab: [Other Game Screens](Other-Game-Screens#what-does-the-havoc-board-add)
-- The **End Screen** tab, including **Prolong End Screen**: [Other Game Screens](Other-Game-Screens#can-i-keep-the-end-screen-up-longer)
+- The **End Screen** tab, including **Open Debrief Automatically** and **Prolong End Screen**: [Other Game Screens](Other-Game-Screens#can-i-keep-the-end-screen-up-longer)
 - **Settings › Tracked Players**, for managing tracked players, seeing when you last played with each, and picking from recent teammates: [Friends](Friends#how-do-i-add-someone-who-isnt-a-steam-friend)
-- Scoreboard keys, layouts, **Move** and **Reset**, and the **Tracker** tab: [Scoreboard and Tracker](Scoreboard-and-Tracker)
+- Scoreboard keys, layouts, **Move** and **Reset**, and the **Tracker** tab with the **Mission Timer**: [Scoreboard and Tracker](Scoreboard-and-Tracker)
+- **Live Stats** and **Boss Damage Popup**, on the **Scoreboard** tab: [Scoreboard and Tracker](Scoreboard-and-Tracker#can-i-see-the-squads-damage-without-holding-a-key)
 - **Name Leave Abusers** and the **Leave Abuse** label: [Team](Team#what-does-leave-abuse-mean)
 - Pinning open the names in the menu down the left: [Getting Started](Getting-Started#how-do-i-find-my-way-around-the-dashboard)
 

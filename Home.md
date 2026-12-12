@@ -7,6 +7,7 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [How do I open the scoreboard?](Scoreboard-and-Tracker#how-do-i-open-the-scoreboard) Hold or tap Tab, or whatever you set as I/O's Key, or bind the separate Scoreboard Key. You can also open it on the end screen.
 - [What does the scoreboard show?](Scoreboard-and-Tracker#what-does-the-scoreboard-show) Two pages: Combat for damage, kills, downs and deaths, and Support for revives, saves, time in coherency, blocks and dodges.
 - [Can I change the scoreboard's layout or move it?](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it) Pick Squad Table, Squad Cards, Strip or Off for missions and the end screen, and use Move and Reset to place it.
+- [Can I see the squad's damage without holding a key?](Scoreboard-and-Tracker#can-i-see-the-squads-damage-without-holding-a-key) Yes. Live Stats and Boss Damage Popup, on the Scoreboard tab in Settings, show without a key. Both start off.
 - [Can I see my kill streak and downs during a mission?](Scoreboard-and-Tracker#can-i-see-my-kill-streak-and-downs-during-a-mission) Yes, on the Tracker Panel: beside the Esc menu, with the scoreboard held, while you wait for rescue, or on the end screen.
 
 ### [Other Game Screens](Other-Game-Screens)
@@ -30,8 +31,8 @@ New to I/O? Start at [Getting Started](Getting-Started).
 
 - [How do I find a particular run?](Match-History#how-do-i-find-a-particular-run) Use the Matches tab: sort by date, damage, kills or clear time, and filter by class, map, teammates and more.
 - [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows) The Summary tab shows averages, highs and lows across the runs your filters let through.
-- [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) Up to seven tabs (Overview, End Screen, Build, Damage, Friendly Fire, Deaths, Attacks), plus the squad, classes and modifiers.
-- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. Records and streaks are recounted, and it can't be undone. To delete several at once, use Select on the Matches tab, which keeps a backup.
+- [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) Up to seven tabs (Debrief, Build, Overview, Damage, Friendly Fire, Deaths, Attacks), plus the squad, classes and modifiers.
+- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. A backup is made first, and records and streaks are recounted. To delete several at once, use Select on the Matches tab.
 
 ### [Overview](Overview)
 
@@ -130,7 +131,7 @@ New to I/O? Start at [Getting Started](Getting-Started).
 
 ### [Reading Your Statistics](Reading-Your-Statistics)
 
-- [Is this number mine or the team's?](Reading-Your-Statistics#is-this-number-mine-or-the-teams) Check the label: Your, Whole Team, One Operative or Team Share. Team and class totals include teammates.
+- [Is this number mine or the team's?](Reading-Your-Statistics#is-this-number-mine-or-the-teams) Check the label: Your, Whole Team or Team Share, or the Operative choice on a mission's Damage tab. Team and class totals include teammates.
 - [Why is my useful damage lower than my damage?](Reading-Your-Statistics#why-is-my-useful-damage-lower-than-my-damage) Useful damage leaves out overkill. A 350 hit on an enemy with 100 health left counts as 100 useful damage.
 - [Why don't hits match my shots, swings or kills?](Reading-Your-Statistics#why-dont-hits-match-my-shots-swings-or-kills) One attack can hit several enemies, explode or keep ticking, so hits aren't swings, shots, kills or accuracy.
 - [Why is a number missing or only partly counted?](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted) A dash means not recorded, not zero. Some figures cover fewer missions, and partial missions only cover part of a run.
@@ -140,8 +141,8 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [Where is my history saved, and what's in it?](Settings-and-Your-Data#where-is-my-history-saved-and-whats-in-it) On your PC, in %APPDATA%\Fatshark\Darktide\InformationOverload: missions, squads, damage, incidents.
 - [Can I reset my stats and get them back later?](Settings-and-Your-Data#can-i-reset-my-stats-and-get-them-back-later) Yes. Reset Statistics moves them into a backup, and restoring brings them back, keeping matches played since.
 - [Do late joins and early leaves count toward my records?](Settings-and-Your-Data#do-late-joins-and-early-leaves-count-toward-my-records) Your choice, in Settings › Counting. Changes are recounted once you're back in the Mourningstar.
-- [Do private games count?](Settings-and-Your-Data#do-private-games-count) Only with Count Private Games on, in Settings › Counting. Match History's Private mode lists them either way.
-- [Does turning off a panel stop I/O recording?](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording) No. Panels only change what you see. Burst Limiter Override and Psykhanium tracking have their own switches.
+- [Do private games count?](Settings-and-Your-Data#do-private-games-count) Yes, in their own Private mode, unless you switch off Keep Private Games Separate in Settings › Counting. Then they count with your other games. Match History's Private mode lists them either way.
+- [Does turning off a panel stop I/O recording?](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording) No. Panels only change what you see. Burst Limiter Override, Squad Proximity, talent and blessing tracking and Psykhanium tracking have their own switches.
 - [How do I report a problem?](Settings-and-Your-Data#how-do-i-report-a-problem) Settings › Help: Make Report, with an optional note, then Send Report, and give the code it puts in chat. Open Discord goes to the I/O channel.
 
 ### [Ways to Use the Information](Ways-to-Use-the-Information)

@@ -33,7 +33,7 @@ The list loads more matches as you scroll down.
 
 **Filter** it by **Result**, **Date**, **Your Class**, **Team Had**, **Played With (All Of)** and **Maps**. Havoc adds **Modifiers (All Of)** and **Enemy Type**. The **Mode**, **Difficulty** and **Patch** choices at the top of the page narrow it first.
 
-**Mode** here has a third choice, **Private**, which lists your private games, Havoc and Non-Havoc together, whether they count or not. Its **Difficulty** lists both modes' difficulties, and Havoc's filters apply to its Havoc games. You can open, fix and delete a private game there as from any list. A private game that counts shows under its own mode too, as any counted match does. Your SoloPlay matches are listed there too, and only there: they never count towards records, stats or streaks, whatever **Count Private Games** says, and you can open and delete them as you would a private game. A SoloPlay Havoc match an older version saved as a public one, with nobody in it but you, moves there on its own. Other pages keep the mode you had before you picked **Private**. See [Do private games count?](Settings-and-Your-Data#do-private-games-count)
+**Mode** here always has **Private**, which lists your private games of every mode together. Its **Difficulty** lists every mode's difficulties, an Expedition's or Mortis Trial's named as one, such as Expedition Damnation or Mortis Trial Damnation, and Havoc's filters apply to its Havoc games. You can open, fix and delete a private game there as from any list. With **Keep Private Games Separate** switched off, a private game shows under its real mode too (Havoc, Non-Havoc, Expeditions or Mortis Trials), as any counted match does. Your SoloPlay matches are listed there too, and only there: they never count towards records, stats or streaks, whatever **Keep Private Games Separate** says, and you can open and delete them as you would a private game. A SoloPlay Havoc match an older version saved as a public one, with nobody in it but you, moves there on its own. With it switched off, **Private** is only here, and other pages keep the mode you had before you picked it. See [Do private games count?](Settings-and-Your-Data#do-private-games-count)
 
 - **Team Had** picks the classes your teammates played.
 - **Played With (All Of)** picks the players you were with.
@@ -79,12 +79,12 @@ They're worked out in the Mourningstar the first time. Until then the tab shows 
 
 ## What can I see inside one mission?
 
-Click a run to open it. It has up to seven tabs, **Overview**, **End Screen**, **Build**, **Damage**, **Friendly Fire**, **Deaths** and **Attacks**. A tab only shows when the mission saved what it needs. The top of the page shows the squad, their classes, the difficulty and any modifiers.
+Click a run to open it. It has up to seven tabs, **Debrief**, **Build**, **Overview**, **Damage**, **Friendly Fire**, **Deaths** and **Attacks**. A tab only shows when the mission saved what it needs. The top of the page shows the squad, their classes, the difficulty and any modifiers.
 
-- **Overview:** a graph of the team's damage across the mission, then the result, **Clear Time**, the squad, everyone's damage and share, damage by armour, pickups, downs and kill streaks. A teammate who isn't a Steam friend has a **Track** button (see [Friends](Friends#how-do-i-add-someone-who-isnt-a-steam-friend)).
-- **End Screen:** each mission's End Screen, just as it looked when the mission ended. Click a teammate's card to see theirs. Missions from before Minute By Minute was added show downs and deaths on two lanes instead.
-- **Build:** the weapons, blessings, curios and talent tree of whichever operative you pick, and what their talents did where it was recorded.
-- **Damage:** damage for the whole team or one operative, split into melee, ranged and damage over time, with Bleed, Burn, Soulblaze and Toxin shown on their own. It also shows overkill, and any damage the mod couldn't split.
+- **Debrief:** each mission's End Screen, just as it looked when the mission ended. Click a teammate's card to see theirs. Missions from before Minute By Minute was added show downs and deaths on two lanes instead.
+- **Build:** the weapons, blessings, curios and talent tree of whichever operative you pick, and what their talents did where it was recorded. On your own operative, **What Your Talents Did** and the tooltips on your blessings show what each talent and blessing did in that match. **Track**, under **Recording** in **Settings › Data**, picks what's recorded: **All**, **Nothing**, or **Customise** to choose talents, melee blessings, ranged blessings and the classes.
+- **Overview:** a graph of the team's damage across the mission, then the result, **Clear Time**, the squad, everyone's damage and share, damage by armour, pickups, downs and kill streaks. A Mortis Trial also shows the waves survived, the island and your boon family, and a **Boons** card with the boon you got at each wave. The **Squad Proximity** card shows how much of the mission you spent in coherency with each human teammate, and with any of them, and how far from you each kept on average. An Arbitrator's Cyber-Mastiff gets a row of its own. Switch it off with **Squad Proximity** under **Recording** in **Settings › Data**. A teammate who isn't a Steam friend has a **Track** button (see [Friends](Friends#how-do-i-add-someone-who-isnt-a-steam-friend)).
+- **Damage:** pick **Overall** or one operative with **Operative**, and a kind of damage with **Damage Type**: melee, ranged, **Companion** (a companion's damage, such as a Cyber-Mastiff's), damage over time, or Bleed, Burn, Soulblaze and Toxin on their own. It also shows overkill, damage an enemy's hit cap held back (**Prevented By Hit Cap**), and any damage the mod couldn't split.
 - **Friendly Fire:** who hurt who, and how much.
 - **Deaths:** every down, death and pickup, with what caused it and who helped where it's known.
 - **Attacks:** an operative's kills by type (**Melee Horde**, **Ranged Horde**, **Elites**, **Specials** and **Bosses**) and their biggest attacks: **Biggest Single-Target Hit**, **Biggest Melee Cleave** and **Biggest Single Explosion (One Target)**, with the weapon, enemy and armour where saved.
@@ -111,11 +111,9 @@ Useful damage is the part of a hit that took the enemy's last health. Overkill i
 
 ## How do I delete a match?
 
-Open the mission and click **Delete Match**. It removes that mission for good and recounts your records and streaks without it.
+Open the mission and click **Delete Match**. It removes that mission and recounts your records and streaks without it. A backup is made first, so **Restore Latest Backup** under **Settings › Data** brings it back. A SoloPlay match has no backup, so deleting one can't be undone.
 
 To delete several at once, click **Select** at the right of the **Matches** tab. Tick the matches you want gone, or tick the box in the heading to pick every match your filters show, then click **Delete** with the count on it. Hold the click and drag down the list to tick every row you pass over. A backup is made first, so **Restore Latest Backup** under **Settings › Data** brings them back. **Cancel** or **Back** leaves without deleting anything.
-
-A match deleted on its own page stays deleted, even if you later restore a backup made before it.
 
 <details><summary>Deleting a match isn't a reset</summary>
 

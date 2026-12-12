@@ -39,11 +39,11 @@ Lots of record cards, mission rows and chart points open the mission behind the 
 
 ## How do I make sure I'm comparing like with like?
 
-Set the same filters for both numbers and check how many missions each one comes from. The filters that matter are **Havoc / Non-Havoc**, **Difficulty**, **Patch** and, where a page has it, **Class**.
+Set the same filters for both numbers and check how many missions each one comes from. The filters that matter are **Mode**, **Difficulty**, **Patch** and, where a page has it, **Class**.
 
 Each page only has the filters that fit it. Some pages have **All Patches**; others show one patch at a time.
 
-- **Havoc / Non-Havoc:** Havoc and Non-Havoc results are kept apart.
+- **Mode:** Havoc, Non-Havoc, Expeditions and Mortis Trials results are kept apart, and your private games count on their own under **Private** unless you change that in **Settings › Counting** (see [Settings and Your Data](Settings-and-Your-Data#do-private-games-count)).
 - **Patch:** balance changes can change weapons, enemies and builds. All patches is good for your whole history, while one patch makes comparisons easier to read.
 
 **Example:** a weapon's average across every difficulty tells you something different from its average in Auric missions on the current patch.

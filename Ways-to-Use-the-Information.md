@@ -51,7 +51,7 @@ A cause can be unknown, or more than one thing at once. So use the totals to spo
 Filter **Match History** to your teammates, then look at the results and useful damage on the **Summary** tab. Look at **Trends** with the same filters, and at **Team** for bosses and clutches. Compare missions of a similar difficulty, rather than going by your biggest damage total.
 
 1. In [Match History](Match-History#how-do-i-find-a-particular-run), use the teammate filters, such as **Played With (All Of)** or **Team Had**.
-2. Look at the results and useful damage on the [All](Match-History#what-are-my-averages-highs-and-lows) tab.
+2. Look at the results and useful damage on the [Summary](Match-History#what-are-my-averages-highs-and-lows) tab.
 3. Look at [Trends](Trends#am-i-getting-better-over-time) with the same filters.
 4. Check [Team](Team#which-bosses-has-my-team-taken-down) for bosses and clutches.
 

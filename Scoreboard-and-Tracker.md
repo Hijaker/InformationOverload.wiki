@@ -5,6 +5,7 @@
 | [How do I open the scoreboard?](#how-do-i-open-the-scoreboard) |
 | [What does the scoreboard show?](#what-does-the-scoreboard-show) |
 | [Can I change the scoreboard's layout or move it?](#can-i-change-the-scoreboards-layout-or-move-it) |
+| [Can I see the squad's damage without holding a key?](#can-i-see-the-squads-damage-without-holding-a-key) |
 | [Can I see my kill streak and downs during a mission?](#can-i-see-my-kill-streak-and-downs-during-a-mission) |
 
 </div>
@@ -50,6 +51,17 @@ Because missions and the end screen each have their own choice, **Scoreboard In 
 
 **Remove Game's Scoreboard**, on by default, hides the game's own end-of-mission scoreboard and its prompt while I/O's scoreboard is on.
 
+## Can I see the squad's damage without holding a key?
+
+Yes. The **Scoreboard** tab in Settings has two small overlays that show during a mission without any key. Both start off.
+
+- **Live Stats** shows each operative's damage, kills and HP lost, with their class, biggest damage first. Your name is in gold, and so are the most damage, the most kills and the least HP lost.
+- **Boss Damage Popup** shows for 12 seconds when a boss dies: how much damage each operative did to it, their share, and the total. Damage no listed operative dealt shows as **Other**, so the rows add up to the total. It only counts damage while the switch is on, and leaves out void shields.
+
+Each has a position with **Move** and **Reset**, **Live Stats Position** and **Boss Popup Position**, and a size, **Live Stats Size** and **Boss Popup Size**, from 40% to 120%. Both start at 65%. **Move** shows the overlay itself, filled with example operatives, so you can see where it'll sit.
+
+Neither shows in the Psykhanium or the Mourningstar, behind a menu, or while the game hides its HUD, such as in a cutscene. They both stop while the **Scoreboard** screen is off in **Settings › Screens**.
+
 ## Can I see my kill streak and downs during a mission?
 
 Yes, on the **Tracker Panel**. It shows your mission time, kill streaks, downs and kills. Depending on your settings, it shows beside the Esc menu, with the held scoreboard, while you wait to be rescued, or on the end screen.
@@ -67,7 +79,7 @@ Its settings are on the **Tracker** tab:
 - **Tracker Panel Position** and **Tracker Panel Position In The Esc Menu** each have **Move** and **Reset**.
 - **Tracker Panel Size** sets its size everywhere but the Esc menu, from 50% to 120%. It starts at the size that fits in the corner above Penances, and **Reset** puts it back.
 
-To see a mission clock in the top left of the screen while you play, turn on **Mission Timer** in **Settings › Display**. It hides whenever the game hides its own HUD, such as in a cutscene.
+To see a mission clock in the top left of the screen while you play, turn on **Mission Timer** at the top of **Settings › Tracker**. It hides whenever the game hides its own HUD, such as in a cutscene.
 
 <details><summary>The two kill streaks in the picture</summary>
 

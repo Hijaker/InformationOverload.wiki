@@ -13,7 +13,7 @@
 
 ## How do I see one character's history?
 
-Dossier is the service record of each of your characters. Open **Dossier** and pick an operative from the row along the top. It shows when they first and last deployed, **Missions Won** by difficulty, their total kills, damage, bosses, downs and deaths, **What Downed You**, **Bests** for Havoc and Non-Havoc, the **Weapons** they've carried and their **Fastest Clears** for each map and difficulty. Dossier covers every mission you've saved, whatever mode or patch the other pages are set to. **What Downed You** lists the ten that downed you most; **Show All** brings the rest.
+Dossier is the service record of each of your characters. Open **Dossier** and pick an operative from the row along the top. With more characters than fit, the row shows the ones you played most recently, and its last tab, such as **+3 More**, lists the rest. It shows when they first and last deployed, **Missions Won** by difficulty, their total kills, damage, bosses, downs and deaths, **What Downed You**, **Bests** for Havoc, Non-Havoc and, once you've played one, Expeditions, Mortis Trials and Private, the **Weapons** they've carried and their **Fastest Clears** for each map and difficulty. Dossier covers every mission you've saved, whatever mode or patch the other pages are set to. **What Downed You** lists the ten that downed you most; **Show All** brings the rest. A Pox Hound, Trapper or Mutant that was holding you when something else downed or killed you is counted there as an assist.
 
 Use it to look back at an operative you haven't played in a while, or to compare your characters.
 

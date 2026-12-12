@@ -19,7 +19,7 @@ The **Overview** tab shows:
 
 - **Missions As** the class, a chart of your missions, oldest first. **Compare Classes** opens the **Classes** tab in [Trends](Trends)
 - **Results**, with your win and loss streaks
-- **Mission Bests** and **Most Kills By Type In A Mission**, covering Havoc and Non-Havoc together
+- **Mission Bests** and **Most Kills By Type In A Mission**, covering Havoc and Non-Havoc together, or Expeditions, Mortis Trials or Private alone when the mode is one of those
 - **Bosses And Clutches**
 - the records that belong to one class: **Hyper-Critical** kills for the Hive Scum and **Perils Of The Warp** for the Psyker
 
@@ -46,6 +46,8 @@ These track a few chosen things. They don't measure every talent or blessing.
 
 A saved loadout shows what was equipped and picked for a mission. It can't prove exactly which talents were active at every hit, and I/O can't work out how much damage each talent or blessing added. See [Settings and Your Data](Settings-and-Your-Data) for what's saved.
 
+For a single mission, its **Build** tab shows what your own talents and blessings were seen doing in that match, such as how long a buff was up and how many hits it covered, while **Track** under **Recording** in **Settings › Data** is on. It's experimental, and it shows what each one was doing, not how much damage it added.
+
 </details>
 
 ## Why is a class or tab missing?
@@ -62,7 +64,7 @@ You can switch off **Burst Limiter Override** recording under **Recording** in *
 
 A class breakdown across your teams, like the class shares in **Match History**'s **Summary** tab, covers everyone in your teams who played that class, not just your own characters. On that tab, **Your Class** narrows the missions to the ones you played on that class, but the class breakdown still covers everyone of each class in your teams.
 
-Labels such as **Your**, **Whole Team**, **One Operative** and **Team Share** tell you whose numbers you're looking at. See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
+Labels such as **Your**, **Whole Team** and **Team Share**, and the **Operative** choice on a mission's **Damage** tab, tell you whose numbers you're looking at. See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
 
 </details>
 

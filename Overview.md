@@ -39,7 +39,7 @@ The favourite class is one of the Display settings (see [Settings and Your Data]
 
 ## Why did my best change?
 
-Most likely your filters changed. Overview uses the mode and patch you've picked, across every difficulty, and changing either one can change which result counts as a best.
+Most likely your filters changed. Overview uses the mode and patch you've picked, across every difficulty, and changing either one can change which result counts as a best. Pages open on the mode of your newest match, unless **Pages Open On** in **Settings › Display** is set to **Last Picked**.
 
 Keep the mode and patch in mind when reading any best on this page. How to set them before comparing is under [How do I make sure I'm comparing like with like?](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like)
 

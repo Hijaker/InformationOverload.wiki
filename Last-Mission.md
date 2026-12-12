@@ -16,8 +16,10 @@ Open **Last Mission**. It goes straight to your newest run, losses included, so 
 
 Use it to check:
 
+- the End Screen just as it looked when the mission ended, on the **Debrief** tab;
+- how close your squad kept together, on the **Overview** tab;
 - each operative's weapons, curios and talents, on the **Build** tab;
-- your squad's damage, on the **Damage** tab;
+- your squad's damage, each operative's and each kind, on the **Damage** tab;
 - friendly fire and downs, on the **Friendly Fire** and **Deaths** tabs;
 - the biggest attacks, on the **Attacks** tab.
 

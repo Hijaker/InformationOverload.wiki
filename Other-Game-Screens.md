@@ -41,6 +41,8 @@ On **Character Select**, the **Service Record** shows the chosen operative's res
 <p align="center"><img src="images/charselect.jpg" alt="Character Select: the Service Record for Havoc with missions won, kills, damage, the weapons taken most and what downs them, and the Account Wallet beside Start" width="680"></p>
 
 - **Service Record:** the chosen operative's missions won, kills and damage, one mode at a time. The optional **Weapons Taken Most** and **What Downs Them** sections show the weapons they use most and what downs and grabs them most.
+- With more than one mode, the record takes each in turn, with a dot for each mode. Put the mouse on the record to stay on the one showing, or click a dot to go to that mode.
+- **Modes Shown**, at the top of the **Character Select** tab in Settings, has a line of switches for each difficulty from **Sedition** to **Auric**, and a second for **Havoc**, **Mortis Trials**, **Expeditions** and **Private Games**. A Maelstrom counts with its difficulty. Switch one off to leave it out of the **Service Record**. **Private Games** starts off and the rest start on.
 - **News Bar:** I/O hides the game's news panel while the **Service Record** is on. The **News Bar** puts a remade one in its place. Turn it off and there's no news at all.
 - **Account Wallet:** your account's currencies, moved down beside **Start** while the screen is on. It has no switch of its own.
 
@@ -68,6 +70,7 @@ The **Havoc Board** is a remade Havoc screen. It shares your Havoc Assignment an
 - If a teammate lets others start their Assignment and has voted for it themselves, press **Play** on it to start the mission vote.
 - When a start is blocked, the board says who's blocking it and why, such as a teammate who's still loading or has Rewards to claim.
 - A tile's post button sends its Assignment and modifiers to the Strike Team chat.
+- Hover a modifier to see what it does, in a panel beside the board.
 - The game's **Help** tour lights each part where the board puts it, such as the reset line under your record and your Assignment Rank badge.
 
 Its tab in Settings has four switches. Strike Team Sharing, Let Teammates Start Your Assignment and Extra Map Screenshots are on to start with, and Auto-Claim Weekly Rewards is off until you turn it on. All four stop while the Havoc screen is off in Settings › Screens:
@@ -83,7 +86,7 @@ The side panel has no Reward Cache and no Deployments until Demotion words. Your
 
 ## What does the end screen show me?
 
-Your clear time and any records you set, under the squad. Hover them for the **Mission Debrief**, a card about the whole mission, and click to keep it open. **Back** or Esc closes it, and **Full History** opens the mission in the dashboard. On a controller, **Y** (Triangle) opens it and keeps it open, and closes it again, **B** (Circle) closes it, left and right on the d-pad step through the plates, and up on your own plate switches between your average and the squad's.
+Your clear time and any records you set, bottom left, under the squad. Hover them for the **Mission Debrief**, a card about the whole mission, and click to keep it open. **Back** or Esc closes it, and **Full History** opens the mission in the dashboard. On a controller, **Y** (Triangle) opens it and keeps it open, and closes it again, **B** (Circle) closes it, left and right on the d-pad step through the plates, and up on your own plate switches between your average and the squad's.
 
 The card shows:
 
@@ -93,9 +96,9 @@ The card shows:
 - **New Records**, and where there's room, the **Biggest Hits**: single target, melee cleave and explosion. An explosion only counts as an explosion, never also as the biggest single-target hit.
 - **Minute By Minute:** a bar for each minute of the mission, showing useful damage and kills Per Minute, with each down and death marked when it happened.
 
-The **End Screen** tab in Settings turns **Mission Time And Records**, the **Mission Debrief** and **Minute By Minute** on or off. With **Minute By Minute** off, downs and deaths show on two lanes in the card instead.
+The **End Screen** tab in Settings turns **Mission Time And Records**, the **Mission Debrief** and **Minute By Minute** on or off. **Open Debrief Automatically**, off to start with, opens the debrief by itself when the end screen comes up, as if you'd clicked to keep it open. A click away from the card, **Back**, Esc, or **Y** or **B** on a controller puts it away, and after that hovering works as usual. It also has **Remove Game's Scoreboard**, the same switch as on the **Scoreboard** tab. With **Minute By Minute** off, downs and deaths show on two lanes in the card instead.
 
-**Hide Mission Rating** hides the thumbs asking you to rate the mission. It's on to start with. Hiding them doesn't send a rating for you.
+**Remove Game's Mission Rating** hides the thumbs asking you to rate the mission. It's on to start with. Hiding them doesn't send a rating for you.
 
 You can also open the scoreboard on the end screen, where it has its own layout choice. See [Scoreboard and Tracker](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it).
 

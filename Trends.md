@@ -48,7 +48,7 @@ To look at the weapon itself, compare it in [Weapons](Weapons#which-of-my-weapon
 
 <details><summary>Checking a change fairly</summary>
 
-- Keep the mode, difficulty and patch the same. Havoc and Non-Havoc results are kept apart, and balance changes between patches can change weapons, enemies and builds.
+- Keep the mode, difficulty and patch the same. Havoc, Non-Havoc, Expedition and Mortis Trial results are kept apart, and so are private games while they count in their own Private mode, and balance changes between patches can change weapons, enemies and builds.
 - Compare missions of a similar difficulty, rather than going by your biggest damage total.
 - Check how many missions are behind a figure. A few missions, or one unusual fight, can swing an average a lot.
 - Narrow things down with the filters in [Match History](Match-History#how-do-i-find-a-particular-run), for example one class, one map and wins only, so you compare like with like.

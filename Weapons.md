@@ -15,7 +15,7 @@
 
 Open **Weapons** and click **Compare** to see your weapons side by side. Pick a **Slot** and **Class**, and set the page's filters. Then open each weapon's **Per Hit** tab and compare damage per hit armour by armour, not just the overall average.
 
-Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
+Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. A Psyker's **Brain Burst** and **Smite** get cards of their own under **All Slots**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
 
 **Per Hit** shows:
 
@@ -62,7 +62,7 @@ Open the weapon's **Blessings** tab. It compares the blessing sets you've used o
 
 If one blessing set averages more damage, it might be down to different attacks, targets, difficulty, other talents or teammates. Damage over time muddies it further: not every tick can be traced back to one shot or one blessing.
 
-A saved loadout is the gear and choices you had in each mission. It can't prove exactly what every talent was doing at every hit, and the mod doesn't work out how much damage each talent or blessing added.
+A saved loadout is the gear and choices you had in each mission. It can't prove exactly what every talent was doing at every hit, and the mod doesn't work out how much damage each talent or blessing added. For a single mission, hover one of your blessings on its **Build** tab to see what it was seen doing in that match, while **Track** under **Recording** in **Settings › Data** is on.
 
 For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other) bench. For now it covers the melee slot, and compares your results on each armour with your mission averages for the same loadout or weapon. [Ways to Use the Information](Ways-to-Use-the-Information) walks through a full weapon comparison.
 
@@ -80,7 +80,7 @@ A dash or **Not Recorded** means there's no figure, not that it's zero.
 
 <details><summary>Damage over time is counted separately</summary>
 
-Damage over time is counted on its own where it was recorded, and it can add up to a lot even when a weapon has few direct hits. A mission's **Damage** tab splits melee, ranged and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
+Damage over time is counted on its own where it was recorded, and it can add up to a lot even when a weapon has few direct hits. A mission's **Damage** tab, through its **Damage Type** choice, splits melee, ranged, **Companion** and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
 
 </details>
 

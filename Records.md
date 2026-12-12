@@ -46,7 +46,7 @@ Going back takes you from the mission to Records again. See [What can I see insi
 
 - **Scope.** Changing the mode, patch or class can change which result is your best.
 - **Partial missions.** **Settings › Counting** decides whether missions you joined late, rejoined or left early count towards records. Changes are recounted when you're back in the Mourningstar. The saved missions themselves don't change.
-- **Deleted matches.** [**Delete Match**](Match-History#how-do-i-delete-a-match) removes a mission for good and recounts your records without it.
+- **Deleted matches.** [**Delete Match**](Match-History#how-do-i-delete-a-match) removes a mission and recounts your records without it. A backup is made first, so **Restore Latest Backup** brings it back.
 - **Rebuilds.** **Rebuild Statistics**, under **Settings › Data**, recounts records from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded.
 
 </details>
