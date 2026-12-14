@@ -13,7 +13,7 @@
 
 ## What streaks are tracked?
 
-**Streaks** shows how many times in a row you've done something, now and at your best. You can see them for all your classes together or for one class.
+**Streaks** shows how many times in a row you've done something, now and at your best. You can see them for all your classes together or for one class. Each streak counts within one mode and one patch, across every difficulty, so there's no **All Patches** here.
 
 They include:
 
@@ -21,7 +21,7 @@ They include:
 - wins without being downed, killed or disabled, such as **Wins Without A Down**, **Wins Without A Death**, **Wins Without A Pounce**, **Wins Without A Net** and **Wins Without A Mutant Catch**
 - headshots and kills in a row, and **Kills Without A Down**
 - melee dodges in a row
-- streaks about your team, under **About Your Teammates**, such as games with or without psyker detonations
+- streaks about your team, under **About Your Teammates**, such as games with or without psyker detonations, and Veterans without Field Improvisation
 - Maelstrom results in a row, in Non-Havoc only
 - **Games Without A Peril Detonation**, when Psyker is picked
 
@@ -56,7 +56,7 @@ When you reconnect, the parts of the mission the mod saw can be joined up, but t
 
 <details><summary>Other things that recount streaks</summary>
 
-- **Delete Match**, on a mission opened from [Match History](Match-History#how-do-i-delete-a-match), removes that mission and recounts records and streaks without it. A backup is made first, so **Restore Latest Backup** brings it back.
+- **Delete Match**, on a mission opened from [Match History](Match-History#how-do-i-delete-a-match), removes that mission for good and recounts records and streaks without it.
 - **Rebuild Statistics**, under **Settings › Data**, recounts records and streaks from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded. See [Settings and Your Data](Settings-and-Your-Data).
 - [Psykhanium](Psykhanium#does-training-count-toward-my-records) training is kept apart from your normal records and streaks, so it never adds to a streak.
 

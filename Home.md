@@ -6,14 +6,15 @@ New to I/O? Start at [Getting Started](Getting-Started).
 
 - [How do I open the scoreboard?](Scoreboard-and-Tracker#how-do-i-open-the-scoreboard) Hold or tap Tab, or whatever you set as I/O's Key, or bind the separate Scoreboard Key. You can also open it on the end screen.
 - [What does the scoreboard show?](Scoreboard-and-Tracker#what-does-the-scoreboard-show) Two pages: Combat for damage, kills, downs and deaths, and Support for revives, saves, time in coherency, blocks and dodges.
-- [Can I change the scoreboard's layout or move it?](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it) Pick Squad Table, Squad Cards, Strip or Off for missions and the end screen, and use Move and Reset to place it.
-- [Can I see the squad's damage without holding a key?](Scoreboard-and-Tracker#can-i-see-the-squads-damage-without-holding-a-key) Yes. Live Stats and Boss Damage Popup, on the Scoreboard tab in Settings, show without a key. Both start off.
+- [Can I change the scoreboard's layout or move it?](Scoreboard-and-Tracker#can-i-change-the-scoreboards-layout-or-move-it) Pick Squad Table, Squad Cards, Strip or Off for missions and the end screen. Move And Size, at the top of the Scoreboard tab, opens the Move screen to place and size it.
+- [How do I move or resize the scoreboard and Tracker Panel?](Scoreboard-and-Tracker#how-do-i-move-or-resize-the-scoreboard-and-tracker-panel) Press Move on the Move And Size row, drag any box, or click one for its Scale, Width, Height and place.
+- [What are Live Stats and the Boss Damage Popup?](Scoreboard-and-Tracker#what-are-live-stats-and-the-boss-damage-popup) Two small mission panels, off to start with: each operative's damage, kills and HP lost, and each boss's damage when it dies.
 - [Can I see my kill streak and downs during a mission?](Scoreboard-and-Tracker#can-i-see-my-kill-streak-and-downs-during-a-mission) Yes, on the Tracker Panel: beside the Esc menu, with the scoreboard held, while you wait for rescue, or on the end screen.
 
 ### [Other Game Screens](Other-Game-Screens)
 
 - [How do I turn the game screen panels on or off?](Other-Game-Screens#how-do-i-turn-the-game-screen-panels-on-or-off) In Settings › Screens, one switch per screen. All start on, and each one you turn on gets its own settings tab.
-- [What do the character select and social screens add?](Other-Game-Screens#what-do-the-character-select-and-social-screens-add) Character Select gets the Service Record, News Bar and Account Wallet. Social gets friends' class and level, and records when you hover.
+- [What do the character select and social screens add?](Other-Game-Screens#what-do-the-character-select-and-social-screens-add) Character Select gets the Service Record, with Modes Shown picking which modes it covers, plus the News Bar and Account Wallet. Social gets friends' class and level, and records when you hover.
 - [Can the mission board show how I've done on a map?](Other-Game-Screens#can-the-mission-board-show-how-ive-done-on-a-map) Yes. Hover a mission for a Map Briefing, with optional What Downs You Here and Won Here With sections.
 - [What does the Havoc Board add?](Other-Game-Screens#what-does-the-havoc-board-add) Your Strike Team's Havoc Assignments in one place, with votes, Play on a teammate's, and your record on each map.
 - [What does the end screen show me?](Other-Game-Screens#what-does-the-end-screen-show-me) Your clear time and records under the squad. Hover for a Mission Debrief card with squad plates, averages and Minute By Minute.
@@ -32,7 +33,7 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [How do I find a particular run?](Match-History#how-do-i-find-a-particular-run) Use the Matches tab: sort by date, damage, kills or clear time, and filter by class, map, teammates and more.
 - [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows) The Summary tab shows averages, highs and lows across the runs your filters let through.
 - [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) Up to seven tabs (Debrief, Build, Overview, Damage, Friendly Fire, Deaths, Attacks), plus the squad, classes and modifiers.
-- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. A backup is made first, and records and streaks are recounted. To delete several at once, use Select on the Matches tab.
+- [How do I delete a match?](Match-History#how-do-i-delete-a-match) Open the mission and click Delete Match. Records and streaks are recounted, and it can't be undone. To delete several at once, use Select on the Matches tab, which keeps a backup.
 
 ### [Overview](Overview)
 
@@ -59,9 +60,9 @@ New to I/O? Start at [Getting Started](Getting-Started).
 
 ### [Weapons](Weapons)
 
-- [Which of my weapons hits hardest?](Weapons#which-of-my-weapons-hits-hardest) Use Compare, then each weapon's Per Hit tab: useful damage per hit, armour by armour.
+- [Which of my weapons hits hardest?](Weapons#which-of-my-weapons-hits-hardest) Use Compare, then each weapon's Per Hit tab: damage per hit, armour by armour.
 - [Where did this weapon land its biggest hits?](Weapons#where-did-this-weapon-land-its-biggest-hits) The weapon's By Enemy tab lists its biggest saved hits by enemy type, and its melee cleaves.
-- [Which blessings work best on this weapon?](Weapons#which-blessings-work-best-on-this-weapon) The Blessings tab compares your blessing sets by useful damage per hit, but it can't single out one blessing.
+- [Which blessings work best on this weapon?](Weapons#which-blessings-work-best-on-this-weapon) The Blessings tab compares your blessing sets by damage per hit, but it can't single out one blessing.
 - [Why does my weapon have no per-hit figures?](Weapons#why-does-my-weapon-have-no-per-hit-figures) Its missions recorded few or no hits, or are older matches. Its damage isn't zero.
 
 ### [Trends](Trends)
@@ -87,6 +88,7 @@ New to I/O? Start at [Getting Started](Getting-Started).
 ### [Classes](Classes)
 
 - [How am I doing on each class?](Classes#how-am-i-doing-on-each-class) Pick a class on Classes. Its Overview, Damage and Streaks tabs show its results, records and streaks.
+- [Which builds win most on each class?](Classes#which-builds-win-most-on-each-class) Classes opens on Build History: the builds you and your teammates ran on a class, sorted by Games or Win Rate, with their talents, weapons and curios. All, Me and Teammates pick whose builds count.
 - [What do the extra class tabs track?](Classes#what-do-the-extra-class-tabs-track) Blitz, Point-Blank Barrage, Burst Limiter Override, Crystalline Will and Hyper-Critical records.
 - [Why is a class or tab missing?](Classes#why-is-a-class-or-tab-missing) Classes and their tabs only show once there's something recorded for them.
 - [What if I have two characters of the same class?](Classes#what-if-i-have-two-characters-of-the-same-class) Classes adds together every character of a class. Use Dossier to follow one character on their own.
@@ -127,11 +129,11 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [How do I install it and open it?](Getting-Started#how-do-i-install-it-and-open-it) Install DMF, add InformationOverload after it in the load order, then type /io in chat or press I/O's Key, Tab by default.
 - [What do I do after my first mission?](Getting-Started#what-do-i-do-after-my-first-mission) Nothing to save. Open the dashboard, start at Overview, and check Settings › Screens, which is all on to start with.
 - [How do I find my way around the dashboard?](Getting-Started#how-do-i-find-my-way-around-the-dashboard) Use the navigation rail, page tabs, the breadcrumb and Back. Most cards, rows and points open their mission.
-- [How do I make sure I'm comparing like with like?](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) Use the same Havoc, Difficulty, Patch and Class filters for both, and check how many missions each covers.
+- [How do I make sure I'm comparing like with like?](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) Use the same Mode, Difficulty, Patch and Class filters for both, and check how many missions each covers.
 
 ### [Reading Your Statistics](Reading-Your-Statistics)
 
-- [Is this number mine or the team's?](Reading-Your-Statistics#is-this-number-mine-or-the-teams) Check the label: Your, Whole Team or Team Share, or the Operative choice on a mission's Damage tab. Team and class totals include teammates.
+- [Is this number mine or the team's?](Reading-Your-Statistics#is-this-number-mine-or-the-teams) Check the label, such as Your, Whole Team or Team Share. Team and class totals include teammates.
 - [Why is my useful damage lower than my damage?](Reading-Your-Statistics#why-is-my-useful-damage-lower-than-my-damage) Useful damage leaves out overkill. A 350 hit on an enemy with 100 health left counts as 100 useful damage.
 - [Why don't hits match my shots, swings or kills?](Reading-Your-Statistics#why-dont-hits-match-my-shots-swings-or-kills) One attack can hit several enemies, explode or keep ticking, so hits aren't swings, shots, kills or accuracy.
 - [Why is a number missing or only partly counted?](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted) A dash means not recorded, not zero. Some figures cover fewer missions, and partial missions only cover part of a run.
@@ -141,13 +143,14 @@ New to I/O? Start at [Getting Started](Getting-Started).
 - [Where is my history saved, and what's in it?](Settings-and-Your-Data#where-is-my-history-saved-and-whats-in-it) On your PC, in %APPDATA%\Fatshark\Darktide\InformationOverload: missions, squads, damage, incidents.
 - [Can I reset my stats and get them back later?](Settings-and-Your-Data#can-i-reset-my-stats-and-get-them-back-later) Yes. Reset Statistics moves them into a backup, and restoring brings them back, keeping matches played since.
 - [Do late joins and early leaves count toward my records?](Settings-and-Your-Data#do-late-joins-and-early-leaves-count-toward-my-records) Your choice, in Settings › Counting. Changes are recounted once you're back in the Mourningstar.
+- [I picked No when a new patch came out. Can I still split it?](Settings-and-Your-Data#i-picked-no-when-a-new-patch-came-out-can-i-still-split-it) Yes. Split Patch Records, at the top of Your Data in Settings › Data, gives the new patch its own records.
 - [Do private games count?](Settings-and-Your-Data#do-private-games-count) Yes, in their own Private mode, unless you switch off Keep Private Games Separate in Settings › Counting. Then they count with your other games. Match History's Private mode lists them either way.
-- [Does turning off a panel stop I/O recording?](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording) No. Panels only change what you see. Burst Limiter Override, Squad Proximity, talent and blessing tracking and Psykhanium tracking have their own switches.
+- [Does turning off a panel stop I/O recording?](Settings-and-Your-Data#does-turning-off-a-panel-stop-io-recording) No. Panels only change what you see. Burst Limiter Override, Squad Proximity, Talents & Blessings and Psykhanium tracking have their own switches.
 - [How do I report a problem?](Settings-and-Your-Data#how-do-i-report-a-problem) Settings › Help: Make Report, with an optional note, then Send Report, and give the code it puts in chat. Open Discord goes to the I/O channel.
 
 ### [Ways to Use the Information](Ways-to-Use-the-Information)
 
-- [Did my weapon change actually help?](Ways-to-Use-the-Information#did-my-weapon-change-actually-help) Compare useful damage per hit by armour in Weapons on one scope, then test it in the Psykhanium.
+- [Did my weapon change actually help?](Ways-to-Use-the-Information#did-my-weapon-change-actually-help) Compare damage per hit by armour in Weapons on one scope, then test it in the Psykhanium.
 - [How do I work out why I keep going down?](Ways-to-Use-the-Information#how-do-i-work-out-why-i-keep-going-down) Read the grouped causes in Deaths, open the enemy, then check how many Match History games are behind it.
 - [Is my group getting better?](Ways-to-Use-the-Information#is-my-group-getting-better) Filter Match History by teammate, read the Summary tab, then check Trends and Team at a similar difficulty.
 - [How do I revisit one character or one fast clear?](Ways-to-Use-the-Information#how-do-i-revisit-one-character-or-one-fast-clear) Dossier for one character, Classes for the class, and Speedrunning's source mission for a fast clear.

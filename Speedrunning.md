@@ -25,6 +25,7 @@ To look back at a fast clear, open **Speedrunning**, pick the map and difficulty
 - The **Clear Times** tab in [Trends](Trends) compares your wins, map by map.
 - The end screen shows the **Mission Time** under the squad. See [Other Game Screens](Other-Game-Screens).
 - During a mission, the **Tracker Panel** shows your **Mission Time** and the time left to beat your best. See [Scoreboard and Tracker](Scoreboard-and-Tracker).
+- For a clock on screen the whole time you play, turn on **Mission Timer** on the **Tracker** tab in Settings, under **Move And Size**, and place it on the Move screen. It's the mission's own clock, so it can differ from the saved **Match Time**.
 
 </details>
 
@@ -38,7 +39,7 @@ Saved clear times use **Match Time** from the end-of-match report. Hover a missi
 
 <details><summary>Older matches and the mission clock</summary>
 
-A match saved before the server's time was recorded has a time from the mission's own clock instead. That clock starts and stops at different moments, so the two kinds of time are never compared. On a map with any server-timed clear, Speedrunning and Trends only use server-timed clears, and a server-timed clear ranks above a mission-clock one.
+A match saved before the server's time was recorded has a time from the mission's own clock instead. That clock starts and stops at different moments, so the two kinds of time are never compared. On a map and difficulty with any server-timed clear, Speedrunning and Trends only use server-timed clears, and a server-timed clear ranks above a mission-clock one.
 
 For a mission-clock time on a boss map, **Settings › Counting › Boss Maps: Time To The Boss Death** stops the clock when the final boss dies, rather than at the victory sequence. It doesn't change a server time.
 
@@ -56,7 +57,7 @@ The clock you see while you play and the server's report time things differently
 
 ## Why didn't my run set a record?
 
-Only wins set clear-time records. Losses stay in [Match History](Match-History) but never count. A partial run only sets a record on Havoc 40. On other difficulties you still see its time, but only a full run can set a record. A mission your **Settings › Counting** choices leave out sets no record either.
+Only wins set clear-time records. Losses stay in [Match History](Match-History) but never count. A partial run only sets a record on Havoc 40. On other difficulties you still see its time, but only a full run can set a record. A mission your **Settings › Counting** choices leave out sets no record either. An imported win only sets one while **Imported Matches Count For Records** is on, and its time shows with a **~** because it's an estimate.
 
 <details><summary>Partial runs</summary>
 

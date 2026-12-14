@@ -17,9 +17,11 @@ Open **Team** and click the **Bosses** tab. It lists every boss your teams have 
 
 Team sums up the squads you've played with. Its three tabs are **Bosses**, **Clutches** and **Fun**.
 
+It covers the mode and patch you've picked. On **All Patches** a best also names the patch it was set on.
+
 ## Who has clutched the most?
 
-The **Clutches** tab shows each operative's clutches: missions won with a clutch, and the most clutches, full clutches and semi-clutches in one win, and failed clutches in one loss. Teammates with no clutch wins are counted but not listed. A clutch only counts as a success when a teammate gets back into the fight and the player who clutched survives.
+The **Clutches** tab shows each operative's clutches: missions won with a clutch, and the most clutches, full clutches and semi-clutches in one win, and failed clutches in one loss. Up to ten are listed, you first if you have a clutch win, then the most clutch wins. Anyone else is counted underneath but not listed. A clutch only counts as a success when a teammate gets back into the fight and the player who clutched survives.
 
 What starts a clutch, and how a semi-clutch differs from a full clutch, is under [What counts as a clutch?](#what-counts-as-a-clutch)
 
@@ -48,7 +50,7 @@ The **Fun** tab collects odd team-wide stats, including:
 - Players leaving and rejoining in Havoc, under **Leave Abuse**. With names turned off, this section hides them and shows only the count, as **Leaves To Escape**.
 - Psyker detonations, Veterans without Field Improvisation, downs after a specialist's kick, murders and suicides.
 
-**Hide Fun Stats** folds the section away.
+A record with an arrow opens the mission it was set in. **Hide Fun Stats** folds the section away.
 
 <details><summary>Before judging another player</summary>
 

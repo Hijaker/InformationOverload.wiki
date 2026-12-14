@@ -12,14 +12,14 @@
 
 ## How do I look over the game I just finished?
 
-Open **Last Mission**. It goes straight to your newest run, losses included, so you can look over the game you just finished without hunting for it in a list. The **Last Mission** card on [Overview](Overview) opens the same run.
+Open **Last Mission**. It goes straight to your newest run, losses included, so you can look over the game you just finished without hunting for it in a list. The **Last Mission** tile and card on [Overview](Overview) open the same run.
 
 Use it to check:
 
 - the End Screen just as it looked when the mission ended, on the **Debrief** tab;
-- how close your squad kept together, on the **Overview** tab;
-- each operative's weapons, curios and talents, on the **Build** tab;
-- your squad's damage, each operative's and each kind, on the **Damage** tab;
+- the result, clear time, squad, kill streaks and **Squad Proximity**, on the **Overview** tab;
+- each operative's weapons, curios and talents, and what your own talents and blessings did, on the **Build** tab;
+- your squad's damage, on the **Damage** tab;
 - friendly fire and downs, on the **Friendly Fire** and **Deaths** tabs;
 - the biggest attacks, on the **Attacks** tab.
 

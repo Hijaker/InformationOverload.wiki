@@ -26,13 +26,13 @@ Each tab covers one part of the picture:
 | **Damage** | See how your damage has changed. |
 | **Kills** | See how your kills have changed. |
 | **Deaths** | Spot what keeps getting you. |
-| **Clear Times** | Compare your wins, map by map. On a map with any server-timed clear, only server-timed clears are shown, because the two clocks can't be compared (see [Speedrunning](Speedrunning#how-is-match-time-measured)). |
+| **Clear Times** | Compare your wins, map by map. It counts the same clears Speedrunning does. On a map and difficulty with any server-timed clear, only server-timed clears are shown there, because the two clocks can't be compared (see [Speedrunning](Speedrunning#how-is-match-time-measured)). |
 | **Team Share** | See your useful damage next to the team's. |
 | **Classes** | Compare how much you play each class and how it goes. |
 
-Every card but **Kill Mix** and your fastest clear can switch between **Chart** and **Table**, and the **Kills** tab splits your kills into **Melee Horde**, **Ranged Horde**, **Elites**, **Specials** and **Bosses**.
+Every card but **Kill Mix** and your fastest clear can switch between **Chart** and **Table**, and the **Kills** tab splits your kills into **Melee Horde**, **Ranged Horde**, **Elites**, **Specials** and **Bosses**. DOPAMINE imports have no melee and ranged split, so their horde kills show as **Horde**, which appears only when one of those matches is in view. Kills with no enemy type show as **No Type**, also only when there are some.
 
-On **Damage**, **Kills** and **Team Share**, each mission is a bar, newest on the right. When there are more than fit, drag the chart sideways or use the bar under it. Hover a bar to see that mission's date, map, result and figure, and click it to open the mission. On **Classes**, click a class's row in **Class Comparison** or **Share By Class** to open it in [Classes](Classes).
+On **Damage**, **Kills** and **Team Share**, each mission is a bar, newest on the right. When there are more than fit, drag the chart sideways or use the bar under it. Hover a bar to see that mission's date, map, result and figure, and click it to open the mission. Click a class's row in **Class Comparison**, on **Classes**, or in **Share By Class**, on **Team Share**, to open it in [Classes](Classes).
 
 You can also get here from [Overview](Overview#how-am-i-doing-overall): click its **Recent Form** card.
 
@@ -48,7 +48,7 @@ To look at the weapon itself, compare it in [Weapons](Weapons#which-of-my-weapon
 
 <details><summary>Checking a change fairly</summary>
 
-- Keep the mode, difficulty and patch the same. Havoc, Non-Havoc, Expedition and Mortis Trial results are kept apart, and so are private games while they count in their own Private mode, and balance changes between patches can change weapons, enemies and builds.
+- Keep the mode, difficulty and patch the same. Havoc, Non-Havoc, Expedition and Mortis Trial results are kept apart, and balance changes between patches can change weapons, enemies and builds.
 - Compare missions of a similar difficulty, rather than going by your biggest damage total.
 - Check how many missions are behind a figure. A few missions, or one unusual fight, can swing an average a lot.
 - Narrow things down with the filters in [Match History](Match-History#how-do-i-find-a-particular-run), for example one class, one map and wins only, so you compare like with like.

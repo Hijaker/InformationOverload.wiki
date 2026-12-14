@@ -15,7 +15,9 @@
 
 In the Psykhanium, I/O gives you a weapon bench, so you can test a weapon in training sessions you can repeat. For now it covers your **melee slot**, and shows the operative, weapon, blessings and perks where it can.
 
-While you train, it shows damage, hits, damage per hit, best hit, last hit and a damage-per-second graph of the last 60 seconds, with **Now**, **Last 10 Seconds**, **Best 10 Seconds** and **While Hitting** above it. It also sets your results by armour, where it has them, against your mission averages for the same loadout, under **Same Loadout In Missions**. If you haven't taken that loadout on a mission, it uses the same weapon instead, under **Same Weapon In Missions**.
+While you train, it shows damage, hits, damage per hit, best hit, last hit and a damage-per-second graph of the last 60 seconds, with **Now**, **Last 10 Seconds**, **Best 10 Seconds** and **While Hitting** above it. Under **Best 10 Seconds**, **Bench Best For This Weapon** means none of your saved sessions with that weapon beat it, and **Saved Best** gives the one to beat.
+
+It also sets your results by armour, where it has them, against your mission averages for the same loadout, under **Same Loadout In Missions**. If you haven't taken that loadout on a mission, it uses the same weapon instead, under **Same Weapon In Missions**.
 
 Outside the Psykhanium, the **Psykhanium** page lets you look back at the sessions you saved.
 
@@ -28,13 +30,16 @@ Record a session with each loadout, save both, then compare them. Hit the same t
 3. Equip the second loadout and attack the same targets the same way.
 4. Pick two sessions in **Saved Sessions** and open their comparison.
 
-The comparison shows how long each session ran, damage, hits, damage per hit, **DPS While Hitting**, **Best 10 Seconds**, best hit and the differences by armour. Session A and Session B each get their own line on the same timeline.
+The comparison shows how long each session ran, damage, hits, damage per hit, **DPS While Hitting**, **Best 10 Seconds**, best hit and the differences by armour. **B Against A** gives each difference as a percentage. Session A and Session B each get their own line on the same timeline.
 
 **Managing sessions:**
 
+- **Save Session** and **Reset Session** only show in the Psykhanium, and both ask you to confirm.
 - You need at least five hits to save.
 - **Reset Session** clears the session you're on and keeps your saved ones.
 - **Select** in **Saved Sessions** puts a tick box on each session. Tick two and **Compare** sets them side by side as A and B, or tick any number and **Delete** removes them after asking you to confirm. Hold the click and drag to tick several.
+- Clicking a session starts **Select** with that one already ticked. The first one you tick is A.
+- **Select** is greyed out while an import from other mods is running.
 
 <details><summary>What a comparison can't prove</summary>
 
@@ -57,7 +62,7 @@ What counts as reported damage is explained in [Reading Your Statistics](Reading
 
 No. Training is kept apart from your normal mission records and streaks.
 
-If you'd rather the Psykhanium wasn't tracked at all, you can switch tracking there off in **Mod Options**. Sessions you do save are kept with the rest of I/O's data on your PC.
+If you'd rather the Psykhanium wasn't tracked at all, you can switch on **Disable All Psykhanium Tracking** in **Mod Options**. Sessions you do save are kept with the rest of I/O's data on your PC.
 
 ### Nearby questions
 

@@ -13,7 +13,7 @@
 
 ## Is this number mine or the team's?
 
-Check the label. A mission holds your own stats, the whole team's totals and figures for each teammate. Labels such as **Your**, **Whole Team** and **Team Share** tell you whose they are. On a mission's **Damage** tab, the **Operative** choice picks **Overall** for the whole team or one operative.
+Check the label. A mission holds your own stats, the whole team's totals and figures for each teammate. Labels such as **Your**, **Whole Team** and **Team Share** tell you whose they are. On a mission's **Damage** tab, the **Operative** you pick says whose damage is shown.
 
 The team's damage isn't your damage.
 

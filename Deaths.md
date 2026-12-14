@@ -15,7 +15,7 @@
 
 **Deaths** shows what downed or killed you, so you can see what keeps getting you. It shows your total downs and deaths, per game where it can, and your most lethal enemy.
 
-The numbers cover the mode and patch you've picked, across every difficulty, so check those before reading the totals. See [Getting Started](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) for how that works.
+The numbers cover the mode and patch you've picked, or every patch on **All Patches**, across every difficulty, so check those before reading the totals. See [Getting Started](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) for how that works.
 
 <details><summary>Other places your downs show up</summary>
 
@@ -30,7 +30,9 @@ The numbers cover the mode and patch you've picked, across every difficulty, so 
 
 ## How do I look at one enemy?
 
-Switch between the **Grouped** and **Individual** views, then use the detail choice to pick a group of causes or one enemy. Open an enemy to see its share of your downs and deaths.
+Use **Show** to switch between the **Grouped** and **Individual** views, then use **Detail** to pick a group of causes or one enemy. Open an enemy to see its share of your downs and deaths.
+
+In **Individual** you can also click an enemy to open it. The path along the top takes you back to its group.
 
 ## Why is a cause unknown or shared?
 

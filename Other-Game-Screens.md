@@ -70,7 +70,7 @@ The **Havoc Board** is a remade Havoc screen. It shares your Havoc Assignment an
 - If a teammate lets others start their Assignment and has voted for it themselves, press **Play** on it to start the mission vote.
 - When a start is blocked, the board says who's blocking it and why, such as a teammate who's still loading or has Rewards to claim.
 - A tile's post button sends its Assignment and modifiers to the Strike Team chat.
-- Hover a modifier to see what it does, in a panel beside the board.
+- Hover a modifier to see what it does, beside the board.
 - The game's **Help** tour lights each part where the board puts it, such as the reset line under your record and your Assignment Rank badge.
 
 Its tab in Settings has four switches. Strike Team Sharing, Let Teammates Start Your Assignment and Extra Map Screenshots are on to start with, and Auto-Claim Weekly Rewards is off until you turn it on. All four stop while the Havoc screen is off in Settings › Screens:
@@ -93,6 +93,7 @@ The card shows:
 - The squad as plates along the bottom, yours first, each with the operative's name and class. Click a teammate's plate to see their card, set against the squad average.
 - The operative's weapons, kills by enemy type, and useful damage by armour.
 - **Against Your Average:** Damage, Damage Per Min, Kills, Kills Per Min, Boss Damage, Downs, Deaths and Disabled, compared with your earlier missions at that difficulty.
+- On your own card, click **Your Average** beside **Against** to set it against the squad's average instead, and click again to go back.
 - **New Records**, and where there's room, the **Biggest Hits**: single target, melee cleave and explosion. An explosion only counts as an explosion, never also as the biggest single-target hit.
 - **Minute By Minute:** a bar for each minute of the mission, showing useful damage and kills Per Minute, with each down and death marked when it happened.
 
@@ -112,7 +113,7 @@ The two clocks are never compared with each other. The one exception is **Fastes
 
 ## Can I keep the end screen up longer?
 
-Yes. **Prolong End Screen**, on the **End Screen** tab in Settings, keeps the end screen up for up to 10 minutes, or until you press **Continue**. Set it to 0 and it stays until you press **Continue**. After that, a loading screen takes you straight back to the Mourningstar.
+Yes. **Prolong End Screen**, on the **End Screen** tab in Settings, keeps the end screen up for up to 10 minutes, or until you press **Continue**. Set it to 0, where it reads **Indefinite**, and it stays until you press **Continue**. After that, a loading screen takes you straight back to the Mourningstar.
 
 At 1 minute, the default, the end screen closes when the game says, as normal. If you keep it up longer, the mission's server moves on without you, so you go back on your own, not with your squad.
 

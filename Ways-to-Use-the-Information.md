@@ -19,6 +19,7 @@ Compare it in **Weapons** with the same mode, difficulty and patch picked. Look 
 2. Compare damage per hit by armour, and the overkill share beside it.
 3. Look at the [blessing sets](Weapons#which-blessings-work-best-on-this-weapon) and the missions behind them.
 4. For a fairer test of attacks and targets, save and compare sessions in the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other).
+5. To see what your talents and blessings did in one match, open it in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Build** tab.
 
 <details><summary>Why a better average isn't proof</summary>
 
@@ -67,7 +68,7 @@ For one character, use **Dossier** for their history, gear and bests, and **Clas
 
 ### One operative
 
-[Dossier](Dossier#how-do-i-see-one-characters-history) shows that character's history, gear and bests. [Classes](Classes) gives the bigger picture for the class. This matters if you have more than one character of the same class: Dossier keeps them apart, and Classes puts every character of that class together. See [Classes](Classes#what-if-i-have-two-characters-of-the-same-class).
+[Dossier](Dossier#how-do-i-see-one-characters-history) shows that character's history, gear and bests. [Classes](Classes) gives the bigger picture for the class, and its **Build History** tab ranks the builds run on it by games or win rate, yours with **Me** or your teammates' with **Teammates**. This matters if you have more than one character of the same class: Dossier keeps them apart, and Classes puts every character of that class together. See [Classes](Classes#what-if-i-have-two-characters-of-the-same-class).
 
 ### A fast clear
 

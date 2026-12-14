@@ -15,7 +15,7 @@
 
 Open **Weapons** and click **Compare** to see your weapons side by side. Pick a **Slot** and **Class**, and set the page's filters. Then open each weapon's **Per Hit** tab and compare damage per hit armour by armour, not just the overall average.
 
-Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. A Psyker's **Brain Burst** and **Smite** get cards of their own under **All Slots**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
+Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. **Class** narrows them to the weapons one class used. A Psyker's **Brain Burst** and **Smite** get cards of their own too, under **All Slots**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
 
 **Per Hit** shows:
 
@@ -24,7 +24,7 @@ Weapons shows how hard each weapon you've used hits, from the missions you took 
 - overkill
 - the missions behind the weapon's figures.
 
-A weapon with a special attack has a **Hits** choice to show **All Hits**, **Without Special** or **Special Only** (for a ranged weapon, **Regular Attack** or **Special Only**). For Soulblaze, a **Staff** choice splits loadouts with and without the Inferno Force Staff.
+A weapon with a special attack has a **Hits** choice to show **All Hits**, **Without Special** or **Special Only** (for a ranged weapon, **Regular Attack** or **Special Only**). **By Enemy** covers every hit, so it's hidden while **Without Special** or **Special Only** is picked. For Soulblaze, a **Staff** choice splits loadouts with and without the Inferno Force Staff.
 
 The overall per-hit figure depends on what you hit. A weapon you mostly use on hordes can average differently from the same weapon used on elites, and the armour breakdown shows that difference. The points for each mission put the overall average in context.
 
@@ -54,7 +54,7 @@ For your biggest hits with any weapon, see [Records](Records#whats-my-best-ever-
 
 ## Which blessings work best on this weapon?
 
-Open the weapon's **Blessings** tab. It compares the blessing sets you've used on that weapon by total damage per hit, armour by armour, from the missions behind them. If you've only used one set so far, it lists your weapons that have two sets with the current filters. It compares different loadouts in real games, so it can't pick out what any one blessing adds.
+Open the weapon's **Blessings** tab. It puts the two blessing sets you've used most on that weapon side by side, by total damage per hit, armour by armour, from the missions behind them. The blessings that differ between the two are highlighted. If you've only used one set so far, it lists your weapons that have two sets with the current filters. It compares different loadouts in real games, so it can't pick out what any one blessing adds.
 
 **Example:** compare two blessing sets against **Flak** rather than just their overall averages. Check whether one set has only one mission behind it and the other has twenty before you decide.
 
@@ -62,7 +62,7 @@ Open the weapon's **Blessings** tab. It compares the blessing sets you've used o
 
 If one blessing set averages more damage, it might be down to different attacks, targets, difficulty, other talents or teammates. Damage over time muddies it further: not every tick can be traced back to one shot or one blessing.
 
-A saved loadout is the gear and choices you had in each mission. It can't prove exactly what every talent was doing at every hit, and the mod doesn't work out how much damage each talent or blessing added. For a single mission, hover one of your blessings on its **Build** tab to see what it was seen doing in that match, while **Track** under **Recording** in **Settings › Data** is on.
+A saved loadout is the gear and choices you had in each mission. It can't prove exactly what every talent was doing at every hit, and this page doesn't work out how much damage each blessing added. For what your own blessings did in one match, open it in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Build** tab, recorded under **Talents & Blessings** in **Settings › Data**.
 
 For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other) bench. For now it covers the melee slot, and compares your results on each armour with your mission averages for the same loadout or weapon. [Ways to Use the Information](Ways-to-Use-the-Information) walks through a full weapon comparison.
 
@@ -72,7 +72,7 @@ For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do
 
 A weapon can show up here just because it was in a saved loadout, even with few hits recorded. A weapon whose missions recorded no hits at all shows **No Hit Numbers For This Weapon**.
 
-Older matches can be missing figures too. A match saved before hits were split by attack counts towards every choice but **Special Only**, and its Force Staff hits were never counted. A Flamer's **Regular Attack** figures include its burn: its own burn where the match kept it apart, otherwise every burn in the match.
+Older matches can be missing figures too. A match saved before hits were split by attack counts under **All Hits**, and under **Regular Attack** for a ranged weapon. It is left out of **Without Special** and **Special Only**, and its Force Staff hits were never counted. A ranged weapon's **Regular Attack** also counts the hits no attack could be named for. A Flamer's **Regular Attack** figures include its burn: its own burn where the match kept it apart, otherwise every burn in the match.
 
 That doesn't mean the weapon did no damage in those missions. Open a mission in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Damage** tab to see the mission's damage instead.
 
@@ -80,7 +80,7 @@ A dash or **Not Recorded** means there's no figure, not that it's zero.
 
 <details><summary>Damage over time is counted separately</summary>
 
-Damage over time is counted on its own where it was recorded, and it can add up to a lot even when a weapon has few direct hits. A mission's **Damage** tab, through its **Damage Type** choice, splits melee, ranged, **Companion** and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
+Damage over time is counted on its own where it was recorded, and it can add up to a lot even when a weapon has few direct hits. A mission's **Damage** tab splits melee, ranged and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
 
 </details>
 
