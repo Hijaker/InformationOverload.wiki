@@ -45,12 +45,10 @@ Lots of record cards, mission rows and chart points open the mission behind the 
 
 Set the same filters for both numbers and check how many missions each one comes from. The filters that matter are **Mode**, **Difficulty**, **Patch** and, where a page has it, **Class**.
 
-Each page only has the filters that fit it. Some pages have **All Patches**; others show one patch at a time.
+Some pages have **All Patches**; others show one patch at a time.
 
 - **Mode:** Havoc, Non-Havoc, Expeditions, Mortis Trials and Private results are kept apart. Private holds your private games while **Keep Private Games Separate** is on in **Settings › Counting**, as it is to start with.
 - **Patch:** balance changes can change weapons, enemies and builds. All patches is good for your whole history, while one patch makes comparisons easier to read.
-
-**Example:** a weapon's average across every difficulty tells you something different from its average in Auric missions on the current patch.
 
 Pages open on the mode of your newest match. Set **Pages Open On** to **Last Picked** in **Settings › Display** and they open on the mode you last chose instead.
 

@@ -13,9 +13,7 @@
 
 ## How do I see one character's history?
 
-Dossier is the service record of each of your characters. Open **Dossier** and pick an operative from the row along the top. If they don't all fit, the last tab lists the rest, as **+3 More** or however many there are. It shows when they first and last deployed, **Missions Won** by difficulty, their total kills, damage, bosses, downs and deaths, **What Downed You**, **Bests** for Havoc, Non-Havoc and, once you've played one, Expeditions, Mortis Trials and Private, the **Weapons** they've carried and their **Fastest Clears** for each map and difficulty. Dossier covers every mission you've saved, whatever mode or patch the other pages are set to. **What Downed You** lists the ten that downed you most; **Show All** brings the rest. Its **Assists** are times that enemy held you while something else downed or killed you.
-
-Use it to look back at an operative you haven't played in a while, or to compare your characters.
+Dossier is the service record of each of your characters. Open **Dossier** and pick an operative from the row along the top. Dossier covers every mission you've saved, whatever mode or patch the other pages are set to. **What Downed You** lists the ten that downed you most; **Show All** brings the rest. Its **Assists** are times that enemy held you while something else downed or killed you.
 
 ## How do I tell two characters of the same class apart?
 

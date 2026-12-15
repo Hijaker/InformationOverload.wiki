@@ -14,15 +14,6 @@
 
 Open **Last Mission**. It goes straight to your newest run, losses included, so you can look over the game you just finished without hunting for it in a list. The **Last Mission** tile and card on [Overview](Overview) open the same run.
 
-It opens on the **Debrief** tab. Use it to check:
-
-- the End Screen just as it looked when the mission ended, on the **Debrief** tab;
-- the result, clear time, squad, kill streaks and **Squad Proximity**, on the **Overview** tab;
-- each operative's weapons, curios and talents, and what your own talents and blessings did, on the **Build** tab;
-- your squad's damage, on the **Damage** tab;
-- friendly fire and downs, on the **Friendly Fire** and **Deaths** tabs;
-- the biggest attacks, on the **Attacks** tab.
-
 A tab only shows when the mission saved what it needs. Every tab and what's on it is under [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission).
 
 ## Is Last Mission different from Match History?
@@ -31,7 +22,7 @@ No. **Last Mission** opens your newest run in the same views as a mission opened
 
 ## How does my last game compare with older ones?
 
-Go back to **Match History** or **Trends**. Last Mission only shows one run, so you compare it with older ones there.
+Go back to **Match History** or **Trends**.
 
 - In [Match History](Match-History), find the older run in the **Matches** list, or use the **Summary** tab for averages, highs and lows across the runs you filter to (see [What are my averages, highs and lows?](Match-History#what-are-my-averages-highs-and-lows)).
 - In [Trends](Trends), your results are graphed over time.

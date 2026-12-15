@@ -35,7 +35,7 @@ To look back at a fast clear, open **Speedrunning**, pick the map and difficulty
 
 Using the server's time means your connection and your PC make no difference to it. It also means I/O can give you a time for a map you dropped out of, after a crash or similar, as long as you're there when the map ends.
 
-Saved clear times use **Match Time** from the end-of-match report. Hover a mission's **Clear Time** to see where its time came from.
+ Hover a mission's **Clear Time** to see where its time came from.
 
 <details><summary>Older matches and the mission clock</summary>
 
@@ -61,10 +61,8 @@ Only wins set clear-time records. Losses stay in [Match History](Match-History) 
 
 <details><summary>Partial runs</summary>
 
-A partial run is one I/O only saw part of, such as one you joined late or rejoined. As long as you're there when the map ends, your time is saved.
+A partial run is one I/O only saw part of, such as one you joined late or rejoined. 
 
-- On Havoc 40, partial runs count towards **Speedrunning** stats and Fastest Times.
-- On every other difficulty, a partial run's time is shown, but it doesn't set a record because it wasn't a full run.
 - A Havoc 40 win you joined partway through, with no server time, has a **Set Mission Time** button on its mission page so you can type the time in. A typed time counts like a mission-clock time.
 
 </details>

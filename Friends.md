@@ -12,7 +12,7 @@
 
 ## How have I done playing with a friend?
 
-Open **Friends**. It lists your Steam friends and anyone you've chosen to track. Pick a player from the row along the top; anyone who doesn't fit is under **+3 More** or however many there are. For each one it shows your missions and wins together, class results, clutches and which enemies down them.
+Open **Friends**. It lists your Steam friends and anyone you've chosen to track. For each one it shows your missions and wins together, class results, clutches and which enemies down them.
 
 The numbers cover the mode and patch you've picked, or every patch on **All Patches**.
 
@@ -20,7 +20,7 @@ The numbers cover the mode and patch you've picked, or every patch on **All Patc
 
 Track them. Open a saved mission and click **Track** next to their name.
 
-You can also manage who you track in **Settings › Tracked Players**, where you can pick from **Teammates From Your Last Missions**. Each tracked player's row there says when you last played together and how many missions you shared. Untrack someone and their row stays, greyed with **Track**, until you next open the list, so you can take it back. Steam friends and tracked players are kept apart.
+You can also manage who you track in **Settings › Tracked Players**, where you can pick from **Teammates From Your Last Missions**. Untrack someone and their row stays, greyed with **Track**, until you next open the list, so you can take it back. Steam friends and tracked players are kept apart.
 
 **Stats For Tracked Players** at the top of **Settings › Tracked Players** decides whether stats are kept for players you track as well as Steam friends. A tracked player's stats start with your next mission together.
 

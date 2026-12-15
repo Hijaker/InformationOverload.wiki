@@ -15,16 +15,7 @@
 
 ## How do I turn the game screen panels on or off?
 
-Information Overload adds panels to some of the game's own screens, and you pick which in **Settings › Screens**. Click a screen's card to switch it on or off. The cards are in the order you meet them: Main Menu and Mourningstar across the top, and the three Mission screens across the bottom. Hover a card to see what it adds. They're all on to start with, so have a look in case there are some you'd rather not see. Turning one on also gives it its own settings tab, where you can keep just the parts you want.
-
-The screens Information Overload can add to:
-
-- **Character Select:** the **Service Record**, the **News Bar** and the **Account Wallet**.
-- **Squad Social:** friends' class and level, missions together, and records when you hover.
-- **Mission Board:** the **Map Briefing**.
-- **Havoc Board:** your Strike Team's Havoc Assignments in one place.
-- **Scoreboard** and **Tracker:** see [Scoreboard and Tracker](Scoreboard-and-Tracker).
-- **End Screen:** your clear time, records and the **Mission Debrief**.
+Information Overload adds panels to some of the game's own screens, and you pick which in **Settings › Screens**. Click a screen's card to switch it on or off.  Hover a card to see what it adds. They're all on to start with, so have a look in case there are some you'd rather not see. Turning one on also gives it its own settings tab, where you can keep just the parts you want.
 
 <details><summary>Turning a panel off doesn't stop recording</summary>
 
@@ -33,8 +24,6 @@ Turning off a screen panel only changes what you see. It doesn't stop missions b
 </details>
 
 ## What do the character select and social screens add?
-
-On **Character Select**, the **Service Record** shows the chosen operative's results, kills and damage, and the game's own **Account Wallet** moves down beside **Start**. On **Squad Social**, you see each friend's class and level from when you last saw them, your missions together, and records when you hover over someone.
 
 ### Character Select
 
@@ -71,14 +60,13 @@ The **Havoc Board** is a remade Havoc screen. It shares your Havoc Assignment an
 - When a start is blocked, the board says who's blocking it and why, such as a teammate who's still loading or has Rewards to claim.
 - A tile's post button sends its Assignment and modifiers to the Strike Team chat.
 - Hover a modifier to see what it does, beside the board.
-- The game's **Help** tour lights each part where the board puts it, such as the reset line under your record and your Assignment Rank badge.
 
-Its tab in Settings has four switches. Strike Team Sharing, Let Teammates Start Your Assignment and Extra Map Screenshots are on to start with, and Auto-Claim Weekly Rewards is off until you turn it on. All four stop while the Havoc screen is off in Settings › Screens:
+Its tab in Settings has four switches. All four stop while the Havoc screen is off in Settings › Screens:
 
 - **Strike Team Sharing** shares your Assignment and votes, and shows you theirs.
 - **Let Teammates Start Your Assignment** lets teammates on the board start the mission vote on your Assignment once you've voted for it yourself.
 - **Auto-Claim Weekly Rewards** claims your Havoc weekly reward cache for you when you get to the Mourningstar.
-- **Extra Map Screenshots** fades through player screenshots of the mission on show, from io.cogitator.tools, on its picture all the time the Havoc screen is open. That's your own Assignment, or a teammate's while you're looking at theirs. Put the mouse over the picture to stop on the one showing. Click it to go forward one and right click to go back one. The dots in its corner fade along with the pictures. Your own map's screenshots stay loaded for the rest of the game session, so they show at once when you open the screen again. A map with no screenshots there keeps the game's own picture.
+- **Extra Map Screenshots** fades through player screenshots of the mission on show, from io.cogitator.tools, on its picture all the time the Havoc screen is open. That's your own Assignment, or a teammate's while you're looking at theirs. Put the mouse over the picture to stop on the one showing. Click it to go forward one and right click to go back one. Your own map's screenshots stay loaded for the rest of the game session, so they show at once when you open the screen again. A map with no screenshots there keeps the game's own picture.
 
 Let Teammates Start Your Assignment only works while the **Strike Team Sharing** switch is on. Auto-Claim Weekly Rewards works either way.
 
@@ -97,7 +85,7 @@ The card shows:
 - **New Records**, and where there's room, the **Biggest Hits**: single target, melee cleave and explosion. An explosion only counts as an explosion, never also as the biggest single-target hit.
 - **Minute By Minute:** a bar for each minute of the mission, showing useful damage and kills Per Minute, with each down and death marked when it happened.
 
-The **End Screen** tab in Settings turns **Mission Time And Records**, the **Mission Debrief** and **Minute By Minute** on or off. **Open Debrief Automatically**, off to start with, opens the debrief by itself when the end screen comes up, as if you'd clicked to keep it open. A click away from the card, **Back**, Esc, or **Y** or **B** on a controller puts it away, and after that hovering works as usual. It also has **Remove Game's Scoreboard**, the same switch as on the **Scoreboard** tab. With **Minute By Minute** off, downs and deaths show on two lanes in the card instead.
+The **End Screen** tab in Settings turns **Mission Time And Records**, the **Mission Debrief** and **Minute By Minute** on or off. **Open Debrief Automatically**, off to start with, opens the debrief by itself when the end screen comes up, as if you'd clicked to keep it open. A click away from the card, **Back**, Esc, or **Y** or **B** on a controller puts it away, and after that hovering works as usual. With **Minute By Minute** off, downs and deaths show on two lanes in the card instead.
 
 **Remove Game's Mission Rating** hides the thumbs asking you to rate the mission. It's on to start with. Hiding them doesn't send a rating for you.
 

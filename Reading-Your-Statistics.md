@@ -77,12 +77,6 @@ A dash or **Not Recorded** means there's no figure, not that it's zero. Figures 
 
 **Settings › Counting** decides whether those partial missions count towards records and streaks. See [Settings and Your Data](Settings-and-Your-Data).
 
-<details><summary>Reconnects</summary>
-
-When you reconnect, the parts of the mission the mod saw can be joined up. The gap stays missing, so don't assume a streak carried on through it.
-
-</details>
-
 ### Nearby questions
 
 - [How do I make sure I'm comparing like with like?](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) → Getting Started

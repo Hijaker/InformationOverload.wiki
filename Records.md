@@ -13,15 +13,10 @@
 
 ## What's my best ever hit?
 
-Open **Records** on its **Damage** tab. Records is your best-ever moments, not your averages. The **Damage** tab shows your **Biggest Single-Target Hit**, **Biggest Melee Cleave** and **Biggest Explosion**.
-
-Your attack bests live on the **Damage** tab. Things that happened to you and your team, like downs and pickups, are on the **Non-Damage** tab.
+Open **Records** on its **Damage** tab. Records is your best-ever moments, not your averages. 
 
 The **Detail** choice sorts your records:
 
-- overall
-- by armour
-- by enemy
 - by weapon, once you filter by class.
 
 The page follows its **Mode**, **Patch** and **Class** choices, across every difficulty, so changing them can change which result is your best. Pick **All Patches** under **Patch** and each record is your best across every patch, with the patch it was set in.
@@ -40,7 +35,7 @@ Say an enemy has 100 health left and your hit reports 350 damage. That hit only 
 
 Open the mission it came from. Where the mission was saved, click through from the record to see what was going on when you set it, rather than judging the number on its own. A tile that reads **No Longer In Match History** or **Mission Not Recorded** has no mission left to open, and **Set In This Mission** means the mission you're playing now.
 
-Going back takes you from the mission to Records again. See [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) for what a saved mission shows.
+ See [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) for what a saved mission shows.
 
 <details><summary>Why a record can change or disappear</summary>
 
@@ -55,17 +50,11 @@ Going back takes you from the mission to Records again. See [What can I see insi
 
 ## What's the most I've been downed in one mission?
 
-Open the **Non-Damage** tab. It shows the most of each thing in one mission: downs, deaths, Pox Hound pounces, Trapper nets, Mutant catches, pickups, friendly-fire damage and bosses killed, plus the most rituals your team stopped.
+Open the **Non-Damage** tab. 
 
 Each row has three columns: **You**, **Top Operative** (the highest of you and your teammates, with their class) and **Team**. The **Result** choice narrows them to wins or losses. Check whose figure you're reading before you compare.
 
 To find out what keeps downing you, rather than how often, use [Deaths](Deaths#what-keeps-downing-me).
-
-<details><summary>Only what was observed counts</summary>
-
-These records only count what the mod saw. A **partial mission**, one you joined late, rejoined or left early, only covers what you actually played. It doesn't guess at what happened before you joined or while you were disconnected.
-
-</details>
 
 ## Does a record mean I played well?
 

@@ -30,7 +30,7 @@ Record a session with each loadout, save both, then compare them. Hit the same t
 3. Equip the second loadout and attack the same targets the same way.
 4. Pick two sessions in **Saved Sessions** and open their comparison.
 
-The comparison shows how long each session ran, damage, hits, damage per hit, **DPS While Hitting**, **Best 10 Seconds**, best hit and the differences by armour. **B Against A** gives each difference as a percentage. Session A and Session B each get their own line on the same timeline.
+ **B Against A** gives each difference as a percentage. 
 
 **Managing sessions:**
 

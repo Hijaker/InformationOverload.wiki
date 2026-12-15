@@ -44,13 +44,11 @@ It's one of two kill streaks saved for each mission. You'll find them on a missi
 
 Both also reset when you go down, die, reconnect, or the mod loses sight of the mission for a moment. A match saved before they were added shows **Not Recorded**.
 
-Neither is the same as the **Kills Without A Down** streak on this page.
-
 ## Do late joins count toward my streaks?
 
 That's up to you. **Settings › Counting** decides whether missions you joined late, rejoined or left early count towards records and streaks. Changes are recounted when you're back in the Mourningstar.
 
-A partial mission is one I/O only saw part of, such as one you joined late, rejoined or left early. It only covers what you actually played, and doesn't guess at what happened before you joined or while you were disconnected. Recounting can change your summaries, but not what happened in a saved mission.
+ Recounting can change your summaries, but not what happened in a saved mission.
 
 When you reconnect, the parts of the mission the mod saw can be joined up, but the gap stays missing. Don't assume a streak carried on through it.
 

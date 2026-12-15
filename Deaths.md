@@ -13,7 +13,7 @@
 
 ## What keeps downing me?
 
-**Deaths** shows what downed or killed you, so you can see what keeps getting you. It shows your total downs and deaths, per game where it can, and your most lethal enemy.
+**Deaths** shows what downed or killed you, so you can see what keeps getting you.
 
 The numbers cover the mode and patch you've picked, or every patch on **All Patches**, across every difficulty, so check those before reading the totals. See [Getting Started](Getting-Started#how-do-i-make-sure-im-comparing-like-with-like) for how that works.
 
@@ -32,15 +32,13 @@ The numbers cover the mode and patch you've picked, or every patch on **All Patc
 
 Use **Show** to switch between the **Grouped** and **Individual** views, then use **Detail** to pick a group of causes or one enemy. Open an enemy to see its share of your downs and deaths.
 
-In **Individual** you can also click an enemy to open it. The path along the top takes you back to its group.
+In **Individual** you can also click an enemy to open it.
 
 ## Why is a cause unknown or shared?
 
 Sometimes the cause isn't known, or more than one thing had a hand in it. Use the page to spot the same problem coming up again, not as a replay of the last few seconds before every down.
 
 <details><summary>Gaps in what was recorded</summary>
-
-A dash or **Not Recorded** means the value wasn't recorded, not that it's zero.
 
 If you joined late, rejoined or left early, the mission is partial: only the part I/O saw is recorded. Nothing is guessed for the time before you joined or while you were disconnected, and those gaps stay gaps even when a reconnect joins the recorded parts back together.
 
@@ -56,12 +54,6 @@ For example, going down to Trappers again and again is a different problem from 
 2. Open **Deaths** and look at the grouped causes.
 3. Open the enemy on its own.
 4. Check those missions in [Match History](Match-History) and see how many games are behind the number.
-
-<details><summary>Small samples</summary>
-
-A few games, or one unusual fight, can swing a number a lot. A short loss, a mission full of bosses and a long horde fight aren't the same kind of game, so check how many missions are behind a number before you act on it. See [Reading Your Statistics](Reading-Your-Statistics#why-is-a-number-missing-or-only-partly-counted).
-
-</details>
 
 ### Nearby questions
 

@@ -15,14 +15,7 @@
 
 Open **Weapons** and click **Compare** to see your weapons side by side. Pick a **Slot** and **Class**, and set the page's filters. Then open each weapon's **Per Hit** tab and compare damage per hit armour by armour, not just the overall average.
 
-Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. **Class** narrows them to the weapons one class used. Under **All Slots** your weapons come first, then a line, then blitz and damage over time cards, such as a Psyker's **Brain Burst** and **Smite**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
-
-**Per Hit** shows:
-
-- damage per hit by armour: **Unarmoured**, **Flak**, **Maniac**, **Carapace**, **Unyielding** and **Infested**
-- how your hits were spread across each armour
-- overkill
-- the missions behind the weapon's figures.
+Weapons shows how hard each weapon you've used hits, from the missions you took it on.  **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**.  A Psyker's **Brain Burst** and **Smite** get cards of their own too, under **All Slots**. 
 
 A weapon with a special attack has a **Hits** choice to show **All Hits**, **Without Special** or **Special Only** (for a ranged weapon, **Regular Attack** or **Special Only**). **By Enemy** covers every hit, so it's hidden while **Without Special** or **Special Only** is picked. For Soulblaze, a **Staff** choice splits loadouts with and without the Inferno Force Staff.
 
@@ -32,15 +25,13 @@ The overall per-hit figure depends on what you hit. A weapon you mostly use on h
 
 Per-hit figures on this page are total damage per hit, overkill included, with the overkill share beside them. Overkill is the part of a hit past the health the enemy still had.
 
-One attack can hit several enemies, a projectile can hit directly and then explode, and Burning, Bleeding, Soulblaze and Toxin keep doing damage after the attack that caused them. So a hit count isn't how many times you fired, swung or killed, and it isn't your accuracy. See [Reading Your Statistics](Reading-Your-Statistics#why-dont-hits-match-my-shots-swings-or-kills).
+  See [Reading Your Statistics](Reading-Your-Statistics#why-dont-hits-match-my-shots-swings-or-kills).
 
 </details>
 
 <details><summary>Set the scope before comparing</summary>
 
 Compare weapons in the same mode, difficulty and patch. A weapon's average across every difficulty tells you something different from its average in Auric missions on the current patch, and balance changes between patches can change weapons, enemies and builds.
-
-Check how many missions are behind the figures too. A few missions, or one unusual fight, can swing an average a lot. A short loss, a boss-heavy mission and a long horde fight won't give comparable per-hit figures, even with the same gear.
 
 </details>
 
@@ -62,9 +53,9 @@ Open the weapon's **Blessings** tab. It puts the two blessing sets you've used m
 
 If one blessing set averages more damage, it might be down to different attacks, targets, difficulty, other talents or teammates. Damage over time muddies it further: not every tick can be traced back to one shot or one blessing.
 
-A saved loadout is the gear and choices you had in each mission. It can't prove exactly what every talent was doing at every hit, and this page doesn't work out how much damage each blessing added. For what your own blessings did in one match, open it in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Build** tab, recorded under **Talents & Blessings** in **Settings › Data**.
+ For what your own blessings did in one match, open it in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Build** tab, recorded under **Talents & Blessings** in **Settings › Data**.
 
-For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other) bench. For now it covers the melee slot, and compares your results on each armour with your mission averages for the same loadout or weapon. [Ways to Use the Information](Ways-to-Use-the-Information) walks through a full weapon comparison.
+For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other) bench.  [Ways to Use the Information](Ways-to-Use-the-Information) walks through a full weapon comparison.
 
 </details>
 
@@ -76,11 +67,9 @@ Older matches can be missing figures too. A match saved before hits were split b
 
 That doesn't mean the weapon did no damage in those missions. Open a mission in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Damage** tab to see the mission's damage instead.
 
-A dash or **Not Recorded** means there's no figure, not that it's zero.
-
 <details><summary>Damage over time is counted separately</summary>
 
-Damage over time is counted on its own where it was recorded, and it can add up to a lot even when a weapon has few direct hits. A mission's **Damage** tab splits melee, ranged and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
+ A mission's **Damage** tab splits melee, ranged and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
 
 </details>
 

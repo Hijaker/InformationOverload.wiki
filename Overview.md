@@ -13,7 +13,7 @@
 
 ## How am I doing overall?
 
-Open **Overview**. It's the place to start: your results, your latest run, your classes and your headline records on one page, for the mode and patch you've picked, with links to the pages that go deeper. **Mode** picks **Havoc**, **Non-Havoc**, **Expeditions**, **Mortis Trials** or, while **Keep Private Games Separate** is on, **Private**.
+Open **Overview**. It's the place to start: your results, your latest run, your classes and your headline records on one page, for the mode and patch you've picked, with links to the pages that go deeper.
 
 It shows:
 
@@ -27,7 +27,7 @@ It shows:
 
 Click it. A record on Overview opens the mission that set it, so you can see the conditions behind the number.
 
-**Personal Bests** holds the **Biggest Single-Target Hit**, **Biggest Melee Cleave**, **Biggest Explosion**, **Most Kills In A Mission**, **Most Damage In A Mission** and **Fastest Clear**, which names the difficulty it was set on. Most Damage counts your useful damage, not overkill. The **Win Streak**, **Fastest Clear** and **Most Damage** tiles open their missions too.
+Most Damage counts your useful damage, not overkill. The **Win Streak**, **Fastest Clear** and **Most Damage** tiles open their missions too.
 
 For what an open mission shows, see [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission). For more than the headline records, see [Records](Records).
 
@@ -35,7 +35,7 @@ For what an open mission shows, see [What can I see inside one mission?](Match-H
 
 Look at the **Classes** card on Overview. It shows each class you've played, with games, win rate and best win streak, and clicking a class opens it in [Classes](Classes), on its **Build History** tab. You can mark a favourite class in Settings, and it gets a **Favourite** badge here.
 
-The favourite class is one of the Display settings (see [Settings and Your Data](Settings-and-Your-Data)). For one class's results, damage records and streaks in full, see [Classes](Classes).
+The favourite class is one of the Display settings (see [Settings and Your Data](Settings-and-Your-Data)).
 
 ## Why did my best change?
 
