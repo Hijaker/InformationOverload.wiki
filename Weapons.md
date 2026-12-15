@@ -15,7 +15,7 @@
 
 Open **Weapons** and click **Compare** to see your weapons side by side. Pick a **Slot** and **Class**, and set the page's filters. Then open each weapon's **Per Hit** tab and compare damage per hit armour by armour, not just the overall average.
 
-Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. **Class** narrows them to the weapons one class used. A Psyker's **Brain Burst** and **Smite** get cards of their own too, under **All Slots**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
+Weapons shows how hard each weapon you've used hits, from the missions you took it on. Browse the weapon cards on the **Weapons** tab, topped by your **Most Hits**, **Hardest Per Hit**, **Best Into Carapace** and **Kills In A Row**, or line them up side by side on **Compare**. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. **Class** narrows them to the weapons one class used. Under **All Slots** your weapons come first, then a line, then blitz and damage over time cards, such as a Psyker's **Brain Burst** and **Smite**. Open a weapon to see up to three tabs: **Per Hit**, **By Enemy** and **Blessings**.
 
 **Per Hit** shows:
 

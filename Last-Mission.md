@@ -14,7 +14,7 @@
 
 Open **Last Mission**. It goes straight to your newest run, losses included, so you can look over the game you just finished without hunting for it in a list. The **Last Mission** tile and card on [Overview](Overview) open the same run.
 
-Use it to check:
+It opens on the **Debrief** tab. Use it to check:
 
 - the End Screen just as it looked when the mission ended, on the **Debrief** tab;
 - the result, clear time, squad, kill streaks and **Squad Proximity**, on the **Overview** tab;
