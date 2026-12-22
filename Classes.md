@@ -14,13 +14,15 @@
 
 ## How am I doing on each class?
 
-Classes is your record on each class you've played. Open **Classes** and pick a class with **Class** to see its builds, results, damage records and streaks. 
+Classes is your record on each class you've played. Open **Classes** and pick a class with **Class** to see its builds, results, damage records and streaks.
 
 The **Overview** tab shows:
 
 - **Missions As** the class, a chart of your last 40 missions on it, oldest first. Each bar is your damage, gold for a win and red for a loss, and clicking one opens that mission. **Compare Classes** opens the **Classes** tab in [Trends](Trends)
 
 - **Mission Bests** and **Most Kills By Type In A Mission**, covering Havoc and Non-Havoc together, or Expeditions, Mortis Trials or Private alone when that's the mode
+
+- **Revives And Saves**, your **Total Revives** and **Total Saves** on the class, from missions played with someone else
 
 The **Damage** tab shows the class's biggest hits, the same way [Records](Records#whats-my-best-ever-hit) does. Its **Detail** choice groups them overall, by armour, by enemy or by weapon.
 
@@ -34,12 +36,12 @@ Under **Class**, **All**, **Me** and **Teammates** pick whose builds count.
 
 The bar along the top:
 
-- **Clear** takes off every talent and weapon you filter on, and leaves **All**, **Me** or **Teammates** as it is. 
+- **Clear** takes off every talent and weapon you filter on, and leaves **All**, **Me** or **Teammates** as it is.
 - Each talent and weapon you filter on shows as a chip after it. Click a chip to drop that filter. Those that don't fit fold into **+N More**; hover it to see them.
 
 The **Builds** list names each build by its keystone, with its ability, blitz and aura under it, then its weapons. Where two builds share a keystone, the name adds what tells them apart. **Run By** shows how many times you and your teammates ran it. Hover a build to see its whole loadout.
 
-Click a column heading to sort the list by it, and click it again to flip the order.  **Build** sorts by name, **Run By** by your own runs and then your teammates', and **#** goes with **Games**. A build with under five matches is dimmed, and sorting by **Win Rate** puts those after the rest, so one lucky game can't top the list.
+Click a column heading to sort the list by it, and click it again to flip the order. **Build** sorts by name, **Run By** by your own runs and then your teammates', and **#** goes with **Games**. A build with under five matches is dimmed, and sorting by **Win Rate** puts those after the rest, so one lucky game can't top the list.
 
 Click a build to see what it ran:
 
@@ -60,13 +62,13 @@ A win rate from a handful of matches can swing a lot. Check **Games** before you
 
 ## What do the extra class tabs track?
 
-Some classes get extra tabs, each about one piece of their kit. 
+Some classes get extra tabs, each about one piece of their kit.
 
 | Tab | What it records |
 |---|---|
 | **Blitz** | Your best explosions and, for some abilities, total kills and most kills in a mission. |
 | **PBB** | Point-Blank Barrage: the Ogryn's ammo-return records, including per weapon. |
-| **BLO** | Burst Limiter Override: the Ogryn's procs and streaks, per weapon and across all weapons. |
+| **BLO** | Burst Limiter Override: the Ogryn's procs and streaks, per weapon and across all weapons. These count every mode together, whichever **Mode** you pick. |
 | **Crystalline Will** | The Psyker's detonations, with damage and kills per detonation or per mission. |
 
 The Hive Scum's **Hyper-Critical** kills and the Psyker's missions without a peril detonation are cards on the **Overview** tab, not tabs of their own.
@@ -81,7 +83,7 @@ A saved loadout shows what was equipped and picked for a mission. It can't prove
 
 ## Why is a class or tab missing?
 
-A class only shows once you have a recorded mission on it. On **Build History**, the **Class** list also has the classes only your teammates have played, so you can look at their builds. The class tabs work the same way: each one shows once there's something recorded for it.
+A class only shows once you have a recorded mission on it. On **Build History**, the **Class** list also has the classes only your teammates have played, so you can look at their builds; its other tabs say you have no missions on that class. The class tabs work the same way: each one shows once there's something recorded for it.
 
 You can switch off **Burst Limiter Override** recording under **Recording** in **Settings › Data** if you don't want that Ogryn proc data. While it's off, nothing is collected for it.
 
@@ -93,7 +95,7 @@ You can switch off **Burst Limiter Override** recording under **Recording** in *
 
 A class breakdown across your teams, like the class shares in **Match History**'s **Summary** tab, covers everyone in your teams who played that class, not just your own characters. On that tab, **Your Class** narrows the missions to the ones you played on that class, but the class breakdown still covers everyone of each class in your teams.
 
- See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
+See [Reading Your Statistics](Reading-Your-Statistics#is-this-number-mine-or-the-teams).
 
 </details>
 

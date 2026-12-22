@@ -21,8 +21,8 @@ The numbers cover the mode and patch you've picked, or every patch on **All Patc
 
 - A mission's **Deaths** tab in [Match History](Match-History#what-can-i-see-inside-one-mission) lists every down, death and pickup, with what caused it and who helped where it's known.
 - The **Deaths** tab in [Trends](Trends) shows whether the same causes keep coming up over time.
-- The **Non-Damage** tab in [Records](Records) has records for downs, deaths, Pox Hound pounces, Trapper nets, Mutant catches and pickups.
-- On the Mission Board, a map's **Map Briefing** can show **What Downs You Here**, and the **Service Record** on Character Select can show what downs and grabs that operative most. See [Other Game Screens](Other-Game-Screens).
+- The **Non-Damage** tab in [Records](Records) has records for downs, deaths, Pox Hound pounces, Trapper nets, Mutant catches, pickups, revives and saves.
+- On the Mission Board, a map's briefing can show **What Downs You Here**, and the **Service Record** on Character Select can show what downs and grabs that operative most. See [Other Game Screens](Other-Game-Screens).
 - The End Screen card marks each down and death on Minute By Minute at the time it happened, or on two lanes with Minute By Minute off.
 - [Friends](Friends) shows which enemies down your friends.
 

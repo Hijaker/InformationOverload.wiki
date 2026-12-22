@@ -23,9 +23,11 @@ They include:
 - melee dodges in a row
 - streaks about your team, under **About Your Teammates**, such as games with or without psyker detonations, and Veterans without Field Improvisation
 - Maelstrom results in a row, in Non-Havoc only
-- **Games Without A Peril Detonation**, when Psyker is picked
+- **Missions Without A Peril Detonation**, when Psyker is picked
 
 The headshot, kill and dodge streaks only have a current figure during a mission. Between missions their **Current** column shows a dash.
+
+A headshot is a hit on an enemy's head. A Psyker's **Brain Burst** picks its own spot, so it never counts as a headshot, and it neither adds to a headshot streak nor ends one.
 
 Streaks show how consistent you are from one mission to the next. For your single biggest hit, use [Records](Records) instead. Each class's streaks also have their own **Streaks** tab on [Classes](Classes).
 
@@ -48,13 +50,13 @@ Both also reset when you go down, die, reconnect, or the mod loses sight of the 
 
 That's up to you. **Settings › Counting** decides whether missions you joined late, rejoined or left early count towards records and streaks. Changes are recounted when you're back in the Mourningstar.
 
- Recounting can change your summaries, but not what happened in a saved mission.
+Recounting can change your summaries, but not what happened in a saved mission.
 
 When you reconnect, the parts of the mission the mod saw can be joined up, but the gap stays missing. Don't assume a streak carried on through it.
 
 <details><summary>Other things that recount streaks</summary>
 
-- **Delete Match**, on a mission opened from [Match History](Match-History#how-do-i-delete-a-match), removes that mission for good and recounts records and streaks without it.
+- **Delete Match**, on a mission opened from [Match History](Match-History#how-do-i-delete-a-match), removes that mission and recounts records and streaks without it.
 - **Rebuild Statistics**, under **Settings › Data**, recounts records and streaks from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded. See [Settings and Your Data](Settings-and-Your-Data).
 - [Psykhanium](Psykhanium#does-training-count-toward-my-records) training is kept apart from your normal records and streaks, so it never adds to a streak.
 

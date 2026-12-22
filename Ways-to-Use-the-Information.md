@@ -21,7 +21,7 @@
 
 ## How do I work out why I keep going down?
 
- One enemy downing you over many games tells you more than one bad loss.
+One enemy downing you over many games tells you more than one bad loss.
 
 1. In [Deaths](Deaths#what-keeps-downing-me), look at the grouped causes.
 2. Look at the single enemy.
@@ -31,11 +31,11 @@
 
 ## Is my group getting better?
 
- Compare missions of a similar difficulty, rather than going by your biggest damage total.
+Compare missions of a similar difficulty, rather than going by your biggest damage total.
 
 1. In [Match History](Match-History#how-do-i-find-a-particular-run), use the teammate filters, such as **Played With (All Of)** or **Team Had**.
 2. Look at the results and useful damage on the [Summary](Match-History#what-are-my-averages-highs-and-lows) tab.
-3. Look at [Trends](Trends#am-i-getting-better-over-time) with the same filters.
+3. Look at [Trends](Trends#am-i-getting-better-over-time) in the same mode, difficulty and patch.
 4. Check [Team](Team#which-bosses-has-my-team-taken-down) for bosses and clutches.
 
 ## How do I revisit one character or one fast clear?

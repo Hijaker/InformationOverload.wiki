@@ -15,9 +15,9 @@
 
 You need Darktide Mod Framework first. Put the `InformationOverload` folder in Darktide's own `mods` folder, next to the framework, then add `InformationOverload` to `mod_load_order.txt` after the framework. (Your saved stats live somewhere else, in AppData; see [Settings and Your Data](Settings-and-Your-Data#where-is-my-history-saved-and-whats-in-it).) In game, type `/io` or `/io_dashboard` in chat to open the dashboard.
 
-The first time it opens, I/O says hello and shows you round: **Settings › Screens**, the pin that keeps the menu's names open, **Build History** on **Classes**, **Import From Other Mods** in **Settings › Data**, and **Make Report** and **Send Report** in **Settings › Help**. **Reset Tutorial** in **Settings › Help** plays that again.
+The first time it opens, I/O says hello and shows you round: **Settings › Screens**, the pin that keeps the menu's names open, **Build History** on **Classes** if you have missions saved, **Import From Other Mods** in **Settings › Data**, and **Make Report** and **Send Report** in **Settings › Help**. **Reset Tutorial** in **Settings › Help** plays that again.
 
-Coming from 1.1? The first time you open 1.2, I/O's Catch-up shows you what's new instead: **Build History**, your newest match's **Build** tab, **Mortis Trials** in Match History's **Mode** choice, and the **Squad Proximity** and **Talents & Blessings** rows under **Recording** in **Settings › Data**. It closes onto **Overview**. Opening I/O with a tap of its key in a mission leaves the intro and the Catch-up for your next open.
+Coming from 1.1? The first time you open 1.2, I/O's Catch-up shows you what's new instead: **Build History**, your newest match's **Build** tab, **Mortis Trials** in Match History's **Mode** choice, **Live Stats** and **Boss Damage Popup** in **Settings › Tracker**, and the **Squad Proximity** and **Talents & Blessings** rows under **Recording** in **Settings › Data**. It closes onto **Overview**. Opening I/O with a tap of its key in a mission leaves the intro and the Catch-up for your next open.
 
 You can also press **I/O's Key**. It's Tab, unless you change it under **Open Information Overload** in Mod Options.
 

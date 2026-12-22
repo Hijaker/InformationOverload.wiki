@@ -9,7 +9,7 @@
 
 </div>
 
-<p align="center"><img src="images/speed.jpg" alt="Speedrunning: the fastest clear on every map, with its difficulty and date" width="680"></p>
+<p align="center"><img src="images/speed.jpg" alt="Speedrunning: the fastest clear on every map, with its date" width="680"></p>
 
 ## What's my fastest time on a map?
 
@@ -35,11 +35,11 @@ To look back at a fast clear, open **Speedrunning**, pick the map and difficulty
 
 Using the server's time means your connection and your PC make no difference to it. It also means I/O can give you a time for a map you dropped out of, after a crash or similar, as long as you're there when the map ends.
 
- Hover a mission's **Clear Time** to see where its time came from.
+Hover a mission's **Clear Time** to see where its time came from.
 
 <details><summary>Older matches and the mission clock</summary>
 
-A match saved before the server's time was recorded has a time from the mission's own clock instead. That clock starts and stops at different moments, so the two kinds of time are never compared. On a map and difficulty with any server-timed clear, Speedrunning and Trends only use server-timed clears, and a server-timed clear ranks above a mission-clock one.
+A match saved before the server's time was recorded has a time from the mission's own clock instead. That clock starts and stops at different moments, so the two kinds of time are never compared. On a map and difficulty with any server-timed clear, Speedrunning and Trends only use server-timed clears, and a server-timed clear ranks above a mission-clock one. That holds from map to map too: Overview's **Fastest Clear**, Trends' **Clear Time By Map** and Match History's **Fastest** sort all put server-timed clears first.
 
 For a mission-clock time on a boss map, **Settings › Counting › Boss Maps: Time To The Boss Death** stops the clock when the final boss dies, rather than at the victory sequence. It doesn't change a server time.
 
@@ -61,9 +61,7 @@ Only wins set clear-time records. Losses stay in [Match History](Match-History) 
 
 <details><summary>Partial runs</summary>
 
-A partial run is one I/O only saw part of, such as one you joined late or rejoined. 
-
-- A Havoc 40 win you joined partway through, with no server time, has a **Set Mission Time** button on its mission page so you can type the time in. A typed time counts like a mission-clock time.
+A partial run is one I/O only saw part of, such as one you joined late or rejoined. A Havoc 40 win you joined partway through, with no server time, has a **Set Mission Time** button on its mission page so you can type the time in. A typed time counts like a mission-clock time.
 
 </details>
 

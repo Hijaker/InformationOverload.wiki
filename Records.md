@@ -13,15 +13,15 @@
 
 ## What's my best ever hit?
 
-Open **Records** on its **Damage** tab. Records is your best-ever moments, not your averages. 
+Open **Records** on its **Damage** tab. Records is your best-ever moments, not your averages.
 
-The **Detail** choice sorts your records:
-
-- by weapon, once you filter by class.
+The **Detail** choice sorts your records **Overall**, **By Armour**, **By Enemy** or **By Weapon** once you filter by class.
 
 The page follows its **Mode**, **Patch** and **Class** choices, across every difficulty, so changing them can change which result is your best. Pick **All Patches** under **Patch** and each record is your best across every patch, with the patch it was set in.
 
-An explosion only ever counts as your **Biggest Explosion**, never also as a single-target hit. When your best explosion hit just one target, its tile reads **Biggest Explosion Hit**.
+An explosion only ever counts as your **Biggest Explosion**, never also as a single-target hit. When your best explosion hit just one target, its tile reads **Biggest Explosion Hit**. The blast a powered melee weapon sets off, such as a Power Maul's, is an explosion too: it isn't part of that swing's **Biggest Single-Target Hit** or **Biggest Melee Cleave**.
+
+A **Biggest Melee Cleave** against one armour type is two or more enemies of that armour hit in one swing.
 
 <details><summary>Why a biggest hit can overstate its damage</summary>
 
@@ -35,7 +35,7 @@ Say an enemy has 100 health left and your hit reports 350 damage. That hit only 
 
 Open the mission it came from. Where the mission was saved, click through from the record to see what was going on when you set it, rather than judging the number on its own. A tile that reads **No Longer In Match History** or **Mission Not Recorded** has no mission left to open, and **Set In This Mission** means the mission you're playing now.
 
- See [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) for what a saved mission shows.
+See [What can I see inside one mission?](Match-History#what-can-i-see-inside-one-mission) for what a saved mission shows.
 
 <details><summary>Why a record can change or disappear</summary>
 
@@ -43,16 +43,18 @@ Open the mission it came from. Where the mission was saved, click through from t
 - **Imported matches.** A match brought in with **Import From Other Mods** only holds a record while **Imported Matches Count For Records** is on, in **Settings › Data** or **Settings › Counting**.
 - **Patch splits.** **Split Patch Records**, under **Settings › Data**, moves a new patch's matches off the old patch, so their records go with them. See [Settings and Your Data](Settings-and-Your-Data#i-picked-no-when-a-new-patch-came-out-can-i-still-split-it).
 - **Partial missions.** **Settings › Counting** decides whether missions you joined late, rejoined or left early count towards records. Changes are recounted when you're back in the Mourningstar. The saved missions themselves don't change.
-- **Deleted matches.** [**Delete Match**](Match-History#how-do-i-delete-a-match) removes a mission for good and recounts your records without it.
+- **Deleted matches.** [**Delete Match**](Match-History#how-do-i-delete-a-match) removes a mission and recounts your records without it.
 - **Rebuilds.** **Rebuild Statistics**, under **Settings › Data**, recounts records from your saved Match History. It doesn't change the matches or fill in anything that wasn't recorded.
 
 </details>
 
 ## What's the most I've been downed in one mission?
 
-Open the **Non-Damage** tab. 
+Open the **Non-Damage** tab.
 
 Each row has three columns: **You**, **Top Operative** (the highest of you and your teammates, with their class) and **Team**. The **Result** choice narrows them to wins or losses. Check whose figure you're reading before you compare.
+
+**Revives** and **Saves** count only missions played with someone else, so a solo mission never sets them.
 
 To find out what keeps downing you, rather than how often, use [Deaths](Deaths#what-keeps-downing-me).
 

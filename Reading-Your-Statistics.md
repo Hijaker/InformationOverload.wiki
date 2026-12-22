@@ -31,7 +31,7 @@ Because useful damage leaves out overkill. **Reported damage** is what the game 
 
 So a big finishing hit can set a damage record while adding much less useful damage than its number suggests.
 
-Each page's caption says which one it uses. Match History's damage summaries, your damage in its **Matches** list and **Most Damage In A Mission** use useful damage. Other views show reported damage, overkill included. The per-hit figures in **Weapons** are total damage per hit, with the overkill share beside them. A record-sized hit and a useful-damage average measure different things.
+Your damage for a whole mission is useful damage everywhere: **Overview**, **Match History**, **Classes**, **Trends** and **Most Damage In A Mission**. Single hits, per-hit figures and **Best 10 Seconds** count the whole hit, overkill included. A mission's own **Damage** tab shows both. On **Trends**, **Classes** and **Recent Form**, a match saved before squad damage was kept shows the damage your weapon hits recorded instead. A match imported from DOPAMINE shows its total damage there, overkill included, as DOPAMINE keeps no useful damage. A record-sized hit and a useful-damage average measure different things.
 
 <details><summary>When the split cannot be made (uncertainty)</summary>
 
@@ -74,6 +74,8 @@ A dash or **Not Recorded** means there's no figure, not that it's zero. Figures 
 **Small samples.** A few missions, or one unusual fight, can swing an average a lot. A short loss, a boss-heavy mission and a long horde fight won't give comparable damage or per-hit figures, even with the same gear.
 
 **Partial missions.** A loss can still be a full mission. A partial mission is one the mod only saw part of, because you joined late, rejoined or left early. It only covers what you actually played, and doesn't guess at what happened before you joined or while you were disconnected.
+
+**After a game patch.** A patch can change something Information Overload records from. Matches it affects read **Partly Recorded** on their own page. They stay in Match History but count in no record, streak or average.
 
 **Settings › Counting** decides whether those partial missions count towards records and streaks. See [Settings and Your Data](Settings-and-Your-Data).
 

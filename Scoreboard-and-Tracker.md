@@ -11,7 +11,7 @@
 
 </div>
 
-<p align="center"><img src="images/squad.jpg" alt="The Squad Table scoreboard: one row per operative with damage, kills, downs and deaths, and a bar splitting each operative's kills by enemy type" width="680"></p>
+<p align="center"><img src="images/squad.jpg" alt="The Squad Table scoreboard: one row per operative with damage, kills, downs and deaths, and a bar splitting each operative's damage by enemy kind" width="680"></p>
 
 ## How do I open the scoreboard?
 
@@ -26,10 +26,20 @@ The scoreboard is optional. Both keys are bound in **Mod Options**, where **I/O'
 
 The scoreboard shows your whole squad at a glance, over two pages:
 
-- **Combat:** each operative's damage, kills, elites, specials, downs and deaths. **Extra Stats**, on by default, adds boss damage, weakspots hit, critical hits and kills by kind (**Horde**, **Elites**, **Specials** and **Bosses**) to the **Squad Table** and **Squad Cards**. On the **Squad Table**, a bar along each row splits that operative's kills by enemy kind.
-- **Support:** revives, saves, **Time In Coherency**, attacks blocked, attacks dodged, blitzes used and abilities used. With **Extra Stats** off, the **Squad Table** and **Squad Cards** have a shorter Support page: **Time In Coherency**, revives, saves and attacks blocked.
+- **Combat:** each operative's damage, kills, elites, specials, downs and deaths. **Extra Stats**, on by default, adds boss damage, weakspots hit, critical hits and kills by kind (**Horde**, **Elites**, **Specials** and **Bosses**) to the **Squad Table** and **Squad Cards**. On the **Squad Table**, a bar along each row splits that operative's damage by enemy kind, with the kills written beside each percentage.
+- **Support:** revives, saves, **Time In Coherency**, attacks blocked, attacks dodged, blitzes used, abilities used and health lost. With **Extra Stats** off, the **Squad Table** and **Squad Cards** have a shorter Support page: **Time In Coherency**, revives, saves, attacks blocked and health lost.
 
-**Time In Coherency** is a percentage of the time each operative was alive in the mission. On the **Squad Table** with **Extra Stats** on, and on the **Strip**, hover it to see the actual time.
+**Health Lost** is the health damage each operative took while standing, not counting Toughness.
+
+**Time In Coherency** is a percentage of the time each operative was alive in the mission. On the **Squad Table** with **Extra Stats** on, and on the **Strip**, hover it to see the actual time. It's the game's own coherency, so an Arbitrator's Cyber-Mastiff counts as a teammate where their talent makes it count.
+
+**Downs** counts the times an operative was knocked down. A down that ended in death counts as a death, and hovering **Deaths** shows when they went down.
+
+**Revives** counts downed teammates helped back up, bots too, and hovering it names who. Freeing a teammate after a respawn is a **Save**. Getting a teammate up with an ability counts too. When a shout or a prayer does it, the game tells only the player helped up, so only their match counts it.
+
+**Critical Hits** counts one for each enemy a critical attack hits, so a critical shotgun shell that hits one enemy counts once. A Psyker's **Brain Burst** never counts as a weakspot hit or a critical hit.
+
+**Attacks Dodged** counts the enemy attacks dodged up close: melee attacks, pounces, grabs and Trapper nets. Dodged gunfire isn't counted.
 
 To flip between the pages, hold the scoreboard key and left click. Right click while holding it to bring up a cursor, then hover any figure to see what it counts. You can still walk while you do. With **Extra Stats** off, the **Squad Table** and **Squad Cards** have nothing to hover, so right click stays your weapon's. On **Squad Cards**, only **Downs** and **Deaths** (when and what) and **Revives** (who) show anything when hovered. On the end screen, click the board to flip it. On a controller, press the button the Tab overlay uses to swap (X, or Square) while you hold the scoreboard to flip it, and **Y** (Triangle) on the end screen.
 
@@ -72,15 +82,15 @@ Yes, on the **Tracker Panel**. It shows your mission time, kill streaks, downs a
 
 <p align="center"><img src="images/tracker.jpg" alt="The Tracker Panel: the map and difficulty, the mission time, kills against the best here split by type, two kill streaks with their bests, and downs and deaths" width="680"></p>
 
-Kills come first, with your best on that map and difficulty beside them and a bar of what kinds of enemy you killed. Once you pass your old best, it reads **Old Best**, in gold. The clock has a bar filling towards your best clear, with the time left to beat it underneath. Ranged Horde shows in steel blue, so you can tell it from Melee Horde's green.
+Kills come first, with your best on that map and difficulty beside them and a bar of what kinds of enemy you killed. Once you pass your old best, it reads **Old Best**, in gold. The clock has a bar filling towards your best clear, with the time left to beat it underneath. While you play, that best is its time on the mission's own clock, so it can differ a little from its saved **Match Time**. Ranged Horde shows in steel blue, so you can tell it from Melee Horde's green.
 
 Its settings are on the **Tracker** tab:
 
 - **I/O's Key In Missions** shows here too while the **Scoreboard** screen is off.
 - **Tracker Panel On Esc**, on by default, shows it beside the Esc menu.
-- **Tracker Panel On Held** adds it to the scoreboard's key. It and the two below are off until you turn them on.
+- **Tracker Panel On Keybind** adds it to the scoreboard's key. It and the two below are off until you turn them on.
 - **Tracker Panel While Dead** shows it while you wait to be rescued.
-- **Tracker Panel On End Screen** shows it above the squad, as wide as the squad, when you hold the key on the end screen. If you have no Match Time best for that map, it uses your mission-clock best clear instead.
+- **Tracker Panel On End Screen** shows it above the squad, as wide as the squad, when you hold the key on the end screen. If you've moved the squad too near the top to leave it room, it sits just under the squad instead. If you have no Match Time best for that map, it uses your mission-clock best clear instead.
 
 To see a mission clock while you play, turn on **Mission Timer** on the **Tracker** tab in Settings, just under **Move And Size**. It hides whenever the game hides its own HUD, such as in a cutscene. It's part of the **Tracker**, so it only shows, in missions and on the Move screen, while the **Tracker** screen is on in **Settings › Screens**.
 

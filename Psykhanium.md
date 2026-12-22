@@ -28,14 +28,13 @@ Record a session with each loadout, save both, then compare them. Hit the same t
 1. Equip the first loadout and attack the training targets the same way throughout.
 2. Once the session has enough hits, click **Save Session**. Saving keeps it and starts a new session.
 3. Equip the second loadout and attack the same targets the same way.
-4. Pick two sessions in **Saved Sessions** and open their comparison.
-
- **B Against A** gives each difference as a percentage. 
+4. Pick two sessions in **Saved Sessions** and open their comparison. **B Against A** gives each difference as a percentage.
 
 **Managing sessions:**
 
 - **Save Session** and **Reset Session** only show in the Psykhanium, and both ask you to confirm.
-- You need at least five hits to save.
+- You need at least five melee hits to save.
+- If you change your melee weapon, its blessings or its perks before saving, a new session starts and the one you had stays in **Saved Sessions** as **Not Saved**. Click it to save it before you leave the Psykhanium.
 - **Reset Session** clears the session you're on and keeps your saved ones.
 - **Select** in **Saved Sessions** puts a tick box on each session. Tick two and **Compare** sets them side by side as A and B, or tick any number and **Delete** removes them after asking you to confirm. Hold the click and drag to tick several.
 - Clicking a session starts **Select** with that one already ticked. The first one you tick is A.
@@ -54,7 +53,7 @@ They measure over different lengths of time. The live display, saved-session com
 - **Live DPS display:** a two-second window.
 - **Comparisons between saved sessions:** a six-second window.
 - **Best 10 Seconds:** a fixed ten-second window of reported damage, not counting shields. It never runs across a reconnect.
-- **DPS While Hitting** measures something else again.
+- **While Hitting:** your damage per second across each run of hits, with the pauses of five seconds or more between runs left out. A lone hit with a pause either side has no time to measure, so it isn't counted.
 
 What counts as reported damage is explained in [Reading Your Statistics](Reading-Your-Statistics).
 

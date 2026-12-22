@@ -18,11 +18,11 @@ The numbers cover the mode and patch you've picked, or every patch on **All Patc
 
 ## How do I add someone who isn't a Steam friend?
 
-Track them. Open a saved mission and click **Track** next to their name.
+Track them. Open a saved mission and click **Track** next to their name on its **Overview** tab.
 
 You can also manage who you track in **Settings › Tracked Players**, where you can pick from **Teammates From Your Last Missions**. Untrack someone and their row stays, greyed with **Track**, until you next open the list, so you can take it back. Steam friends and tracked players are kept apart.
 
-**Stats For Tracked Players** at the top of **Settings › Tracked Players** decides whether stats are kept for players you track as well as Steam friends. A tracked player's stats start with your next mission together.
+**Stats For Tracked Players** at the top of **Settings › Tracked Players** decides whether stats are kept for players you track as well as Steam friends. A tracked player's stats cover every counted mission you've saved with them, past ones too.
 
 You can open a saved mission from [Match History](Match-History).
 

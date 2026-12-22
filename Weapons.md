@@ -15,7 +15,7 @@
 
 Open **Weapons** and click **Compare** to see your weapons side by side. Pick a **Slot** and **Class**, and set the page's filters. Then open each weapon's **Per Hit** tab and compare damage per hit armour by armour, not just the overall average.
 
-Weapons shows how hard each weapon you've used hits, from the missions you took it on.  **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**.  A Psyker's **Brain Burst** and **Smite** get cards of their own too, under **All Slots**. 
+Weapons shows how hard each weapon you've used hits, from the missions you took it on. **Slot** picks melee, ranged, or a kind of damage over time such as **Burn**. A Psyker's **Brain Burst** and **Smite** get cards of their own too, under **All Slots**.
 
 A weapon with a special attack has a **Hits** choice to show **All Hits**, **Without Special** or **Special Only** (for a ranged weapon, **Regular Attack** or **Special Only**). **By Enemy** covers every hit, so it's hidden while **Without Special** or **Special Only** is picked. For Soulblaze, a **Staff** choice splits loadouts with and without the Inferno Force Staff.
 
@@ -25,7 +25,7 @@ The overall per-hit figure depends on what you hit. A weapon you mostly use on h
 
 Per-hit figures on this page are total damage per hit, overkill included, with the overkill share beside them. Overkill is the part of a hit past the health the enemy still had.
 
-  See [Reading Your Statistics](Reading-Your-Statistics#why-dont-hits-match-my-shots-swings-or-kills).
+See [Reading Your Statistics](Reading-Your-Statistics#why-dont-hits-match-my-shots-swings-or-kills).
 
 </details>
 
@@ -53,9 +53,9 @@ Open the weapon's **Blessings** tab. It puts the two blessing sets you've used m
 
 If one blessing set averages more damage, it might be down to different attacks, targets, difficulty, other talents or teammates. Damage over time muddies it further: not every tick can be traced back to one shot or one blessing.
 
- For what your own blessings did in one match, open it in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Build** tab, recorded under **Talents & Blessings** in **Settings › Data**.
+For what your own blessings did in one match, open it in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Build** tab, recorded under **Talents & Blessings** in **Settings › Data**.
 
-For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other) bench.  [Ways to Use the Information](Ways-to-Use-the-Information) walks through a full weapon comparison.
+For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do-i-test-two-loadouts-against-each-other) bench. [Ways to Use the Information](Ways-to-Use-the-Information) walks through a full weapon comparison.
 
 </details>
 
@@ -63,13 +63,13 @@ For a fairer test of attacks and targets, use the [Psykhanium](Psykhanium#how-do
 
 A weapon can show up here just because it was in a saved loadout, even with few hits recorded. A weapon whose missions recorded no hits at all shows **No Hit Numbers For This Weapon**.
 
-Older matches can be missing figures too. A match saved before hits were split by attack counts under **All Hits**, and under **Regular Attack** for a ranged weapon. It is left out of **Without Special** and **Special Only**, and its Force Staff hits were never counted. A ranged weapon's **Regular Attack** also counts the hits no attack could be named for. A Flamer's **Regular Attack** figures include its burn: its own burn where the match kept it apart, otherwise every burn in the match.
+Older matches can be missing figures too. A match saved before hits were split by attack counts under **All Hits**, and under **Regular Attack** for a ranged weapon. It is left out of **Without Special** and **Special Only**, and its Force Staff hits were never counted. A ranged weapon's **Regular Attack** also counts the hits no attack could be named for. A Flamer's or Flamer Pistol's **Regular Attack** figures include its burn: its own burn where the match kept it apart, otherwise every burn in the match.
 
 That doesn't mean the weapon did no damage in those missions. Open a mission in [Match History](Match-History#what-can-i-see-inside-one-mission) and use its **Damage** tab to see the mission's damage instead.
 
 <details><summary>Damage over time is counted separately</summary>
 
- A mission's **Damage** tab splits melee, ranged and damage over time, with **Bleed**, **Burn**, **Soulblaze** and **Toxin** shown on their own.
+A mission's **Damage** tab splits melee, ranged and damage over time, with **Bleed**, **Burn**, **Soulblaze**, **Toxin** and **Sanctification** shown on their own.
 
 </details>
 
@@ -81,6 +81,9 @@ That doesn't mean the weapon did no damage in those missions. Open a mission in 
 - **Everything (JSON)**: the fuller weapon summary.
 
 An export has the same gaps as the view it came from. It doesn't fill in missing hits.
+
+The file is named after the weapon.
+A weapon whose name isn't written in plain Latin letters is named by the game's own id for it, such as `chainsword_p1_m1`, so two such weapons don't share a file.
 
 ### Nearby questions
 
